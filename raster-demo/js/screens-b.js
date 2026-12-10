@@ -154,7 +154,7 @@ SCREENS.team = () => `
 
 SCREENS.roles = () => {
   const perms = [["View orders",1,1,1,0],["Create & edit orders",1,1,0,0],["Issue invoices",1,0,0,0],["Refund payments",1,0,0,0],["Manage products",1,1,1,0],["Adjust stock",1,0,1,0],["Manage team",1,0,0,0],["API access",1,0,0,0],["Export reports",1,1,0,1]];
-  const cell = v => v ? `<span class="marker" title="Allowed"></span>` : `<span class="faint">—</span>`;
+  const cell = v => v ? `<span class="tooltip" data-tip="Allowed" tabindex="0"><span class="marker"></span></span>` : `<span class="faint">—</span>`;
   return `
   ${pageHead("15 — Access","Roles & Permissions","Four roles. A red square means the permission is granted; a dash means it is not.", `<button class="btn" onclick="toast('Role editor is a demo.')">New Role</button>`)}
   ${table([{t:"Permission",v:"p"},{t:"Admin",v:r=>cell(r.v[0])},{t:"Sales",v:r=>cell(r.v[1])},{t:"Warehouse",v:r=>cell(r.v[2])},{t:"Support",v:r=>cell(r.v[3])}], perms.map(p=>({p:p[0], v:p.slice(1)})))}

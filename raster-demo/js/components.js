@@ -8,9 +8,13 @@ const initials = name => name.split(" ").map(w=>w[0]).slice(0,2).join("").toUppe
 
 /* — atoms — */
 const badge = (txt, kind="") => {
-  const hot = ["Overdue","Low stock","Out of stock","High","Open"].includes(txt);
+  /* Red is rationed to states that demand action: Overdue, Low stock,
+     Out of stock. Open and High are information, not alarms: they are
+     set in ink, weight 900, with a heavier ink square as the glyph. */
+  const hot = ["Overdue","Low stock","Out of stock"].includes(txt);
+  const flag = ["High","Open"].includes(txt);
   const sq = hot ? '<span class="sq"></span>' : (kind==="solid" ? '<span class="sq"></span>' : '<span class="sq-ink"></span>');
-  return `<span class="badge ${kind}">${sq}${esc(txt)}</span>`;
+  return `<span class="badge ${kind}${flag ? " badge-flag" : ""}">${sq}${esc(txt)}</span>`;
 };
 const statusBadge = s => badge(s, s==="Paid"||s==="Active"||s==="Resolved"||s==="In stock" ? "" : "");
 const avatar = (name, cls="") => `<span class="avatar ${cls}">${initials(name)}</span>`;
@@ -248,7 +252,7 @@ reg("Overlays","Modal — small (demo)", `<button class="btn btn-outline" onclic
 reg("Overlays","Modal — medium (demo)", `<button class="btn btn-outline" onclick="openModal('Medium modal','<p>The default 520px dialog.</p>','<button class=\\'btn\\' onclick=\\'closeModal()\\'>OK</button>')">Open MD</button>`);
 reg("Overlays","Modal — large (demo)", `<button class="btn btn-outline" onclick="openModal('Large modal','<p>A 760px dialog for tables and forms.</p>','<button class=\\'btn\\' onclick=\\'closeModal()\\'>OK</button>','lg')">Open LG</button>`);
 reg("Overlays","Confirm dialog (demo)", `<button class="btn btn-outline" onclick="confirmModal('Delete product?','This removes the product from the catalogue. Orders keep their history.')">Open confirm</button>`);
-reg("Overlays","Tooltip text", `<span>Hover the <span class="tooltip" title="Set in Libre Franklin 900">dotted term</span> for a native tooltip.</span>`);
+reg("Overlays","Tooltip text", `<span>Hover the <span class="tooltip" data-tip="Set in Libre Franklin 900" tabindex="0">dotted term</span> for a custom tooltip.</span>`);
 reg("Overlays","Keyboard keys", `<span>Press <span class="kbd">⌘</span> <span class="kbd">K</span> to search.</span>`);
 
 reg("Miscellaneous","Stars — full", `<span class="stars">★★★★★</span>`);
