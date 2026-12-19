@@ -1,225 +1,89 @@
 <!DOCTYPE html>
-<html lang="es">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>HaPpy Web — Páginas web para negocios hispanos en EE. UU. y España</title>
-<meta name="description" content="HaPpy Web: páginas web y catálogos digitales para negocios hispanos en Estados Unidos y España. Una página desde $150 · Web de 5 páginas $350 · Web completa $600. Pago por PayPal o USDC. Cliente directo: 50% al empezar y 50% al publicar.">
-<meta property="og:title" content="HaPpy Web — Páginas web para negocios hispanos en EE. UU. y España">
-<meta property="og:description" content="Tu negocio con página propia: tus fotos, tus precios y botón directo de contacto. Sin costo de hosting. Cliente directo: 50% al empezar, 50% al publicar.">
-<meta property="og:type" content="website">
-<meta property="og:locale" content="es_ES">
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"ProfessionalService","name":"HaPpy Web","description":"Páginas web y catálogos digitales para negocios hispanos en Estados Unidos y España, sin costo de hosting.","areaServed":["US","ES"],"priceRange":"$150 - $600","telephone":"+53 53332747","email":"hgomezlabrada@gmail.com"}
-</script>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HaPpy Web — Tu negocio visible en Google y en la IA</title>
+<meta name="description" content="Páginas web para pequeños negocios en español: rápidas en el móvil, pedidos por WhatsApp, sin hosting, visibles en Google y en IA. Primera versión en 5 días.">
 <style>
-  * { margin:0; padding:0; box-sizing:border-box; }
-  :root{
-    --bg:#0e1512; --bg2:#13201a; --card:#182820; --card-line:#26402f;
-    --ink:#eef5f0; --muted:#a7bcb0; --accent:#f5b942; --accent2:#25d366;
-  }
-  body { font-family:-apple-system,'Segoe UI',Roboto,Arial,sans-serif; background:var(--bg); color:var(--ink); line-height:1.55; }
-  .wrap { max-width:680px; margin:0 auto; padding:0 18px 48px; }
-  header { text-align:center; padding:44px 10px 10px; }
-  .logo { font-size:15px; letter-spacing:3px; text-transform:uppercase; color:var(--accent); font-weight:700; }
-  header h1 { font-size:42px; line-height:1.12; margin:10px 0 12px; }
-  header h1 .hl { color:var(--accent); }
-  header p.sub { font-size:19px; color:var(--muted); max-width:520px; margin:0 auto; }
-  .market { text-align:center; color:var(--ink); font-size:16px; font-weight:700; max-width:520px; margin:16px auto 0; }
-  .en-line { text-align:center; color:var(--accent); font-weight:700; margin-top:10px; font-size:15px; }
-  .badges { display:flex; justify-content:center; gap:10px; flex-wrap:wrap; margin-top:22px; }
-  .badges span { background:var(--bg2); border:1px solid var(--card-line); color:var(--ink); font-size:14px; padding:8px 14px; border-radius:999px; }
-  h2 { font-size:24px; margin:42px 0 6px; }
-  .lead { color:var(--muted); font-size:16px; margin-bottom:16px; }
-  .card { display:block; text-decoration:none; color:var(--ink); background:var(--card); border:1px solid var(--card-line); border-radius:16px; padding:22px; margin-bottom:14px; }
-  .card:active { transform:scale(.99); }
-  .card .tag { display:inline-block; font-size:12px; font-weight:700; letter-spacing:1px; text-transform:uppercase; color:#0e1512; background:var(--accent); padding:4px 10px; border-radius:999px; margin-bottom:10px; }
-  .card h3 { font-size:21px; margin-bottom:6px; }
-  .card p { color:var(--muted); font-size:15px; }
-  .card .go { display:inline-block; margin-top:12px; color:var(--accent); font-weight:700; font-size:15px; }
-  .prices { display:grid; gap:12px; }
-  .price { background:var(--card); border:1px solid var(--card-line); border-radius:16px; padding:20px 22px; display:flex; justify-content:space-between; align-items:center; gap:14px; }
-  .price.best { border-color:var(--accent); }
-  .price .name { font-size:18px; font-weight:700; }
-  .price .desc { color:var(--muted); font-size:14px; margin-top:2px; }
-  .price .amount { font-size:30px; font-weight:800; color:var(--accent); white-space:nowrap; }
-  .price .amount.small { font-size:22px; }
-  .note { color:var(--muted); font-size:14px; margin-top:12px; text-align:center; }
-  .steps { display:grid; gap:12px; }
-  .step { display:flex; gap:14px; background:var(--card); border:1px solid var(--card-line); border-radius:16px; padding:18px 20px; }
-  .step .num { flex:0 0 auto; width:38px; height:38px; border-radius:50%; background:var(--accent); color:#0e1512; font-weight:800; font-size:19px; display:flex; align-items:center; justify-content:center; }
-  .step h3 { font-size:17px; margin-bottom:2px; }
-  .step p { color:var(--muted); font-size:15px; }
-  ul.includes { list-style:none; display:grid; gap:10px; }
-  ul.includes li { background:var(--card); border:1px solid var(--card-line); border-radius:12px; padding:14px 18px; font-size:16px; }
-  ul.includes li b { color:var(--accent); }
-  .cta { display:block; text-align:center; text-decoration:none; font-weight:800; font-size:19px; padding:18px; border-radius:16px; margin-top:14px; }
-  .cta.mail { background:var(--accent); color:#0e1512; }
-  .cta.wa { background:var(--accent2); color:#07240f; }
-  .cta.tg { background:#229ed9; color:#06222f; }
-  .contact-note { text-align:center; color:var(--muted); font-size:15px; margin-top:26px; }
-  footer { text-align:center; color:#6f8577; font-size:13px; margin-top:40px; line-height:1.6; }
-</style>
-</head>
-<body>
-<div class="wrap">
-
-  <header>
-    <div class="logo">⚡ HaPpy Web</div>
-    <h1>Páginas web y catálogos digitales para <span class="hl">negocios hispanos en EE. UU. y España</span></h1>
-    <p class="sub">Tu negocio con página propia: tus productos, tus precios y el botón para que el cliente te escriba directo.</p>
-    <p class="market">Para negocios hispanos en Estados Unidos y España. Precios en dólares, pago por PayPal o USDC.</p>
-    <p class="en-line">English available on request.</p>
-    <div class="badges">
-      <span>🚫 Sin pagar hosting</span>
-      <span>🔗 Enlace permanente</span>
-      <span>⚡ Primera versión en 5 días</span>
-    </div>
-  </header>
-
-  <h2>👀 Ejemplos reales</h2>
-  <p class="lead">Toca y mira cómo quedan. Así podría verse la de tu negocio, con tus fotos y tus precios.</p>
-
-  <a class="card" href="https://hiosvany83.github.io/sabor-demo/">
-    <span class="tag">Página web completa</span>
-    <h3>🍽️ Sabor — Restaurante &amp; Café</h3>
-    <p>Página completa de un restaurante: portada, menú, galería de fotos, reservas y modo oscuro. Ideal para restaurantes y cafeterías que quieren verse profesionales.</p>
-    <span class="go">Ver el ejemplo →</span>
-  </a>
-
-  <a class="card" href="https://hiosvany83.github.io/possible-impossible/">
-    <span class="tag">Trabajo real entregado</span>
-    <h3>🏗️ Possible &amp; Impossible</h3>
-    <p>Página real hecha para un estudio de arquitectura y construcción: sus servicios, sus proyectos con fotos reales, sus productos con precios y contacto directo. Esto no es un ejemplo inventado: es un trabajo entregado.</p>
-    <span class="go">Ver el trabajo real →</span>
-  </a>
-
-  <a class="card" href="https://hiosvany83.github.io/catalogo-demo/">
-    <span class="tag">Catálogo digital</span>
-    <h3>☕ Cafetería El Faro</h3>
-    <p>Catálogo sencillo y rápido: productos con precios, horarios y botón de pedido por WhatsApp. Perfecto para compartir en grupos y estados.</p>
-    <span class="go">Ver el ejemplo →</span>
-  </a>
-
-  <a class="card" href="https://hiosvany83.github.io/barberia-demo/">
-    <span class="tag">Página web de servicios</span>
-    <h3>💈 Barbería El Corte Fino</h3>
-    <p>Página de servicios con precios y reserva de turno por WhatsApp, en diseño oscuro premium. El formato para barberías, salones, talleres y cualquier negocio de servicios.</p>
-    <span class="go">Ver el ejemplo →</span>
-  </a>
-
-  <a class="card" href="https://hiosvany83.github.io/clinica-demo/">
-    <span class="tag">Página para clínicas</span>
-    <h3>🦷 Clínica Dental Sonrisa</h3>
-    <p>Página clara y profesional para clínicas y consultorios: servicios con precios, equipo, horarios y cita por WhatsApp. Pensada para dentistas, fisioterapeutas y consultas privadas.</p>
-    <span class="go">Ver el ejemplo →</span>
-  </a>
-
-  <h2>🧩 Plantillas listas para usar</h2>
-  <p class="lead">Si prefieres una plantilla lista, estas ya están construidas y probadas. También las instalo y adapto a tu negocio (+$99).</p>
-
-  <a class="card" href="https://hiosvany83.github.io/happy-web/clinica-template/">
-    <span class="tag">Plantilla · Clínica</span>
-    <h3>🩺 VidaPlena — Medical Clinic</h3>
-    <p>Plantilla completa en inglés para clínicas y consultorios: servicios con precios, equipo, citas en línea y modo oscuro. Demo en vivo.</p>
-    <span class="go">Ver la demo →</span>
-  </a>
-
-  <a class="card" href="https://hiosvany83.github.io/happy-web/raster-demo/">
-    <span class="tag">Plantilla · Editorial</span>
-    <h3>📊 Raster — Swiss Editorial Admin</h3>
-    <p>Panel de administración y analítica con dirección visual editorial suiza: 48 pantallas, 200 componentes, modo oscuro. Identidad suiza, un solo rojo, radio cero.</p>
-    <span class="go">Ver la demo →</span>
-  </a>
-
-  <h2>💻 Para productos digitales</h2>
-  <p class="lead">Paneles internos listos para equipos que venden o gestionan en línea.</p>
-
-  <a class="card" href="https://hiosvany83.github.io/happy-web/agentdesk-demo/">
-    <span class="tag">Plantilla · Producto digital</span>
-    <h3>🤖 AgentDesk — AI Support Dashboard</h3>
-    <p>Panel de operaciones de soporte con IA: 40 pantallas, modo claro y oscuro. Demo en vivo.</p>
-    <span class="go">Ver la demo →</span>
-  </a>
-
-  <a class="card" href="https://hiosvany83.github.io/happy-web/reconly-demo/">
-    <span class="tag">Plantilla · Producto digital</span>
-    <h3>💹 Reconly — Financial Dashboard</h3>
-    <p>Panel de operaciones financieras: 38 pantallas, analítica y gestión. Demo en vivo.</p>
-    <span class="go">Ver la demo →</span>
-  </a>
-
-  <h2>🧮 Herramienta gratuita</h2>
-  <p class="lead">También creamos herramientas útiles. Esta es de HaPpy Energy y es gratis para todo el que la necesite:</p>
-
-  <a class="card" href="https://hiosvany83.github.io/calculadora-solar/">
-    <span class="tag">Gratis · HaPpy Energy</span>
-    <h3>🔆 Calculadora de Kit Solar</h3>
-    <p>Calcula qué kit de energía solar necesita tu casa o tu negocio según los equipos que quieres conectar: paneles, batería e inversor, sin fórmulas raras. Pensada para la realidad de Cuba.</p>
-    <span class="go">Usar la calculadora →</span>
-  </a>
-
-  <h2>💲 Precios</h2>
-  <p class="lead">Para negocios hispanos en Estados Unidos y España. Precios en dólares, pago por PayPal o USDC.</p>
-  <div class="prices">
-    <div class="price">
-      <div><div class="name">Una página</div><div class="desc">Menú, carta o catálogo en una sola página.</div></div>
-      <div class="amount small">desde $150</div>
-    </div>
-    <div class="price best">
-      <div><div class="name">Web de hasta 5 páginas</div><div class="desc">Tu negocio completo: servicios, fotos, precios y contacto.</div></div>
-      <div class="amount">$350</div>
-    </div>
-    <div class="price">
-      <div><div class="name">Web completa</div><div class="desc">Hasta 5 páginas + dominio + textos redactados.</div></div>
-      <div class="amount">$600</div>
-    </div>
-    <div class="price">
-      <div><div class="name">Mantenimiento mensual</div><div class="desc">Opcional. Actualizaciones de textos, fotos y contenido.</div></div>
-      <div class="amount">$25/mes</div>
-    </div>
-  </div>
-  <p class="note">Cliente directo: 50% al empezar, 50% al publicar. Producto de Ko-fi: pago completo al comprar (reembolso del 50% mientras no haya empezado el trabajo). Entrega en 7–10 días. Primera versión en 5 días.</p>
-
-  <h2>💳 Cómo se paga</h2>
-  <ul class="includes">
-    <li>💳 <b>PayPal</b> — pago con factura.</li>
-    <li>🪙 <b>USDC en la red Solana</b> — pago en cripto, sin bancos.</li>
-    <li>🤝 <b>Cliente directo: 50% al empezar, 50% al publicar</b> — pagas la mitad cuando empezamos y el resto cuando tu página está en línea.</li>
-    <li>🛒 <b>Producto de Ko-fi: pago completo al comprar</b> — reembolso del 50% mientras no haya empezado el trabajo. Una ronda de cambios incluida.</li>
-  </ul>
-
-  <h2>🛠️ Cómo funciona</h2>
-  <div class="steps">
-    <div class="step"><div class="num">1</div><div><h3>Me escribes y me cuentas tu negocio</h3><p>Qué vendes, dónde estás y qué quieres mostrar.</p></div></div>
-    <div class="step"><div class="num">2</div><div><h3>Me mandas tus fotos y precios</h3><p>Por correo, WhatsApp o Telegram, como te sea más cómodo.</p></div></div>
-    <div class="step"><div class="num">3</div><div><h3>En 5 días tienes tu primera versión</h3><p>Recibes el enlace y ves tu página funcionando en tu propio teléfono.</p></div></div>
-    <div class="step"><div class="num">4</div><div><h3>Revisas, ajusto, publico — y pagas al publicar</h3><p>Solo cuando quede a tu gusto, la página queda en línea. Los plazos pueden ajustarse; te aviso con antelación.</p></div></div>
-  </div>
-  <p class="note">Entrega en 7–10 días. Primera versión en 5 días.</p>
-
-  <h2>✅ Qué incluye cada entrega</h2>
-  <ul class="includes">
-    <li>📱 <b>Página rápida para el teléfono</b> — pensada para como navega la mayoría de tus clientes.</li>
-    <li>💬 <b>Botón directo de contacto</b> — el cliente te escribe en un toque.</li>
-    <li>🖼️ <b>Tus fotos y tus precios</b> — tu negocio real, no plantillas genéricas.</li>
-    <li>🔎 <b>SEO básico</b> — preparada con título, descripción y datos del negocio para que Google pueda encontrarla.</li>
-    <li>🔗 <b>Enlace permanente sin costo de hosting</b> — compartes el mismo enlace siempre, en grupos, estados o un QR en tu local.</li>
-  </ul>
-
-  <h2>📲 Hablemos de tu negocio</h2>
-  <p class="lead">Escríbeme por donde prefieras. Respondo en el mismo día, hora de La Habana.</p>
-  <a class="cta mail" href="mailto:hgomezlabrada@gmail.com">✉️ hgomezlabrada@gmail.com</a>
-  <a class="cta wa" href="https://wa.me/5353332747">💬 WhatsApp: +53 5333 2747</a>
-  <a class="cta tg" href="https://t.me/MrGomez83">✈️ Telegram: @MrGomez83</a>
-  <p class="contact-note">La Habana, Cuba · Trabajando con clientes en EE. UU. y España.</p>
-
-  <footer>
-    HaPpy Web · Una marca de HaPpy Energy<br>
-    Páginas web y catálogos digitales para negocios hispanos en EE. UU. y España.<br>
-    English available on request.
-  </footer>
-
+:root{--bg:#0b1020;--card:#141b33;--ink:#f4f6ff;--mut:#aab4d6;--acc:#ffb020;--acc2:#ff5c39;--ok:#2ee6a8;--r:18px}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+a{color:inherit;text-decoration:none}.wrap{max-width:1080px;margin:auto;padding:0 20px}
+header{position:sticky;top:0;background:rgba(11,16,32,.88);backdrop-filter:blur(10px);z-index:9;border-bottom:1px solid #ffffff14}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:14px 0}.logo{font-weight:800;font-size:1.25rem}.logo span{color:var(--acc)}
+.btn{display:inline-block;background:linear-gradient(135deg,var(--acc),var(--acc2));color:#141414;font-weight:800;padding:14px 26px;border-radius:999px;box-shadow:0 10px 30px #ff5c3940;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}.btn.ghost{background:transparent;color:var(--ink);border:1px solid #ffffff33;box-shadow:none}
+.hero{padding:72px 0 56px;text-align:center;background:radial-gradient(700px 380px at 50% -60px,#ffb02033,transparent),radial-gradient(600px 340px at 85% 10%,#ff5c3926,transparent)}
+.hero h1{font-size:clamp(2rem,6vw,3.4rem);line-height:1.12;letter-spacing:-.02em}.hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--acc),var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--mut);max-width:640px;margin:18px auto 28px;font-size:1.08rem}
+.badges{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:26px;color:var(--mut);font-size:.92rem}.badges b{color:var(--ok)}
+section{padding:56px 0}h2{font-size:clamp(1.5rem,4vw,2.1rem);margin-bottom:8px}.sub{color:var(--mut);margin-bottom:28px;max-width:680px}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));perspective:900px}
+.card{background:var(--card);border:1px solid #ffffff14;border-radius:var(--r);padding:24px;transition:transform .35s,border-color .35s;transform-style:preserve-3d}
+.card:hover{transform:rotateX(4deg) rotateY(-5deg) translateY(-4px);border-color:#ffb02066}
+.tag{display:inline-block;font-size:.75rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--acc);border:1px solid #ffb02055;padding:3px 10px;border-radius:999px;margin-bottom:12px}
+.card h3{margin-bottom:8px}.card p{color:var(--mut);font-size:.96rem}.card a.more{color:var(--acc);font-weight:700;display:inline-block;margin-top:14px}
+.hero-case{border:1px solid #ffb02055;background:linear-gradient(160deg,#1a2142,#141b33)}
+.price{font-size:2.2rem;font-weight:800}.anchor{color:var(--mut);text-decoration:line-through;font-size:.95rem}
+ul{list-style:none;padding:0;margin:14px 0}li{padding:5px 0 5px 26px;position:relative;color:#dbe1f7}li::before{content:"✓";position:absolute;left:0;color:var(--ok);font-weight:800}
+.founder{background:#ffb0201a;border:1px dashed #ffb02088;border-radius:var(--r);padding:20px;margin-top:22px}
+details{background:var(--card);border:1px solid #ffffff14;border-radius:14px;padding:16px 20px;margin-bottom:12px}summary{cursor:pointer;font-weight:700}details p{color:var(--mut);margin-top:10px}
+.steps{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}.step b.num{display:inline-grid;place-items:center;width:38px;height:38px;border-radius:50%;background:linear-gradient(135deg,var(--acc),var(--acc2));color:#141414;margin-bottom:10px}
+.cta{text-align:center;background:radial-gradient(600px 300px at 50% 120%,#ff5c3933,transparent);border-top:1px solid #ffffff14}
+footer{padding:34px 0;color:var(--mut);font-size:.92rem;border-top:1px solid #ffffff14}
+.wa{position:fixed;right:18px;bottom:18px;z-index:10;background:#25d366;color:#062b16;font-weight:800;padding:14px 20px;border-radius:999px;box-shadow:0 12px 30px #0008}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .6s,transform .6s}.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.card:hover{transform:none}}
+</style></head><body>
+<header><div class="wrap nav"><div class="logo">HaPpy<span>Web</span></div><a class="btn" href="https://wa.me/5353332747?text=Hola%2C%20quiero%20una%20p%C3%A1gina%20para%20mi%20negocio">WhatsApp</a></div></header>
+<div class="hero"><div class="wrap">
+<h1>Tu negocio, visible en Google<br>y en la <em>inteligencia artificial</em>, en 5 días</h1>
+<p>Páginas rápidas pensadas para el móvil, con menú o catálogo y pedidos por WhatsApp. Sin costos de hosting, sin complicaciones y con precio cerrado por escrito.</p>
+<a class="btn" href="https://wa.me/5353332747?text=Hola%2C%20quiero%20mi%20auditor%C3%ADa%20gratis%20de%20visibilidad%20IA">Pedir auditoría gratis</a>
+<a class="btn ghost" href="#ejemplos">Ver ejemplos</a>
+<div class="badges"><span><b>✓</b> Primera versión en 5 días</span><span><b>✓</b> Sin hosting</span><span><b>✓</b> 50% al empezar, 50% al publicar</span></div>
+</div></div>
+<section><div class="wrap reveal"><span class="tag">Trabajo real</span><h2>Possible &amp; Impossible</h2>
+<p class="sub">Página real creada para un negocio real, no una plantilla de demostración. Así puede verse la tuya: clara, rápida y lista para recibir clientes.</p>
+<div class="card hero-case"><h3>Visítala en vivo</h3><p>Comprueba la velocidad y el diseño desde tu propio teléfono.</p>
+<a class="more" href="https://hiosvany83.github.io/possible-impossible/">Abrir Possible &amp; Impossible →</a></div></div></section>
+<section id="ejemplos"><div class="wrap reveal"><h2>Ejemplos por sector</h2>
+<p class="sub">Demostraciones etiquetadas para que veas cómo quedaría tu negocio. Cada página se hace a medida, con tus fotos, tus precios y tu WhatsApp.</p>
+<div class="grid">
+<div class="card"><span class="tag">Demo · Restaurante</span><h3>Sabor</h3><p>Menú, fotos y pedidos por WhatsApp en una página editorial rápida.</p><a class="more" href="https://hiosvany83.github.io/sabor-demo/">Ver demo →</a></div>
+<div class="card"><span class="tag">Demo · Barbería</span><h3>Barbería</h3><p>Servicios, precios y reserva directa por WhatsApp.</p><a class="more" href="https://hiosvany83.github.io/barberia-demo/">Ver demo →</a></div>
+<div class="card"><span class="tag">Demo · Clínica</span><h3>VidaPlena</h3><p>Servicios médicos, equipo y contacto claro para pacientes.</p><a class="more" href="https://hiosvany83.github.io/happy-web/clinica-template/">Ver demo →</a></div>
+<div class="card"><span class="tag">Demo · Catálogo</span><h3>Catálogo</h3><p>Productos con precios y pedido por WhatsApp, sin tienda complicada.</p><a class="more" href="https://hiosvany83.github.io/catalogo-demo/">Ver demo →</a></div>
+</div></div></section>
+<section><div class="wrap reveal"><span class="tag">Oferta estrella</span><h2>Visibilidad en IA: que te recomiende ChatGPT</h2>
+<p class="sub">Tus clientes ya preguntan a ChatGPT, Gemini y Google qué negocio elegir. Revisamos gratis cómo apareces hoy, corregimos tu página y tu ficha de Google, y te enviamos cada mes capturas de lo que responde la IA. Sin promesas falsas: medimos, corregimos y reportamos.</p>
+<a class="btn" href="https://wa.me/5353332747?text=Hola%2C%20quiero%20mi%20auditor%C3%ADa%20gratis%20de%20visibilidad%20IA">Auditoría gratis por WhatsApp</a></div></section>
+<section id="precios"><div class="wrap reveal"><h2>Precios cerrados, sin sorpresas</h2>
+<p class="sub">En Miami una página profesional cuesta entre $400 y $800, y un sitio completo $1.500 o más. Nuestros precios son directos, sin agencia de por medio.</p>
+<div class="grid">
+<div class="card"><h3>Una página</h3><div class="anchor">Mercado: $400–800</div><div class="price">$150</div><ul><li>Menú o catálogo completo</li><li>Pedidos por WhatsApp</li><li>Sin costos de hosting</li></ul></div>
+<div class="card"><h3>Hasta 5 páginas</h3><div class="anchor">Mercado: $699–1.500</div><div class="price">$350</div><ul><li>Inicio, servicios, fotos, contacto</li><li>Textos incluidos</li><li>Primera versión en 5 días</li></ul></div>
+<div class="card"><h3>Completa + visibilidad IA</h3><div class="anchor">Mercado: $1.500+</div><div class="price">$600</div><ul><li>Sitio completo con dominio</li><li>Configuración Google + IA</li><li>Mantenimiento $25/mes opcional</li></ul></div>
 </div>
-</body>
-</html>
+<div class="founder"><strong>Oferta fundador:</strong> los primeros 3 clientes del paquete de visibilidad IA pagan $299 de instalación y $99/mes durante 6 meses, a cambio de usar su caso como ejemplo. Después, $149/mes sin permanencia.</div>
+</div></section>
+<section><div class="wrap reveal"><h2>Cómo funciona</h2><p class="sub">Todo por escrito, sin llamadas obligatorias.</p>
+<div class="steps">
+<div class="card step"><b class="num">1</b><h3>Nos escribes</h3><p>Por WhatsApp o correo, con propuesta, precio y plazo cerrados.</p></div>
+<div class="card step"><b class="num">2</b><h3>Primera versión</h3><p>En 5 días ves tu página real y pides ajustes.</p></div>
+<div class="card step"><b class="num">3</b><h3>Publicación</h3><p>Entrega en 7–10 días. Pagas la segunda mitad al publicar.</p></div>
+<div class="card step"><b class="num">4</b><h3>Clientes</h3><p>Pedidos y reservas llegan directo a tu WhatsApp.</p></div>
+</div></div></section>
+<section><div class="wrap reveal"><h2>Preguntas frecuentes</h2>
+<details><summary>¿Y si no me gusta el resultado?</summary><p>Ves la primera versión en 5 días y pides ajustes antes de publicar. Solo pagas el 50% inicial para empezar y el resto cuando la página esté publicada y aprobada por ti.</p></details>
+<details><summary>¿Tengo que pagar hosting cada mes?</summary><p>No. La página queda publicada sin costos de hosting. El mantenimiento de $25/mes es opcional.</p></details>
+<details><summary>¿Garantizan que la IA me recomiende?</summary><p>Nadie puede garantizarlo honestamente. Medimos cómo apareces en ChatGPT, Gemini y Google, corregimos lo que falta y te reportamos cada mes con capturas reales.</p></details>
+<details><summary>¿Cómo pago desde EE. UU. o España?</summary><p>50% para empezar y 50% al publicar, por las vías acordadas por escrito antes de comenzar.</p></details>
+<details><summary>¿También venden plantillas y productos digitales?</summary><p>Sí, en nuestra tienda: <a href="https://happyenergy.sell.app" style="color:var(--acc);font-weight:700">happyenergy.sell.app</a>.</p></details>
+</div></section>
+<section class="cta"><div class="wrap reveal"><h2>¿Empezamos con tu auditoría gratis?</h2>
+<p class="sub" style="margin-inline:auto">Te mostramos cómo te ve hoy Google y la IA, sin compromiso.</p>
+<a class="btn" href="https://wa.me/5353332747?text=Hola%2C%20quiero%20mi%20auditor%C3%ADa%20gratis%20de%20visibilidad%20IA">Escribir por WhatsApp</a></div></section>
+<footer><div class="wrap">HaPpy Web · Páginas para pequeños negocios en español · <a href="mailto:hgomezlabrada@gmail.com">hgomezlabrada@gmail.com</a></div></footer>
+<a class="wa" href="https://wa.me/5353332747?text=Hola%2C%20quiero%20una%20p%C3%A1gina%20para%20mi%20negocio">WhatsApp</a>
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script></body></html>
