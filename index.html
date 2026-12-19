@@ -30,16 +30,53 @@ details{background:var(--card);border:1px solid #ffffff14;border-radius:14px;pad
 footer{padding:34px 0;color:var(--mut);font-size:.92rem;border-top:1px solid #ffffff14}
 .wa{position:fixed;right:18px;bottom:18px;z-index:10;background:#25d366;color:#062b16;font-weight:800;padding:14px 20px;border-radius:999px;box-shadow:0 12px 30px #0008}
 .reveal{opacity:0;transform:translateY(22px);transition:opacity .6s,transform .6s}.reveal.in{opacity:1;transform:none}
+
+.hero{position:relative;overflow:hidden;text-align:left}
+.orb{position:absolute;border-radius:50%;filter:blur(50px);opacity:.5;pointer-events:none;will-change:transform}
+.orb1{width:340px;height:340px;background:#ffb02055;top:-120px;left:-80px}.orb2{width:280px;height:280px;background:#ff5c394d;top:40px;right:-60px}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center;position:relative}
+@media(max-width:820px){.hero-grid{grid-template-columns:1fr;text-align:center}.badges{justify-content:center}}
+.scene{perspective:1100px;display:grid;place-items:center}
+.phone{width:min(300px,80vw);aspect-ratio:9/18.5;background:#0e1430;border:1px solid #ffffff2a;border-radius:38px;padding:14px;transform:rotateY(-14deg) rotateX(6deg);transform-style:preserve-3d;transition:transform .25s ease-out;box-shadow:34px 44px 80px #000a,-8px -8px 40px #ffb02022}
+.screen{height:100%;border-radius:28px;background:linear-gradient(170deg,#1b2450,#101736 55%,#0b1020);padding:20px 18px;display:flex;flex-direction:column;gap:12px;overflow:hidden}
+.screen .bar{height:8px;width:44%;border-radius:99px;background:#ffffff2e;margin:0 auto}
+.screen .brand{font-weight:800;font-size:1.05rem}.screen .brand span{color:var(--acc)}
+.screen h4{font-size:1.35rem;line-height:1.2}.screen h4 em{font-style:normal;color:var(--acc)}
+.screen p{color:var(--mut);font-size:.85rem;margin:0}
+.chip{align-self:flex-start;background:#2ee6a81f;color:var(--ok);border:1px solid #2ee6a855;font-size:.72rem;font-weight:700;padding:4px 10px;border-radius:999px}
+.screen .cta-m{margin-top:auto;background:#25d366;color:#062b16;font-weight:800;text-align:center;padding:12px;border-radius:999px;font-size:.92rem}
+.mini{display:grid;grid-template-columns:1fr 1fr;gap:10px}.mini div{background:#ffffff0d;border:1px solid #ffffff14;border-radius:14px;padding:10px;font-size:.78rem;color:var(--mut)}.mini b{display:block;color:var(--ink);font-size:.95rem}
+.counters{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px;text-align:center}
+.counter{background:var(--card);border:1px solid #ffffff14;border-radius:var(--r);padding:22px 12px}
+.counter .n{font-size:2.1rem;font-weight:800;background:linear-gradient(90deg,var(--acc),var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.counter p{color:var(--mut);font-size:.9rem}
+.reveal{transition-delay:calc(var(--i,0)*90ms)}
+@media(prefers-reduced-motion:reduce){.phone{transform:none;transition:none}.orb{display:none}}
 @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.card:hover{transform:none}}
 </style></head><body>
 <header><div class="wrap nav"><div class="logo">HaPpy<span>Web</span></div><a class="btn" href="https://wa.me/5353332747?text=Hola%2C%20quiero%20una%20p%C3%A1gina%20para%20mi%20negocio">WhatsApp</a></div></header>
-<div class="hero"><div class="wrap">
+<div class="hero"><div class="orb orb1" data-parallax="0.12"></div><div class="orb orb2" data-parallax="-0.08"></div><div class="wrap hero-grid">
+<div>
 <h1>Tu negocio, visible en Google<br>y en la <em>inteligencia artificial</em>, en 5 días</h1>
-<p>Páginas rápidas pensadas para el móvil, con menú o catálogo y pedidos por WhatsApp. Sin costos de hosting, sin complicaciones y con precio cerrado por escrito.</p>
+<p style="margin-inline:0">Páginas rápidas pensadas para el móvil, con menú o catálogo y pedidos por WhatsApp. Sin costos de hosting, sin complicaciones y con precio cerrado por escrito.</p>
 <a class="btn" href="https://wa.me/5353332747?text=Hola%2C%20quiero%20mi%20auditor%C3%ADa%20gratis%20de%20visibilidad%20IA">Pedir auditoría gratis</a>
 <a class="btn ghost" href="#ejemplos">Ver ejemplos</a>
-<div class="badges"><span><b>✓</b> Primera versión en 5 días</span><span><b>✓</b> Sin hosting</span><span><b>✓</b> 50% al empezar, 50% al publicar</span></div>
+<div class="badges" style="justify-content:flex-start"><span><b>✓</b> Primera versión en 5 días</span><span><b>✓</b> Sin hosting</span><span><b>✓</b> 50% al empezar, 50% al publicar</span></div>
+</div>
+<div class="scene"><a class="phone" id="tilt" href="https://hiosvany83.github.io/possible-impossible/" aria-label="Ver trabajo real Possible and Impossible">
+<div class="screen"><div class="bar"></div><span class="chip">Trabajo real · en vivo</span>
+<div class="brand">Possible <span>&amp;</span> Impossible</div>
+<h4>Tu negocio, <em>visible</em> donde buscan tus clientes</h4>
+<p>Página real de un cliente real. Tócala y comprueba la velocidad desde tu teléfono.</p>
+<div class="mini"><div><b>5 días</b>primera versión</div><div><b>$0</b>de hosting</div><div><b>WhatsApp</b>pedidos directos</div><div><b>Google + IA</b>visibilidad</div></div>
+<div class="cta-m">Ver la página real →</div></div></a></div>
 </div></div>
+<section style="padding:34px 0 6px"><div class="wrap counters reveal">
+<div class="counter"><div class="n"><span data-count="5">0</span> días</div><p>primera versión de tu página</p></div>
+<div class="counter"><div class="n">$<span data-count="0">0</span></div><p>costos de hosting, para siempre</p></div>
+<div class="counter"><div class="n"><span data-count="3">0</span> IA</div><p>ChatGPT, Gemini y Google revisados</p></div>
+<div class="counter"><div class="n"><span data-count="50">0</span>/50</div><p>pagas la mitad al publicar</p></div>
+</div></section>
 <section><div class="wrap reveal"><span class="tag">Trabajo real</span><h2>Possible &amp; Impossible</h2>
 <p class="sub">Página real creada para un negocio real, no una plantilla de demostración. Así puede verse la tuya: clara, rápida y lista para recibir clientes.</p>
 <div class="card hero-case"><h3>Visítala en vivo</h3><p>Comprueba la velocidad y el diseño desde tu propio teléfono.</p>
@@ -76,6 +113,7 @@ footer{padding:34px 0;color:var(--mut);font-size:.92rem;border-top:1px solid #ff
 <details><summary>¿Tengo que pagar hosting cada mes?</summary><p>No. La página queda publicada sin costos de hosting. El mantenimiento de $25/mes es opcional.</p></details>
 <details><summary>¿Garantizan que la IA me recomiende?</summary><p>Nadie puede garantizarlo honestamente. Medimos cómo apareces en ChatGPT, Gemini y Google, corregimos lo que falta y te reportamos cada mes con capturas reales.</p></details>
 <details><summary>¿Cómo pago desde EE. UU. o España?</summary><p>50% para empezar y 50% al publicar, por las vías acordadas por escrito antes de comenzar.</p></details>
+<details><summary>¿Y el código QR para mi local?</summary><p>Incluido en el paquete: QR a tu menú, QR a tu WhatsApp y QR a tus reseñas de Google, listos para imprimir en mesa, mostrador y recibos. Suelto, $49.</p></details>
 <details><summary>¿También venden plantillas y productos digitales?</summary><p>Sí, en nuestra tienda: <a href="https://happyenergy.sell.app" style="color:var(--acc);font-weight:700">happyenergy.sell.app</a>.</p></details>
 </div></section>
 <section class="cta"><div class="wrap reveal"><h2>¿Empezamos con tu auditoría gratis?</h2>
@@ -86,4 +124,19 @@ footer{padding:34px 0;color:var(--mut);font-size:.92rem;border-top:1px solid #ff
 <script>
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+document.querySelectorAll('.reveal').forEach((el,i)=>el.style.setProperty('--i',i%4));
+const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;cio.unobserve(e.target);
+const end=+e.target.dataset.count;if(rm||end===0){e.target.textContent=end;return}
+const t0=performance.now();const tick=t=>{const k=Math.min(1,(t-t0)/1100);e.target.textContent=Math.round(end*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(tick)};requestAnimationFrame(tick)}),{threshold:.5});
+document.querySelectorAll('[data-count]').forEach(el=>cio.observe(el));
+const phone=document.getElementById('tilt');
+if(phone&&!rm&&matchMedia('(pointer:fine)').matches){const sc=phone.parentElement;
+sc.addEventListener('pointermove',e=>{const r=sc.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
+phone.style.transform=`rotateY(${-14+x*22}deg) rotateX(${6-y*16}deg) translateY(-4px)`});
+sc.addEventListener('pointerleave',()=>phone.style.transform='');}
+if(!rm){const orbs=document.querySelectorAll('[data-parallax]');let ticking=false;
+addEventListener('scroll',()=>{if(ticking)return;ticking=true;requestAnimationFrame(()=>{const y=scrollY;
+orbs.forEach(o=>o.style.transform=`translateY(${y*+o.dataset.parallax}px)`);ticking=false})},{passive:true});}
+
 </script></body></html>
