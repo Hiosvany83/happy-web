@@ -1,184 +1,267 @@
 <!DOCTYPE html>
-<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>HaPpy Web — Tu negocio visible en Google y en la IA</title>
-<meta name="description" content="Páginas web para pequeños negocios en español: rápidas en el móvil, pedidos por WhatsApp, sin hosting, visibles en Google y en IA. Primera versión en 5 días.">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,900&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<meta name="description" content="Páginas web y catálogos digitales para negocios hispanos en EE. UU. y España. Primera versión en 5 días, sin costo de hosting, pedidos por WhatsApp y visibilidad en Google y la IA.">
+<meta name="theme-color" content="#0e0d0b">
+<meta property="og:type" content="website">
+<meta property="og:title" content="HaPpy Web — Tu negocio visible en Google y en la IA">
+<meta property="og:description" content="Primera versión en 5 días. Sin hosting. WhatsApp directo. Desde $150.">
+<meta property="og:image" content="https://hiosvany83.github.io/sabor-demo/assets/img/hero.jpg">
+<meta property="og:url" content="https://hiosvany83.github.io/happy-web/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230e0d0b'/%3E%3Ctext x='32' y='44' font-family='Georgia' font-size='34' font-weight='900' fill='%23e8b34b' text-anchor='middle'%3EH%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,900&family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"HaPpy Web","description":"Páginas web y catálogos digitales para negocios hispanos en EE. UU. y España, sin costo de hosting.","url":"https://hiosvany83.github.io/happy-web/","email":"hgomezlabrada@gmail.com","telephone":"+53 5333 2747","priceRange":"$150 - $600","areaServed":["US","ES"],"address":{"@type":"PostalAddress","addressLocality":"La Habana","addressCountry":"CU"}}
+</script>
 <style>
-:root{--bg:#0b1020;--card:#141b33;--ink:#f4f6ff;--mut:#aab4d6;--acc:#ffb020;--acc2:#ff5c39;--ok:#2ee6a8;--r:18px}
-*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
-a{color:inherit;text-decoration:none}.wrap{max-width:1080px;margin:auto;padding:0 20px}
-header{position:sticky;top:0;background:rgba(11,16,32,.88);backdrop-filter:blur(10px);z-index:9;border-bottom:1px solid #ffffff14}
-.nav{display:flex;justify-content:space-between;align-items:center;padding:14px 0}.logo{font-weight:800;font-size:1.25rem}.logo span{color:var(--acc)}
-.btn{display:inline-block;background:linear-gradient(135deg,var(--acc),var(--acc2));color:#141414;font-weight:800;padding:14px 26px;border-radius:999px;box-shadow:0 10px 30px #ff5c3940;transition:transform .2s}
-.btn:hover{transform:translateY(-2px)}.btn.ghost{background:transparent;color:var(--ink);border:1px solid #ffffff33;box-shadow:none}
-.hero{padding:72px 0 56px;text-align:center;background:radial-gradient(700px 380px at 50% -60px,#ffb02033,transparent),radial-gradient(600px 340px at 85% 10%,#ff5c3926,transparent)}
-.hero h1{font-size:clamp(2rem,6vw,3.4rem);line-height:1.12;letter-spacing:-.02em}.hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--acc),var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent}
-.hero p{color:var(--mut);max-width:640px;margin:18px auto 28px;font-size:1.08rem}
-.badges{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:26px;color:var(--mut);font-size:.92rem}.badges b{color:var(--ok)}
-section{padding:56px 0}h2{font-size:clamp(1.5rem,4vw,2.1rem);margin-bottom:8px}.sub{color:var(--mut);margin-bottom:28px;max-width:680px}
-.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));perspective:900px}
-.card{background:var(--card);border:1px solid #ffffff14;border-radius:var(--r);padding:24px;transition:transform .35s,border-color .35s;transform-style:preserve-3d}
-.card:hover{transform:rotateX(4deg) rotateY(-5deg) translateY(-4px);border-color:#ffb02066}
-.tag{display:inline-block;font-size:.75rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--acc);border:1px solid #ffb02055;padding:3px 10px;border-radius:999px;margin-bottom:12px}
-.card h3{margin-bottom:8px}.card p{color:var(--mut);font-size:.96rem}.card a.more{color:var(--acc);font-weight:700;display:inline-block;margin-top:14px}
-.hero-case{border:1px solid #ffb02055;background:linear-gradient(160deg,#1a2142,#141b33)}
-.price{font-size:2.2rem;font-weight:800}.anchor{color:var(--mut);text-decoration:line-through;font-size:.95rem}
-ul{list-style:none;padding:0;margin:14px 0}li{padding:5px 0 5px 26px;position:relative;color:#dbe1f7}li::before{content:"✓";position:absolute;left:0;color:var(--ok);font-weight:800}
-.founder{background:#ffb0201a;border:1px dashed #ffb02088;border-radius:var(--r);padding:20px;margin-top:22px}
-details{background:var(--card);border:1px solid #ffffff14;border-radius:14px;padding:16px 20px;margin-bottom:12px}summary{cursor:pointer;font-weight:700}details p{color:var(--mut);margin-top:10px}
-.steps{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}.step b.num{display:inline-grid;place-items:center;width:38px;height:38px;border-radius:50%;background:linear-gradient(135deg,var(--acc),var(--acc2));color:#141414;margin-bottom:10px}
-.cta{text-align:center;background:radial-gradient(600px 300px at 50% 120%,#ff5c3933,transparent);border-top:1px solid #ffffff14}
-footer{padding:34px 0;color:var(--mut);font-size:.92rem;border-top:1px solid #ffffff14}
-.wa{position:fixed;right:18px;bottom:18px;z-index:10;background:#25d366;color:#062b16;font-weight:800;padding:14px 20px;border-radius:999px;box-shadow:0 12px 30px #0008}
-.reveal{opacity:0;transform:translateY(22px);transition:opacity .6s,transform .6s}.reveal.in{opacity:1;transform:none}
-
-.hero{position:relative;overflow:hidden;text-align:left}
-.orb{position:absolute;border-radius:50%;filter:blur(50px);opacity:.5;pointer-events:none;will-change:transform}
-.orb1{width:340px;height:340px;background:#ffb02055;top:-120px;left:-80px}.orb2{width:280px;height:280px;background:#ff5c394d;top:40px;right:-60px}
-.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center;position:relative}
-@media(max-width:820px){.hero-grid{grid-template-columns:1fr;text-align:center}.badges{justify-content:center}}
-.scene{perspective:1100px;display:grid;place-items:center}
-.phone{width:min(300px,80vw);aspect-ratio:9/18.5;background:#0e1430;border:1px solid #ffffff2a;border-radius:38px;padding:14px;transform:rotateY(-14deg) rotateX(6deg);transform-style:preserve-3d;transition:transform .25s ease-out;box-shadow:34px 44px 80px #000a,-8px -8px 40px #ffb02022}
-.screen{height:100%;border-radius:28px;background:linear-gradient(170deg,#1b2450,#101736 55%,#0b1020);padding:20px 18px;display:flex;flex-direction:column;gap:12px;overflow:hidden}
-.screen .bar{height:8px;width:44%;border-radius:99px;background:#ffffff2e;margin:0 auto}
-.screen .brand{font-weight:800;font-size:1.05rem}.screen .brand span{color:var(--acc)}
-.screen h4{font-size:1.35rem;line-height:1.2}.screen h4 em{font-style:normal;color:var(--acc)}
-.screen p{color:var(--mut);font-size:.85rem;margin:0}
-.chip{align-self:flex-start;background:#2ee6a81f;color:var(--ok);border:1px solid #2ee6a855;font-size:.72rem;font-weight:700;padding:4px 10px;border-radius:999px}
-.screen .cta-m{margin-top:auto;background:#25d366;color:#062b16;font-weight:800;text-align:center;padding:12px;border-radius:999px;font-size:.92rem}
-.mini{display:grid;grid-template-columns:1fr 1fr;gap:10px}.mini div{background:#ffffff0d;border:1px solid #ffffff14;border-radius:14px;padding:10px;font-size:.78rem;color:var(--mut)}.mini b{display:block;color:var(--ink);font-size:.95rem}
-.counters{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px;text-align:center}
-.counter{background:var(--card);border:1px solid #ffffff14;border-radius:var(--r);padding:22px 12px}
-.counter .n{font-size:2.1rem;font-weight:800;background:linear-gradient(90deg,var(--acc),var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent}
-.counter p{color:var(--mut);font-size:.9rem}
-.reveal{transition-delay:calc(var(--i,0)*90ms)}
-@media(prefers-reduced-motion:reduce){.phone{transform:none;transition:none}.orb{display:none}}
-@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.card:hover{transform:none}}
-
-body{font-family:Inter,system-ui,sans-serif}
-h1,h2,.price,.logo{font-family:Fraunces,Georgia,serif}
-.hero{min-height:100svh;display:grid;align-items:center;padding:110px 0 70px;background:#070b18}
-.hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#070b18f2 20%,#070b1899 60%,#070b1833),linear-gradient(0deg,#070b18,transparent 45%)}
-.hero-grid{z-index:2}.hero h1{font-size:clamp(2.7rem,7.5vw,5.2rem);font-weight:900;line-height:.98}
-.marquee{overflow:hidden;border-block:1px solid #ffffff1f;padding:16px 0;background:#0d1430;white-space:nowrap}
-.marquee-track{display:inline-block;font-family:Fraunces,serif;font-size:1.4rem;animation:mq 26s linear infinite}
-.marquee span{margin:0 26px;color:var(--mut)}.marquee b{color:var(--acc)}
+:root{--ink:#0e0d0b;--paper:#f6f1e7;--gold:#e8b34b;--terra:#c65a2e;--mut:#8a8172;--line:rgba(246,241,231,.14);--card:#171512}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--ink);color:var(--paper);font-family:Inter,system-ui,sans-serif;line-height:1.55;overflow-x:hidden}
+h1,h2,h3,.serif{font-family:Fraunces,Georgia,serif;line-height:1.02;letter-spacing:-.01em}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.eyebrow{text-transform:uppercase;letter-spacing:.28em;font-size:.72rem;font-weight:800;color:var(--gold)}
+.btn{display:inline-flex;align-items:center;gap:.6rem;background:var(--gold);color:#171207;font-weight:800;padding:1rem 1.7rem;border-radius:999px;transition:transform .25s,box-shadow .25s;box-shadow:0 10px 34px rgba(232,179,75,.28)}
+.btn:hover{transform:translateY(-3px);box-shadow:0 18px 44px rgba(232,179,75,.4)}
+.btn.ghost{background:transparent;color:var(--paper);border:1px solid var(--line);box-shadow:none}
+header{position:fixed;inset:0 0 auto;z-index:50;backdrop-filter:blur(14px);background:rgba(14,13,11,.55);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:.9rem 0}
+.logo{font-family:Fraunces,serif;font-weight:900;font-size:1.45rem}
+.logo b{color:var(--gold)}
+.logo small{display:block;font-family:Inter;font-size:.58rem;letter-spacing:.34em;text-transform:uppercase;color:var(--mut);font-weight:600}
+.nav nav{display:flex;gap:1.6rem;font-size:.9rem;font-weight:600}
+.nav nav a{opacity:.85}.nav nav a:hover{opacity:1;color:var(--gold)}
+@media(max-width:760px){.nav nav{display:none}}
+.hero{min-height:100svh;display:flex;align-items:center;position:relative;padding:7.5rem 0 5rem}
+.hero-bg{position:absolute;inset:0;overflow:hidden}
+.hero-bg img{width:100%;height:118%;object-fit:cover;filter:saturate(1.05)}
+.hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(14,13,11,.94) 8%,rgba(14,13,11,.72) 48%,rgba(14,13,11,.25)),linear-gradient(0deg,var(--ink),transparent 42%)}
+.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.25fr .75fr;gap:3rem;align-items:center}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(2.9rem,8.5vw,6.2rem);font-weight:900;margin:1.1rem 0 1.3rem}
+.hero h1 em{font-style:italic;color:var(--gold)}
+.hero p.lead{font-size:clamp(1.05rem,2.2vw,1.3rem);color:#ddd4c2;max-width:34rem}
+.cta-row{display:flex;flex-wrap:wrap;gap:1rem;margin:2.1rem 0 1.6rem}
+.badges{display:flex;flex-wrap:wrap;gap:.55rem}
+.badges span{border:1px solid var(--line);border-radius:999px;padding:.42rem .9rem;font-size:.8rem;font-weight:600;background:rgba(14,13,11,.45)}
+.phone{justify-self:center;width:min(300px,78vw);aspect-ratio:9/18.5;background:#111;border:1px solid rgba(246,241,231,.25);border-radius:42px;padding:12px;box-shadow:0 50px 110px rgba(0,0,0,.65);transform-style:preserve-3d;will-change:transform}
+.phone-in{height:100%;border-radius:32px;overflow:hidden;position:relative;background:var(--card)}
+.phone-in img{height:58%;width:100%;object-fit:cover}
+.phone-body{padding:1.05rem}
+.phone-body h3{font-size:1.35rem;margin:.35rem 0 .4rem}
+.phone-body p{font-size:.85rem;color:#cfc5ae}
+.mini{display:grid;grid-template-columns:1fr 1fr;gap:.5rem;margin-top:.9rem;font-size:.72rem;font-weight:700}
+.mini span{background:rgba(232,179,75,.13);color:var(--gold);border-radius:10px;padding:.5rem;text-align:center}
+.marquee{border-block:1px solid var(--line);padding:1.05rem 0;overflow:hidden;white-space:nowrap;background:#12100d}
+.marquee-track{display:inline-block;animation:mq 26s linear infinite;font-family:Fraunces,serif;font-size:1.25rem;font-weight:600}
+.marquee-track i{color:var(--gold);font-style:normal;margin:0 1.1rem}
 @keyframes mq{to{transform:translateX(-50%)}}
-section.full{min-height:92svh;display:grid;align-items:center}
-.imgcard{padding:0;overflow:hidden}.imgcard img{width:100%;height:210px;object-fit:cover;display:block;transition:transform .6s cubic-bezier(.2,.8,.2,1)}
-.imgcard:hover img{transform:scale(1.07)}.imgcard .pad{padding:22px}
-.bigcase{position:relative;border-radius:26px;overflow:hidden;min-height:480px;display:grid;align-items:end;border:1px solid #ffffff22}
-.bigcase img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.bigcase .over{position:relative;padding:34px;background:linear-gradient(transparent,#070b18ee 55%)}
-.cursor-glow{position:fixed;width:520px;height:520px;border-radius:50%;pointer-events:none;background:radial-gradient(circle,#ffb02014,transparent 65%);transform:translate(-50%,-50%);z-index:1;display:none}
-@media(pointer:fine){.cursor-glow{display:block}}
-.btn{position:relative;overflow:hidden}.btn::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,#ffffff55,transparent 70%);transform:translateX(-120%);transition:transform .6s}
-.btn:hover::after{transform:translateX(120%)}
-.reveal{opacity:1;transform:none} /* fallback sin JS/GSAP */
-.gsap-on .reveal{opacity:0}
-@media(max-width:820px){.hero{min-height:92svh}.hero-bg{opacity:.42}.bigcase{min-height:400px}}
-@media(prefers-reduced-motion:reduce){.marquee-track{animation:none}.imgcard img{transition:none}.cursor-glow{display:none}}
-</style></head><body>
-<header><div class="wrap nav"><div class="logo">HaPpy<span>Web</span></div><a class="btn" href="https://wa.me/5353332747?text=Hola%2C%20quiero%20una%20p%C3%A1gina%20para%20mi%20negocio">WhatsApp</a></div></header>
-<div class="hero"><img class="hero-bg" src="https://hiosvany83.github.io/sabor-demo/assets/img/hero.jpg" alt="Restaurante demo Sabor" fetchpriority="high"><div class="orb orb1" data-parallax="0.12"></div><div class="orb orb2" data-parallax="-0.08"></div><div class="wrap hero-grid">
+section{padding:clamp(4.5rem,10vw,8rem) 0}
+.sec-head{max-width:46rem;margin-bottom:3rem}
+.sec-head h2{font-size:clamp(2.2rem,5.5vw,4rem);font-weight:900;margin:.8rem 0 1rem}
+.sec-head p{color:#cfc5ae;font-size:1.08rem}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+@media(max-width:760px){.stats{grid-template-columns:1fr 1fr}}
+.stat{background:var(--ink);padding:2rem 1.4rem}
+.stat b{font-family:Fraunces,serif;font-size:clamp(2rem,5vw,3.2rem);color:var(--gold);display:block}
+.stat span{color:var(--mut);font-size:.88rem;font-weight:600}
+.case{position:relative;border-radius:28px;overflow:hidden;min-height:520px;display:flex;align-items:flex-end}
+.case img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.case::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(14,13,11,.94),rgba(14,13,11,.15) 62%)}
+.case-body{position:relative;z-index:2;padding:clamp(1.6rem,4vw,3.2rem);max-width:44rem}
+.case-body h3{font-size:clamp(2rem,5vw,3.6rem);margin:.7rem 0}
+.case-body p{color:#e2d9c6;margin-bottom:1.4rem}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+@media(max-width:820px){.grid{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:24px;overflow:hidden;transition:transform .35s,border-color .35s}
+.card:hover{transform:translateY(-8px);border-color:rgba(232,179,75,.5)}
+.card .ph{height:250px;overflow:hidden}
+.card .ph img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.card:hover .ph img{transform:scale(1.08)}
+.card-body{padding:1.7rem}
+.card-body h3{font-size:1.7rem;margin:.5rem 0 .55rem}
+.card-body p{color:#cfc5ae;margin-bottom:1.1rem}
+.link{font-weight:800;color:var(--gold)}
+.tag{font-size:.7rem;letter-spacing:.24em;text-transform:uppercase;font-weight:800;color:var(--terra)}
+.offer{background:linear-gradient(135deg,#1d180f,#12100d);border:1px solid rgba(232,179,75,.35);border-radius:30px;padding:clamp(2rem,5vw,4rem);display:grid;grid-template-columns:1.2fr .8fr;gap:2.5rem}
+@media(max-width:860px){.offer{grid-template-columns:1fr}}
+.offer h2{font-size:clamp(2.1rem,5vw,3.6rem);margin:.8rem 0 1rem}
+.offer ul{list-style:none;display:grid;gap:.8rem;color:#e2d9c6}
+.offer li::before{content:"— ";color:var(--gold);font-weight:800}
+.price-founder{background:rgba(232,179,75,.1);border:1px dashed rgba(232,179,75,.55);border-radius:20px;padding:1.6rem;align-self:center}
+.price-founder b{font-family:Fraunces,serif;font-size:2.6rem;color:var(--gold)}
+.prices{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+@media(max-width:900px){.prices{grid-template-columns:1fr}}
+.plan{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:2.2rem;position:relative}
+.plan.hot{border-color:var(--gold);background:linear-gradient(180deg,#211a0f,var(--card))}
+.plan .amount{font-family:Fraunces,serif;font-size:3.4rem;font-weight:900;margin:.6rem 0}
+.plan .anchor{color:var(--mut);font-size:.9rem}
+.plan .anchor s{color:var(--terra)}
+.plan ul{list-style:none;display:grid;gap:.65rem;margin:1.4rem 0 1.8rem;color:#ddd4c2}
+.plan li::before{content:"✓ ";color:var(--gold);font-weight:800}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem}
+@media(max-width:900px){.steps{grid-template-columns:1fr 1fr}}
+@media(max-width:540px){.steps{grid-template-columns:1fr}}
+.step{border-top:2px solid var(--gold);padding-top:1.3rem}
+.step b{font-family:Fraunces,serif;font-size:2.4rem;color:var(--gold)}
+.step h3{font-size:1.3rem;margin:.5rem 0}
+.step p{color:#cfc5ae}
+details{border-bottom:1px solid var(--line);padding:1.35rem 0}
+summary{cursor:pointer;font-family:Fraunces,serif;font-size:1.35rem;font-weight:600;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";float:right;color:var(--gold);font-size:1.6rem}
+details p{color:#cfc5ae;padding-top:.8rem;max-width:52rem}
+.final{text-align:center;position:relative;overflow:hidden}
+.final h2{font-size:clamp(2.6rem,7vw,5.4rem);font-weight:900;margin:1rem auto 1.4rem;max-width:14ch}
+.final p{color:#cfc5ae;max-width:36rem;margin:0 auto 2.2rem}
+footer{border-top:1px solid var(--line);padding:2.6rem 0;color:var(--mut);font-size:.9rem}
+.foot{display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between}
+.wa{position:fixed;right:1.1rem;bottom:1.1rem;z-index:60;background:#25d366;color:#062b16;font-weight:800;border-radius:999px;padding:.95rem 1.35rem;box-shadow:0 16px 40px rgba(0,0,0,.45);display:flex;gap:.55rem;align-items:center}
+.wa svg{width:20px;height:20px;fill:currentColor}
+.gsap-on .reveal{opacity:0;transform:translateY(44px)}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.gsap-on .reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="logo" href="#">Ha<b>P</b>py Web<small>Visible · Rápida · Tuya</small></a>
+<nav><a href="#trabajo">Trabajo real</a><a href="#ejemplos">Ejemplos</a><a href="#ia">Visibilidad IA</a><a href="#precios">Precios</a><a href="#faq">Preguntas</a></nav>
+<a class="btn" style="padding:.65rem 1.2rem" href="https://wa.me/5353332747?text=Hola%2C%20quiero%20una%20p%C3%A1gina%20para%20mi%20negocio">WhatsApp</a>
+</div></header>
+<main>
+<section class="hero">
+<div class="hero-bg"><img src="https://hiosvany83.github.io/sabor-demo/assets/img/hero.jpg" alt="Restaurante con página web profesional" fetchpriority="high"></div>
+<div class="wrap hero-grid">
 <div>
-<h1>Tu negocio, visible en Google<br>y en la <em>inteligencia artificial</em>, en 5 días</h1>
-<p style="margin-inline:0">Páginas rápidas pensadas para el móvil, con menú o catálogo y pedidos por WhatsApp. Sin costos de hosting, sin complicaciones y con precio cerrado por escrito.</p>
-<a class="btn" href="https://wa.me/5353332747?text=Hola%2C%20quiero%20mi%20auditor%C3%ADa%20gratis%20de%20visibilidad%20IA">Pedir auditoría gratis</a>
-<a class="btn ghost" href="#ejemplos">Ver ejemplos</a>
-<div class="badges" style="justify-content:flex-start"><span><b>✓</b> Primera versión en 5 días</span><span><b>✓</b> Sin hosting</span><span><b>✓</b> 50% al empezar, 50% al publicar</span></div>
+<p class="eyebrow reveal">Páginas para negocios hispanos en EE. UU. y España</p>
+<h1 class="reveal">Tu negocio, visible en Google y en la <em>inteligencia artificial</em>, en 5 días.</h1>
+<p class="lead reveal">Una página rápida, hermosa y pensada para el teléfono de tus clientes: menú, fotos, precios y pedidos por WhatsApp. Sin costo de hosting. Sin tecnicismos. Pagas la segunda mitad solo cuando esté publicada.</p>
+<div class="cta-row reveal">
+<a class="btn" href="https://wa.me/5353332747?text=Hola%2C%20quiero%20mi%20auditor%C3%ADa%20gratis%20de%20visibilidad%20IA">Auditoría gratis de visibilidad</a>
+<a class="btn ghost" href="#trabajo">Ver trabajo real</a>
 </div>
-<div class="scene"><a class="phone" id="tilt" href="https://hiosvany83.github.io/possible-impossible/" aria-label="Ver trabajo real Possible and Impossible">
-<div class="screen"><div class="bar"></div><span class="chip">Trabajo real · en vivo</span>
-<div class="brand">Possible <span>&amp;</span> Impossible</div>
-<h4>Tu negocio, <em>visible</em> donde buscan tus clientes</h4>
-<p>Página real de un cliente real. Tócala y comprueba la velocidad desde tu teléfono.</p>
-<div class="mini"><div><b>5 días</b>primera versión</div><div><b>$0</b>de hosting</div><div><b>WhatsApp</b>pedidos directos</div><div><b>Google + IA</b>visibilidad</div></div>
-<div class="cta-m">Ver la página real →</div></div></a></div>
-</div></div>
-<div class="marquee" aria-hidden="true"><div class="marquee-track"><span>Visible en <b>Google</b></span><span>Recomendado por la <b>IA</b></span><span>Pedidos por <b>WhatsApp</b></span><span>Primera versión en <b>5 días</b></span><span><b>$0</b> de hosting</span><span>Visible en <b>Google</b></span><span>Recomendado por la <b>IA</b></span><span>Pedidos por <b>WhatsApp</b></span><span>Primera versión en <b>5 días</b></span><span><b>$0</b> de hosting</span></div></div>
-<section style="padding:34px 0 6px"><div class="wrap counters reveal">
-<div class="counter"><div class="n"><span data-count="5">0</span> días</div><p>primera versión de tu página</p></div>
-<div class="counter"><div class="n">$<span data-count="0">0</span></div><p>costos de hosting, para siempre</p></div>
-<div class="counter"><div class="n"><span data-count="3">0</span> IA</div><p>ChatGPT, Gemini y Google revisados</p></div>
-<div class="counter"><div class="n"><span data-count="50">0</span>/50</div><p>pagas la mitad al publicar</p></div>
-</div></section>
-<section><div class="wrap reveal"><span class="tag">Trabajo real</span><h2>Possible &amp; Impossible</h2>
-<p class="sub">Página real creada para un negocio real, no una plantilla de demostración. Así puede verse la tuya: clara, rápida y lista para recibir clientes.</p>
-<div class="bigcase"><img src="https://hiosvany83.github.io/sabor-demo/assets/img/interior.jpg" alt="Interior de restaurante demo" loading="lazy"><div class="over"><h3>Visítala en vivo</h3><p>Comprueba la velocidad y el diseño desde tu propio teléfono.</p>
-<a class="more" href="https://hiosvany83.github.io/possible-impossible/">Abrir Possible &amp; Impossible →</a></div></div></div></section>
-<section id="ejemplos" class="full"><div class="wrap reveal"><h2>Ejemplos por sector</h2>
-<p class="sub">Demostraciones etiquetadas para que veas cómo quedaría tu negocio. Cada página se hace a medida, con tus fotos, tus precios y tu WhatsApp.</p>
-<div class="grid">
-<div class="card imgcard"><img src="https://hiosvany83.github.io/sabor-demo/assets/img/pasta.jpg" alt="Demo Sabor" loading="lazy"><div class="pad"><span class="tag">Demo · Restaurante</span><h3>Sabor</h3><p>Menú, fotos y pedidos por WhatsApp en una página editorial rápida.</p><a class="more" href="https://hiosvany83.github.io/sabor-demo/">Ver demo →</a></div></div>
-<div class="card imgcard"><img src="https://hiosvany83.github.io/sabor-demo/assets/img/chef.jpg" alt="Demo Barbería" loading="lazy"><div class="pad"><span class="tag">Demo · Barbería</span><h3>Barbería</h3><p>Servicios, precios y reserva directa por WhatsApp.</p><a class="more" href="https://hiosvany83.github.io/barberia-demo/">Ver demo →</a></div></div>
-<div class="card imgcard"><img src="https://hiosvany83.github.io/happy-web/clinica-template/assets/img/facility-consultation.jpg" alt="Demo VidaPlena" loading="lazy"><div class="pad"><span class="tag">Demo · Clínica</span><h3>VidaPlena</h3><p>Servicios médicos, equipo y contacto claro para pacientes.</p><a class="more" href="https://hiosvany83.github.io/happy-web/clinica-template/">Ver demo →</a></div></div>
-<div class="card imgcard"><img src="https://hiosvany83.github.io/happy-web/clinica-template/assets/img/facility-reception.jpg" alt="Demo Catálogo" loading="lazy"><div class="pad"><span class="tag">Demo · Catálogo</span><h3>Catálogo</h3><p>Productos con precios y pedido por WhatsApp, sin tienda complicada.</p><a class="more" href="https://hiosvany83.github.io/catalogo-demo/">Ver demo →</a></div></div>
+<div class="badges reveal"><span>Primera versión en 5 días</span><span>$0 de hosting</span><span>50% al empezar · 50% al publicar</span><span>En español, por escrito</span></div>
+</div>
+<a class="phone reveal" id="phone" href="https://hiosvany83.github.io/possible-impossible/" aria-label="Ver el trabajo real Possible and Impossible">
+<div class="phone-in">
+<img src="https://hiosvany83.github.io/sabor-demo/assets/img/interior.jpg" alt="Trabajo real entregado por HaPpy Web">
+<div class="phone-body">
+<p class="tag">Trabajo real entregado</p>
+<h3>Possible &amp; Impossible</h3>
+<p>Estudio de arquitectura y construcción: servicios, proyectos con fotos reales, productos con precios y contacto directo.</p>
+<div class="mini"><span>5 días</span><span>$0 hosting</span><span>WhatsApp</span><span>Google + IA</span></div>
+</div></div></a>
+</div>
+</section>
+<div class="marquee" aria-hidden="true"><div class="marquee-track" id="mq">Visible en Google<i>✦</i>Visible en la IA<i>✦</i>Pedidos por WhatsApp<i>✦</i>Primera versión en 5 días<i>✦</i>Sin costo de hosting<i>✦</i>Precios claros<i>✦</i></div></div>
+<section><div class="wrap">
+<div class="stats reveal">
+<div class="stat"><b><span data-count="5">5</span> días</b><span>primera versión en tu teléfono</span></div>
+<div class="stat"><b>$<span data-count="0">0</span></b><span>de hosting, para siempre</span></div>
+<div class="stat"><b><span data-count="3">3</span> IA</b><span>ChatGPT, Gemini y Google revisadas en tu auditoría</span></div>
+<div class="stat"><b>50/50</b><span>pagas el resto solo al publicar</span></div>
 </div></div></section>
-<section><div class="wrap reveal"><span class="tag">Oferta estrella</span><h2>Visibilidad en IA: que te recomiende ChatGPT</h2>
-<p class="sub">Tus clientes ya preguntan a ChatGPT, Gemini y Google qué negocio elegir. Revisamos gratis cómo apareces hoy, corregimos tu página y tu ficha de Google, y te enviamos cada mes capturas de lo que responde la IA. Sin promesas falsas: medimos, corregimos y reportamos.</p>
-<a class="btn" href="https://wa.me/5353332747?text=Hola%2C%20quiero%20mi%20auditor%C3%ADa%20gratis%20de%20visibilidad%20IA">Auditoría gratis por WhatsApp</a></div></section>
-<section id="precios" class="full"><div class="wrap reveal"><h2>Precios cerrados, sin sorpresas</h2>
-<p class="sub">En Miami una página profesional cuesta entre $400 y $800, y un sitio completo $1.500 o más. Nuestros precios son directos, sin agencia de por medio.</p>
+<section id="trabajo"><div class="wrap">
+<div class="sec-head reveal"><p class="eyebrow">Prueba, no promesas</p><h2>Esto no es una maqueta. Es trabajo entregado.</h2><p>Antes de contratar a nadie, mira una página real, en vivo, hecha para un negocio real. Tócala desde tu teléfono: así de rápido abrirá la tuya.</p></div>
+<a class="case reveal" href="https://hiosvany83.github.io/possible-impossible/">
+<img src="https://hiosvany83.github.io/sabor-demo/assets/img/interior.jpg" alt="Interior del negocio del caso real" loading="lazy">
+<div class="case-body"><p class="tag">Caso real · Arquitectura y construcción</p><h3>Possible &amp; Impossible</h3><p>Servicios, proyectos con fotos reales, productos con precios y contacto directo en un toque. Sin plantillas genéricas: el negocio, tal como es.</p><span class="btn">Ver el trabajo en vivo</span></div>
+</a></div></section>
+<section id="ejemplos"><div class="wrap">
+<div class="sec-head reveal"><p class="eyebrow">Ejemplos por sector</p><h2>Así podría verse la de tu negocio.</h2><p>Demostraciones etiquetadas con honestidad, con tus fotos y tus precios cuando sea la tuya.</p></div>
 <div class="grid">
-<div class="card"><h3>Una página</h3><div class="anchor">Mercado: $400–800</div><div class="price">$150</div><ul><li>Menú o catálogo completo</li><li>Pedidos por WhatsApp</li><li>Sin costos de hosting</li></ul></div>
-<div class="card"><h3>Hasta 5 páginas</h3><div class="anchor">Mercado: $699–1.500</div><div class="price">$350</div><ul><li>Inicio, servicios, fotos, contacto</li><li>Textos incluidos</li><li>Primera versión en 5 días</li></ul></div>
-<div class="card"><h3>Completa + visibilidad IA</h3><div class="anchor">Mercado: $1.500+</div><div class="price">$600</div><ul><li>Sitio completo con dominio</li><li>Configuración Google + IA</li><li>Mantenimiento $25/mes opcional</li></ul></div>
+<a class="card reveal" href="https://hiosvany83.github.io/sabor-demo/"><div class="ph"><img src="https://hiosvany83.github.io/sabor-demo/assets/img/pasta.jpg" alt="Demo restaurante Sabor" loading="lazy"></div><div class="card-body"><p class="tag">Demo · Restaurante</p><h3>Sabor — Restaurante &amp; Café</h3><p>Portada, menú, galería, reservas y modo oscuro. Para restaurantes que quieren verse profesionales y recibir pedidos.</p><span class="link">Ver la demo →</span></div></a>
+<a class="card reveal" href="https://hiosvany83.github.io/barberia-demo/"><div class="ph"><img src="https://hiosvany83.github.io/sabor-demo/assets/img/chef.jpg" alt="Demo barbería" loading="lazy"></div><div class="card-body"><p class="tag">Demo · Servicios</p><h3>Barbería y servicios</h3><p>Servicios con precios y reserva de turno por WhatsApp, en diseño oscuro premium. Barberías, salones y talleres.</p><span class="link">Ver la demo →</span></div></a>
+<a class="card reveal" href="https://hiosvany83.github.io/happy-web/clinica-template/"><div class="ph"><img src="https://hiosvany83.github.io/happy-web/clinica-template/assets/img/facility-consultation.jpg" alt="Demo clínica VidaPlena" loading="lazy"></div><div class="card-body"><p class="tag">Demo · Clínica</p><h3>VidaPlena — Clínica médica</h3><p>Servicios, equipo, horarios y cita por WhatsApp. Clara y profesional para clínicas y consultorios.</p><span class="link">Ver la demo →</span></div></a>
+<a class="card reveal" href="https://hiosvany83.github.io/catalogo-demo/"><div class="ph"><img src="https://hiosvany83.github.io/happy-web/clinica-template/assets/img/facility-reception.jpg" alt="Demo catálogo digital" loading="lazy"></div><div class="card-body"><p class="tag">Demo · Catálogo</p><h3>Catálogo digital con WhatsApp</h3><p>Productos con precios, horarios y botón de pedido. Perfecto para compartir en grupos, estados y QR en tu local.</p><span class="link">Ver la demo →</span></div></a>
+</div></div></section>
+<section id="ia"><div class="wrap"><div class="offer reveal">
+<div><p class="eyebrow">Oferta estrella</p><h2>¿La IA recomienda tu negocio… o al de enfrente?</h2>
+<ul>
+<li>Auditoría gratis: 5 preguntas reales de clientes en ChatGPT, Gemini y Google, con capturas.</li>
+<li>Arreglo de tu ficha de Google y tu página para que la IA pueda encontrarte y citarte.</li>
+<li>Reporte mensual breve con capturas. Sin promesas falsas: medimos, corregimos y reportamos.</li>
+<li>Kit QR incluido: menú, pedidos por WhatsApp y reseñas de Google en tu mostrador.</li>
+</ul>
+<div class="cta-row"><a class="btn" href="https://wa.me/5353332747?text=Hola%2C%20quiero%20mi%20auditor%C3%ADa%20gratis%20de%20visibilidad%20IA">Pedir mi auditoría gratis</a></div>
 </div>
-<div class="founder"><strong>Oferta fundador:</strong> los primeros 3 clientes del paquete de visibilidad IA pagan $299 de instalación y $99/mes durante 6 meses, a cambio de usar su caso como ejemplo. Después, $149/mes sin permanencia.</div>
+<div class="price-founder"><p class="tag">Precio fundador · Primeros 3 clientes</p><b>$299</b><p>+ $99/mes los primeros 6 meses. Página de una pantalla + visibilidad Google e IA. A cambio, uso tu caso como ejemplo.</p><p style="margin-top:.8rem;color:var(--mut)">Después: $399 + $149/mes, sin permanencia.</p></div>
+</div></div></section>
+<section id="precios"><div class="wrap">
+<div class="sec-head reveal"><p class="eyebrow">Precios claros</p><h2>Calidad de agencia. Precio de trato directo.</h2><p>En Miami, una página así cuesta $400–800 y un sitio de 5 páginas $699–1.500. Aquí tratas directamente con quien la hace, en español y por escrito.</p></div>
+<div class="prices">
+<div class="plan reveal"><p class="tag">Una página</p><div class="amount">$150</div><p class="anchor">En Miami: <s>$400–800</s></p><ul><li>Menú, carta o catálogo en una página</li><li>Pedidos y contacto por WhatsApp</li><li>Sin costo de hosting</li><li>Primera versión en 5 días</li></ul><a class="btn ghost" href="https://wa.me/5353332747?text=Hola%2C%20quiero%20una%20p%C3%A1gina%20para%20mi%20negocio">Empezar</a></div>
+<div class="plan hot reveal"><p class="tag">El favorito</p><div class="amount">$350</div><p class="anchor">Hasta 5 páginas · En Miami: <s>$699–1.500</s></p><ul><li>Tu negocio completo: servicios, fotos y precios</li><li>Visibilidad básica en Google</li><li>Botón WhatsApp y QR para tu local</li><li>Entrega en 7–10 días</li></ul><a class="btn" href="https://wa.me/5353332747?text=Hola%2C%20quiero%20una%20p%C3%A1gina%20para%20mi%20negocio">Empezar</a></div>
+<div class="plan reveal"><p class="tag">Completa</p><div class="amount">$600</div><p class="anchor">Con dominio y textos · En Miami: <s>$1.500+</s></p><ul><li>Hasta 5 páginas + dominio propio</li><li>Textos redactados para vender</li><li>Todo lo del plan favorito</li><li>Mantenimiento opcional $25/mes</li></ul><a class="btn ghost" href="https://wa.me/5353332747?text=Hola%2C%20quiero%20una%20p%C3%A1gina%20para%20mi%20negocio">Empezar</a></div>
+</div>
+<p class="reveal" style="margin-top:1.6rem;color:var(--mut)">Pago 50% al empezar y 50% al publicar, por PayPal o USDC. Productos digitales en <a class="link" href="https://happyenergy.sell.app">happyenergy.sell.app</a>.</p>
 </div></section>
-<section><div class="wrap reveal"><h2>Cómo funciona</h2><p class="sub">Todo por escrito, sin llamadas obligatorias.</p>
+<section><div class="wrap">
+<div class="sec-head reveal"><p class="eyebrow">Cómo funciona</p><h2>Cuatro pasos. Cero reuniones eternas.</h2></div>
 <div class="steps">
-<div class="card step"><b class="num">1</b><h3>Nos escribes</h3><p>Por WhatsApp o correo, con propuesta, precio y plazo cerrados.</p></div>
-<div class="card step"><b class="num">2</b><h3>Primera versión</h3><p>En 5 días ves tu página real y pides ajustes.</p></div>
-<div class="card step"><b class="num">3</b><h3>Publicación</h3><p>Entrega en 7–10 días. Pagas la segunda mitad al publicar.</p></div>
-<div class="card step"><b class="num">4</b><h3>Clientes</h3><p>Pedidos y reservas llegan directo a tu WhatsApp.</p></div>
+<div class="step reveal"><b>01</b><h3>Me escribes</h3><p>Por WhatsApp o correo me cuentas qué vendes, dónde estás y qué quieres mostrar.</p></div>
+<div class="step reveal"><b>02</b><h3>Me mandas material</h3><p>Tus fotos y precios, como te sea más cómodo. Si no tienes textos, los redacto contigo.</p></div>
+<div class="step reveal"><b>03</b><h3>Ves la primera versión</h3><p>En 5 días recibes el enlace y la ves funcionando en tu propio teléfono.</p></div>
+<div class="step reveal"><b>04</b><h3>Publicamos</h3><p>Revisas, ajusto y publico. La segunda mitad la pagas solo cuando esté en línea.</p></div>
 </div></div></section>
-<section><div class="wrap reveal"><h2>Preguntas frecuentes</h2>
-<details><summary>¿Y si no me gusta el resultado?</summary><p>Ves la primera versión en 5 días y pides ajustes antes de publicar. Solo pagas el 50% inicial para empezar y el resto cuando la página esté publicada y aprobada por ti.</p></details>
-<details><summary>¿Tengo que pagar hosting cada mes?</summary><p>No. La página queda publicada sin costos de hosting. El mantenimiento de $25/mes es opcional.</p></details>
-<details><summary>¿Garantizan que la IA me recomiende?</summary><p>Nadie puede garantizarlo honestamente. Medimos cómo apareces en ChatGPT, Gemini y Google, corregimos lo que falta y te reportamos cada mes con capturas reales.</p></details>
-<details><summary>¿Cómo pago desde EE. UU. o España?</summary><p>50% para empezar y 50% al publicar, por las vías acordadas por escrito antes de comenzar.</p></details>
-<details><summary>¿Y el código QR para mi local?</summary><p>Incluido en el paquete: QR a tu menú, QR a tu WhatsApp y QR a tus reseñas de Google, listos para imprimir en mesa, mostrador y recibos. Suelto, $49.</p></details>
-<details><summary>¿También venden plantillas y productos digitales?</summary><p>Sí, en nuestra tienda: <a href="https://happyenergy.sell.app" style="color:var(--acc);font-weight:700">happyenergy.sell.app</a>.</p></details>
+<section id="faq"><div class="wrap">
+<div class="sec-head reveal"><p class="eyebrow">Preguntas frecuentes</p><h2>Lo que todo dueño pregunta.</h2></div>
+<details class="reveal"><summary>¿De verdad no pago hosting?</summary><p>De verdad. Tu página queda publicada con enlace permanente sin costo mensual de hosting. Si quieres dominio propio, va incluido en el plan completo.</p></details>
+<details class="reveal"><summary>¿Qué garantía tengo?</summary><p>Primera versión en 5 días y pagas la segunda mitad solo al publicar. Si la primera versión no te convence, lo hablamos antes de seguir: no pagas el resto por algo que no te gusta.</p></details>
+<details class="reveal"><summary>¿La IA va a recomendar mi negocio?</summary><p>Nadie serio puede prometerlo. Lo que sí hago es medir cómo te ven ChatGPT, Gemini y Google, corregir lo que impide que te encuentren y reportarte con capturas cada mes.</p></details>
+<details class="reveal"><summary>¿Cómo pago desde EE. UU. o España?</summary><p>Por PayPal o USDC, 50% al empezar y 50% al publicar. Todo por escrito, con precio y plazo cerrados antes de empezar.</p></details>
+<details class="reveal"><summary>¿Y el código QR para mi local?</summary><p>Incluido en tu paquete: QR de menú, de pedidos por WhatsApp y de reseñas de Google para mostrador, mesas y recibos. Suelto, $49.</p></details>
 </div></section>
-<section class="cta"><div class="wrap reveal"><h2>¿Empezamos con tu auditoría gratis?</h2>
-<p class="sub" style="margin-inline:auto">Te mostramos cómo te ve hoy Google y la IA, sin compromiso.</p>
-<a class="btn" href="https://wa.me/5353332747?text=Hola%2C%20quiero%20mi%20auditor%C3%ADa%20gratis%20de%20visibilidad%20IA">Escribir por WhatsApp</a></div></section>
-<footer><div class="wrap">HaPpy Web · Páginas para pequeños negocios en español · <a href="mailto:hgomezlabrada@gmail.com">hgomezlabrada@gmail.com</a></div></footer>
-<a class="wa" href="https://wa.me/5353332747?text=Hola%2C%20quiero%20una%20p%C3%A1gina%20para%20mi%20negocio">WhatsApp</a>
-<script>
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
-document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
-const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
-document.querySelectorAll('.reveal').forEach((el,i)=>el.style.setProperty('--i',i%4));
-const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;cio.unobserve(e.target);
-const end=+e.target.dataset.count;if(rm||end===0){e.target.textContent=end;return}
-const t0=performance.now();const tick=t=>{const k=Math.min(1,(t-t0)/1100);e.target.textContent=Math.round(end*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(tick)};requestAnimationFrame(tick)}),{threshold:.5});
-document.querySelectorAll('[data-count]').forEach(el=>cio.observe(el));
-const phone=document.getElementById('tilt');
-if(phone&&!rm&&matchMedia('(pointer:fine)').matches){const sc=phone.parentElement;
-sc.addEventListener('pointermove',e=>{const r=sc.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
-phone.style.transform=`rotateY(${-14+x*22}deg) rotateX(${6-y*16}deg) translateY(-4px)`});
-sc.addEventListener('pointerleave',()=>phone.style.transform='');}
-if(!rm){const orbs=document.querySelectorAll('[data-parallax]');let ticking=false;
-addEventListener('scroll',()=>{if(ticking)return;ticking=true;requestAnimationFrame(()=>{const y=scrollY;
-orbs.forEach(o=>o.style.transform=`translateY(${y*+o.dataset.parallax}px)`);ticking=false})},{passive:true});}
-
-</script><div class="cursor-glow" id="glow"></div>
+<section class="final"><div class="wrap">
+<p class="eyebrow reveal">Empieza hoy</p>
+<h2 class="reveal">Tu próximo cliente ya está preguntando.</h2>
+<p class="reveal">Pide tu auditoría gratis y descubre si Google y la IA te recomiendan a ti… o a tu competencia.</p>
+<a class="btn reveal" href="https://wa.me/5353332747?text=Hola%2C%20quiero%20mi%20auditor%C3%ADa%20gratis%20de%20visibilidad%20IA">Quiero mi auditoría gratis</a>
+</div></section>
+</main>
+<footer><div class="wrap foot">
+<span><b class="serif" style="color:var(--paper)">HaPpy Web</b> · La Habana, Cuba · Clientes en EE. UU. y España</span>
+<span><a href="mailto:hgomezlabrada@gmail.com">hgomezlabrada@gmail.com</a> · <a href="https://wa.me/5353332747">WhatsApp +53 5333 2747</a></span>
+</div></footer>
+<a class="wa" href="https://wa.me/5353332747?text=Hola%2C%20quiero%20una%20p%C3%A1gina%20para%20mi%20negocio" aria-label="Escribir por WhatsApp">
+<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.4.7 4.7 2 6.7L4 29l7.6-2c1.3.7 2.8 1.1 4.4 1.1 6.6 0 12-5.3 12-11.9S22.6 3 16 3zm5.9 16.9c-.3.8-1.6 1.5-2.3 1.6-.6.1-1.3.2-4.2-.9-3.6-1.4-5.8-5-6-5.2-.2-.3-1.4-1.9-1.4-3.6s.9-2.5 1.2-2.9c.3-.3.7-.4.9-.4h.7c.2 0 .5-.1.8.6l1.1 2.7c.1.2.2.5 0 .8l-.5.8-.5.6c-.2.2-.3.4-.1.7.2.3.9 1.5 2 2.4 1.4 1.2 2.5 1.6 2.9 1.8.3.2.6.1.8-.2l1-1.2c.2-.3.5-.2.8-.1l2.7 1.3c.3.1.5.2.6.4 0 .1 0 .8-.3 1.2z"/></svg>
+WhatsApp</a>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
 <script>
-addEventListener('load',()=>{const rm2=matchMedia('(prefers-reduced-motion: reduce)').matches;
-const glow=document.getElementById('glow');
-if(glow&&!rm2&&matchMedia('(pointer:fine)').matches)addEventListener('pointermove',e=>{glow.style.left=e.clientX+'px';glow.style.top=e.clientY+'px'},{passive:true});
-if(rm2||!window.gsap||!window.ScrollTrigger)return; /* fallback: todo visible */
-document.documentElement.classList.add('gsap-on');gsap.registerPlugin(ScrollTrigger);
-gsap.from('.hero h1',{y:60,opacity:0,duration:1.1,ease:'power3.out'});
-gsap.from('.phone',{y:80,opacity:0,duration:1.2,delay:.25,ease:'power3.out'});
-gsap.to('.hero-bg',{yPercent:14,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
-document.querySelectorAll('.reveal').forEach(el=>gsap.fromTo(el,{y:46,opacity:0},{y:0,opacity:1,duration:.9,ease:'power3.out',scrollTrigger:{trigger:el,start:'top 86%'}}));
-document.querySelectorAll('.imgcard img,.bigcase img').forEach(img=>gsap.fromTo(img,{scale:1.12},{scale:1,ease:'none',scrollTrigger:{trigger:img,start:'top bottom',end:'bottom top',scrub:true}}));
+(function(){
+var mq=document.getElementById('mq');if(mq)mq.innerHTML+=mq.innerHTML;
+var reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+var phone=document.getElementById('phone');
+if(phone&&!reduced&&matchMedia('(pointer:fine)').matches){
+phone.addEventListener('pointermove',function(e){var r=phone.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;phone.style.transform='perspective(900px) rotateY('+(x*14)+'deg) rotateX('+(-y*12)+'deg)'});
+phone.addEventListener('pointerleave',function(){phone.style.transform=''});
+}
+document.querySelectorAll('[data-count]').forEach(function(el){
+var end=+el.dataset.count;if(reduced||end===0){el.textContent=end;return}
+var t0=null;function tick(t){if(!t0)t0=t;var p=Math.min((t-t0)/1100,1);el.textContent=Math.round(end*p);if(p<1)requestAnimationFrame(tick)}
+new IntersectionObserver(function(en,o){if(en[0].isIntersecting){requestAnimationFrame(tick);o.disconnect()}}).observe(el);
 });
-</script></body></html>
+window.addEventListener('load',function(){
+if(reduced||!window.gsap||!window.ScrollTrigger)return;
+gsap.registerPlugin(ScrollTrigger);
+document.documentElement.classList.add('gsap-on');
+gsap.utils.toArray('.reveal').forEach(function(el,i){
+gsap.to(el,{opacity:1,y:0,duration:1,ease:'power3.out',delay:(i%3)*.08,scrollTrigger:{trigger:el,start:'top 88%'}});
+});
+gsap.to('.hero-bg img',{yPercent:12,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
+gsap.utils.toArray('.card .ph img,.case img').forEach(function(img){
+gsap.fromTo(img,{scale:1.14},{scale:1,ease:'none',scrollTrigger:{trigger:img,start:'top bottom',end:'bottom top',scrub:true}});
+});
+});
+})();
+</script>
+</body>
+</html>
