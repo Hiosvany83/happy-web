@@ -2,6 +2,7 @@
 <html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>HaPpy Web — Tu negocio visible en Google y en la IA</title>
 <meta name="description" content="Páginas web para pequeños negocios en español: rápidas en el móvil, pedidos por WhatsApp, sin hosting, visibles en Google y en IA. Primera versión en 5 días.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,900&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#0b1020;--card:#141b33;--ink:#f4f6ff;--mut:#aab4d6;--acc:#ffb020;--acc2:#ff5c39;--ok:#2ee6a8;--r:18px}
 *{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
@@ -53,9 +54,34 @@ footer{padding:34px 0;color:var(--mut);font-size:.92rem;border-top:1px solid #ff
 .reveal{transition-delay:calc(var(--i,0)*90ms)}
 @media(prefers-reduced-motion:reduce){.phone{transform:none;transition:none}.orb{display:none}}
 @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.card:hover{transform:none}}
+
+body{font-family:Inter,system-ui,sans-serif}
+h1,h2,.price,.logo{font-family:Fraunces,Georgia,serif}
+.hero{min-height:100svh;display:grid;align-items:center;padding:110px 0 70px;background:#070b18}
+.hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#070b18f2 20%,#070b1899 60%,#070b1833),linear-gradient(0deg,#070b18,transparent 45%)}
+.hero-grid{z-index:2}.hero h1{font-size:clamp(2.7rem,7.5vw,5.2rem);font-weight:900;line-height:.98}
+.marquee{overflow:hidden;border-block:1px solid #ffffff1f;padding:16px 0;background:#0d1430;white-space:nowrap}
+.marquee-track{display:inline-block;font-family:Fraunces,serif;font-size:1.4rem;animation:mq 26s linear infinite}
+.marquee span{margin:0 26px;color:var(--mut)}.marquee b{color:var(--acc)}
+@keyframes mq{to{transform:translateX(-50%)}}
+section.full{min-height:92svh;display:grid;align-items:center}
+.imgcard{padding:0;overflow:hidden}.imgcard img{width:100%;height:210px;object-fit:cover;display:block;transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+.imgcard:hover img{transform:scale(1.07)}.imgcard .pad{padding:22px}
+.bigcase{position:relative;border-radius:26px;overflow:hidden;min-height:480px;display:grid;align-items:end;border:1px solid #ffffff22}
+.bigcase img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.bigcase .over{position:relative;padding:34px;background:linear-gradient(transparent,#070b18ee 55%)}
+.cursor-glow{position:fixed;width:520px;height:520px;border-radius:50%;pointer-events:none;background:radial-gradient(circle,#ffb02014,transparent 65%);transform:translate(-50%,-50%);z-index:1;display:none}
+@media(pointer:fine){.cursor-glow{display:block}}
+.btn{position:relative;overflow:hidden}.btn::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,#ffffff55,transparent 70%);transform:translateX(-120%);transition:transform .6s}
+.btn:hover::after{transform:translateX(120%)}
+.reveal{opacity:1;transform:none} /* fallback sin JS/GSAP */
+.gsap-on .reveal{opacity:0}
+@media(max-width:820px){.hero{min-height:92svh}.hero-bg{opacity:.42}.bigcase{min-height:400px}}
+@media(prefers-reduced-motion:reduce){.marquee-track{animation:none}.imgcard img{transition:none}.cursor-glow{display:none}}
 </style></head><body>
 <header><div class="wrap nav"><div class="logo">HaPpy<span>Web</span></div><a class="btn" href="https://wa.me/5353332747?text=Hola%2C%20quiero%20una%20p%C3%A1gina%20para%20mi%20negocio">WhatsApp</a></div></header>
-<div class="hero"><div class="orb orb1" data-parallax="0.12"></div><div class="orb orb2" data-parallax="-0.08"></div><div class="wrap hero-grid">
+<div class="hero"><img class="hero-bg" src="https://hiosvany83.github.io/sabor-demo/assets/img/hero.jpg" alt="Restaurante demo Sabor" fetchpriority="high"><div class="orb orb1" data-parallax="0.12"></div><div class="orb orb2" data-parallax="-0.08"></div><div class="wrap hero-grid">
 <div>
 <h1>Tu negocio, visible en Google<br>y en la <em>inteligencia artificial</em>, en 5 días</h1>
 <p style="margin-inline:0">Páginas rápidas pensadas para el móvil, con menú o catálogo y pedidos por WhatsApp. Sin costos de hosting, sin complicaciones y con precio cerrado por escrito.</p>
@@ -71,6 +97,7 @@ footer{padding:34px 0;color:var(--mut);font-size:.92rem;border-top:1px solid #ff
 <div class="mini"><div><b>5 días</b>primera versión</div><div><b>$0</b>de hosting</div><div><b>WhatsApp</b>pedidos directos</div><div><b>Google + IA</b>visibilidad</div></div>
 <div class="cta-m">Ver la página real →</div></div></a></div>
 </div></div>
+<div class="marquee" aria-hidden="true"><div class="marquee-track"><span>Visible en <b>Google</b></span><span>Recomendado por la <b>IA</b></span><span>Pedidos por <b>WhatsApp</b></span><span>Primera versión en <b>5 días</b></span><span><b>$0</b> de hosting</span><span>Visible en <b>Google</b></span><span>Recomendado por la <b>IA</b></span><span>Pedidos por <b>WhatsApp</b></span><span>Primera versión en <b>5 días</b></span><span><b>$0</b> de hosting</span></div></div>
 <section style="padding:34px 0 6px"><div class="wrap counters reveal">
 <div class="counter"><div class="n"><span data-count="5">0</span> días</div><p>primera versión de tu página</p></div>
 <div class="counter"><div class="n">$<span data-count="0">0</span></div><p>costos de hosting, para siempre</p></div>
@@ -79,20 +106,20 @@ footer{padding:34px 0;color:var(--mut);font-size:.92rem;border-top:1px solid #ff
 </div></section>
 <section><div class="wrap reveal"><span class="tag">Trabajo real</span><h2>Possible &amp; Impossible</h2>
 <p class="sub">Página real creada para un negocio real, no una plantilla de demostración. Así puede verse la tuya: clara, rápida y lista para recibir clientes.</p>
-<div class="card hero-case"><h3>Visítala en vivo</h3><p>Comprueba la velocidad y el diseño desde tu propio teléfono.</p>
-<a class="more" href="https://hiosvany83.github.io/possible-impossible/">Abrir Possible &amp; Impossible →</a></div></div></section>
-<section id="ejemplos"><div class="wrap reveal"><h2>Ejemplos por sector</h2>
+<div class="bigcase"><img src="https://hiosvany83.github.io/sabor-demo/assets/img/interior.jpg" alt="Interior de restaurante demo" loading="lazy"><div class="over"><h3>Visítala en vivo</h3><p>Comprueba la velocidad y el diseño desde tu propio teléfono.</p>
+<a class="more" href="https://hiosvany83.github.io/possible-impossible/">Abrir Possible &amp; Impossible →</a></div></div></div></section>
+<section id="ejemplos" class="full"><div class="wrap reveal"><h2>Ejemplos por sector</h2>
 <p class="sub">Demostraciones etiquetadas para que veas cómo quedaría tu negocio. Cada página se hace a medida, con tus fotos, tus precios y tu WhatsApp.</p>
 <div class="grid">
-<div class="card"><span class="tag">Demo · Restaurante</span><h3>Sabor</h3><p>Menú, fotos y pedidos por WhatsApp en una página editorial rápida.</p><a class="more" href="https://hiosvany83.github.io/sabor-demo/">Ver demo →</a></div>
-<div class="card"><span class="tag">Demo · Barbería</span><h3>Barbería</h3><p>Servicios, precios y reserva directa por WhatsApp.</p><a class="more" href="https://hiosvany83.github.io/barberia-demo/">Ver demo →</a></div>
-<div class="card"><span class="tag">Demo · Clínica</span><h3>VidaPlena</h3><p>Servicios médicos, equipo y contacto claro para pacientes.</p><a class="more" href="https://hiosvany83.github.io/happy-web/clinica-template/">Ver demo →</a></div>
-<div class="card"><span class="tag">Demo · Catálogo</span><h3>Catálogo</h3><p>Productos con precios y pedido por WhatsApp, sin tienda complicada.</p><a class="more" href="https://hiosvany83.github.io/catalogo-demo/">Ver demo →</a></div>
+<div class="card imgcard"><img src="https://hiosvany83.github.io/sabor-demo/assets/img/pasta.jpg" alt="Demo Sabor" loading="lazy"><div class="pad"><span class="tag">Demo · Restaurante</span><h3>Sabor</h3><p>Menú, fotos y pedidos por WhatsApp en una página editorial rápida.</p><a class="more" href="https://hiosvany83.github.io/sabor-demo/">Ver demo →</a></div></div>
+<div class="card imgcard"><img src="https://hiosvany83.github.io/sabor-demo/assets/img/chef.jpg" alt="Demo Barbería" loading="lazy"><div class="pad"><span class="tag">Demo · Barbería</span><h3>Barbería</h3><p>Servicios, precios y reserva directa por WhatsApp.</p><a class="more" href="https://hiosvany83.github.io/barberia-demo/">Ver demo →</a></div></div>
+<div class="card imgcard"><img src="https://hiosvany83.github.io/happy-web/clinica-template/assets/img/facility-consultation.jpg" alt="Demo VidaPlena" loading="lazy"><div class="pad"><span class="tag">Demo · Clínica</span><h3>VidaPlena</h3><p>Servicios médicos, equipo y contacto claro para pacientes.</p><a class="more" href="https://hiosvany83.github.io/happy-web/clinica-template/">Ver demo →</a></div></div>
+<div class="card imgcard"><img src="https://hiosvany83.github.io/happy-web/clinica-template/assets/img/facility-reception.jpg" alt="Demo Catálogo" loading="lazy"><div class="pad"><span class="tag">Demo · Catálogo</span><h3>Catálogo</h3><p>Productos con precios y pedido por WhatsApp, sin tienda complicada.</p><a class="more" href="https://hiosvany83.github.io/catalogo-demo/">Ver demo →</a></div></div>
 </div></div></section>
 <section><div class="wrap reveal"><span class="tag">Oferta estrella</span><h2>Visibilidad en IA: que te recomiende ChatGPT</h2>
 <p class="sub">Tus clientes ya preguntan a ChatGPT, Gemini y Google qué negocio elegir. Revisamos gratis cómo apareces hoy, corregimos tu página y tu ficha de Google, y te enviamos cada mes capturas de lo que responde la IA. Sin promesas falsas: medimos, corregimos y reportamos.</p>
 <a class="btn" href="https://wa.me/5353332747?text=Hola%2C%20quiero%20mi%20auditor%C3%ADa%20gratis%20de%20visibilidad%20IA">Auditoría gratis por WhatsApp</a></div></section>
-<section id="precios"><div class="wrap reveal"><h2>Precios cerrados, sin sorpresas</h2>
+<section id="precios" class="full"><div class="wrap reveal"><h2>Precios cerrados, sin sorpresas</h2>
 <p class="sub">En Miami una página profesional cuesta entre $400 y $800, y un sitio completo $1.500 o más. Nuestros precios son directos, sin agencia de por medio.</p>
 <div class="grid">
 <div class="card"><h3>Una página</h3><div class="anchor">Mercado: $400–800</div><div class="price">$150</div><ul><li>Menú o catálogo completo</li><li>Pedidos por WhatsApp</li><li>Sin costos de hosting</li></ul></div>
@@ -139,4 +166,19 @@ if(!rm){const orbs=document.querySelectorAll('[data-parallax]');let ticking=fals
 addEventListener('scroll',()=>{if(ticking)return;ticking=true;requestAnimationFrame(()=>{const y=scrollY;
 orbs.forEach(o=>o.style.transform=`translateY(${y*+o.dataset.parallax}px)`);ticking=false})},{passive:true});}
 
+</script><div class="cursor-glow" id="glow"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+<script>
+addEventListener('load',()=>{const rm2=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const glow=document.getElementById('glow');
+if(glow&&!rm2&&matchMedia('(pointer:fine)').matches)addEventListener('pointermove',e=>{glow.style.left=e.clientX+'px';glow.style.top=e.clientY+'px'},{passive:true});
+if(rm2||!window.gsap||!window.ScrollTrigger)return; /* fallback: todo visible */
+document.documentElement.classList.add('gsap-on');gsap.registerPlugin(ScrollTrigger);
+gsap.from('.hero h1',{y:60,opacity:0,duration:1.1,ease:'power3.out'});
+gsap.from('.phone',{y:80,opacity:0,duration:1.2,delay:.25,ease:'power3.out'});
+gsap.to('.hero-bg',{yPercent:14,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
+document.querySelectorAll('.reveal').forEach(el=>gsap.fromTo(el,{y:46,opacity:0},{y:0,opacity:1,duration:.9,ease:'power3.out',scrollTrigger:{trigger:el,start:'top 86%'}}));
+document.querySelectorAll('.imgcard img,.bigcase img').forEach(img=>gsap.fromTo(img,{scale:1.12},{scale:1,ease:'none',scrollTrigger:{trigger:img,start:'top bottom',end:'bottom top',scrub:true}}));
+});
 </script></body></html>
