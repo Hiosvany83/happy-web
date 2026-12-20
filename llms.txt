@@ -23,3 +23,8 @@
 
 - WhatsApp: https://wa.me/5353332747
 - Sitemap: https://hiosvany83.github.io/happy-web/sitemap.xml
+
+## FichaViva (nuevo, 20-dic-2026)
+
+- [FichaViva](https://hiosvany83.github.io/happy-web/fichaviva/): ficha de negocio siempre actualizada (horarios, precios, servicios) con sello 20-dic, Schema.org y llms.txt propio. Precio fundador 19 USD/mes para los 10 primeros, sin permanencia. WhatsApp: https://wa.me/5353332747
+- [Datos IA de FichaViva](https://hiosvany83.github.io/happy-web/fichaviva/llms.txt)
