@@ -1,0 +1,25 @@
+# HaPpy Web
+
+> Webs animadas y 3D para negocios hispanos, con menú o servicios y precios en texto, pedidos por WhatsApp y visibilidad en Google y en asistentes de IA. Sin mensualidad obligatoria.
+
+## Servicios y precios
+
+- Una página: $150 — portada animada, servicios con precios, WhatsApp directo y datos para Google e IA.
+- Hasta 5 páginas: $350 — todo lo anterior, más páginas por servicio, galería, mapa y formulario.
+- Web completa: $600 — todo lo anterior, más catálogo, reservas o pedidos y SEO por servicio.
+- Mantenimiento opcional: $25/mes. Pago 50/50.
+
+## Páginas principales
+
+- [Inicio](https://hiosvany83.github.io/happy-web/): HaPpy Web, tu negocio visible en Google y en la IA.
+- [Página web para restaurante en Miami](https://hiosvany83.github.io/happy-web/pagina-web-restaurante-miami/)
+- [Página web para barbería en Hialeah](https://hiosvany83.github.io/happy-web/pagina-web-barberia-hialeah/)
+- [Catálogo para vender por WhatsApp](https://hiosvany83.github.io/happy-web/catalogo-whatsapp/)
+- [Aparecer en ChatGPT y Google](https://hiosvany83.github.io/happy-web/aparecer-en-chatgpt-google/)
+- [Página web animada 3D](https://hiosvany83.github.io/happy-web/pagina-web-animada-3d/)
+- [Web para clínica dental en español](https://hiosvany83.github.io/happy-web/web-clinica-dental-espanol/)
+
+## Contacto
+
+- WhatsApp: https://wa.me/5353332747
+- Sitemap: https://hiosvany83.github.io/happy-web/sitemap.xml
