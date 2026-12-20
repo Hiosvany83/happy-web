@@ -68,8 +68,8 @@ h1 .line>span{display:inline-block}
 @keyframes drip{0%{transform:scaleY(0);transform-origin:top}55%{transform:scaleY(1);transform-origin:top}56%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
 /* marquee */
 .marquee{border-block:1px solid var(--line);padding:20px 0;overflow:hidden;background:rgba(255,255,255,.02)}
-.marquee-track{display:flex;gap:0;width:max-content;animation:scroll 26s linear infinite}
-.marquee span{font-family:Sora;font-weight:700;font-size:1.25rem;padding:0 26px;white-space:nowrap;color:#d9d7e4}
+.marquee-track{display:flex;flex-wrap:nowrap;align-items:center;gap:0;width:max-content;max-width:none;animation:scroll 26s linear infinite;will-change:transform}
+.marquee span{flex:0 0 auto;display:inline-flex;align-items:center;gap:52px;font-family:Sora;font-weight:700;font-size:1.25rem;line-height:1.2;padding:0 26px;white-space:nowrap;color:#d9d7e4}
 .marquee i{color:var(--gold);font-style:normal}
 @keyframes scroll{to{transform:translateX(-50%)}}
 /* secciones */
