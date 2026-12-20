@@ -3,11 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>VidaPlena — Modern Medical Clinic | Book an Appointment</title>
-<meta name="description" content="VidaPlena is a modern neighbourhood medical clinic: family medicine, cardiology, pediatrics, dermatology and an on-site laboratory. Clear prices, same-week appointments, booking by WhatsApp.">
+<title>VidaPlena (Demo Template) — Modern Medical Clinic | Book an Appointment</title>
+<meta name="description" content="DEMO template: VidaPlena is a fictional modern medical clinic example — family medicine, cardiology, pediatrics, dermatology and on-site laboratory, with example prices in HTML, same-week appointments and booking by WhatsApp. Replace all demo data before use.">
 <meta property="og:title" content="VidaPlena — Modern Medical Clinic">
 <meta property="og:description" content="Modern care that treats you like a person. Clear prices, same-week appointments, on-site laboratory.">
 <meta property="og:type" content="website">
+<link rel="canonical" href="https://hiosvany83.github.io/happy-web/clinica-template/">
 <meta property="og:image" content="https://hiosvany83.github.io/happy-web/clinica-template/assets/img/facility-reception.jpg">
 <meta name="theme-color" content="#0b3b36">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b3b36'/%3E%3Cpath d='M13 7h6v6h6v6h-6v6h-6v-6H7v-6h6z' fill='%23e9c46a'/%3E%3C/svg%3E">
@@ -16,7 +17,164 @@
 <link rel="preload" as="image" href="https://hiosvany83.github.io/happy-web/clinica-template/assets/img/facility-reception.jpg">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"MedicalClinic","name":"VidaPlena","description":"Modern neighbourhood medical clinic with family medicine, specialist consultations and an on-site laboratory.","address":{"@type":"PostalAddress","streetAddress":"456 Wellness Avenue"},"openingHours":["Mo-Fr 08:00-20:00","Sa 09:00-14:00"],"priceRange":"$$"}
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "MedicalClinic",
+   "@id": "https://hiosvany83.github.io/happy-web/clinica-template/#clinic",
+   "name": "VidaPlena (Demo Template)",
+   "description": "Fictional demo clinic template: family medicine, specialist consultations and an on-site laboratory. All names, prices, address and phone are demo examples to replace before use.",
+   "url": "https://hiosvany83.github.io/happy-web/clinica-template/",
+   "telephone": "+1-555-123-4567",
+   "email": "hello@vidaplena.clinic",
+   "priceRange": "$30-$95",
+   "currenciesAccepted": "USD",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "456 Wellness Avenue"
+   },
+   "openingHoursSpecification": [
+    {
+     "@type": "OpeningHoursSpecification",
+     "dayOfWeek": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+     ],
+     "opens": "08:00",
+     "closes": "20:00"
+    },
+    {
+     "@type": "OpeningHoursSpecification",
+     "dayOfWeek": "Saturday",
+     "opens": "09:00",
+     "closes": "14:00"
+    }
+   ],
+   "availableLanguage": [
+    "en",
+    "es"
+   ],
+   "medicalSpecialty": [
+    "FamilyPractice",
+    "Cardiovascular",
+    "Pediatric",
+    "Dermatology"
+   ],
+   "availableService": [
+    {
+     "@type": "MedicalProcedure",
+     "name": "Family Medicine",
+     "offers": {
+      "@type": "Offer",
+      "price": 45,
+      "priceCurrency": "USD",
+      "description": "Demo example price — replace with the real clinic price."
+     }
+    },
+    {
+     "@type": "MedicalProcedure",
+     "name": "Laboratory & Diagnostics",
+     "offers": {
+      "@type": "Offer",
+      "price": 30,
+      "priceCurrency": "USD",
+      "description": "Demo example price — replace with the real clinic price."
+     }
+    },
+    {
+     "@type": "MedicalProcedure",
+     "name": "Cardiology Care",
+     "offers": {
+      "@type": "Offer",
+      "price": 80,
+      "priceCurrency": "USD",
+      "description": "Demo example price — replace with the real clinic price."
+     }
+    },
+    {
+     "@type": "MedicalProcedure",
+     "name": "Pediatrics",
+     "offers": {
+      "@type": "Offer",
+      "price": 40,
+      "priceCurrency": "USD",
+      "description": "Demo example price — replace with the real clinic price."
+     }
+    },
+    {
+     "@type": "MedicalProcedure",
+     "name": "Dermatology",
+     "offers": {
+      "@type": "Offer",
+      "price": 65,
+      "priceCurrency": "USD",
+      "description": "Demo example price — replace with the real clinic price."
+     }
+    },
+    {
+     "@type": "MedicalProcedure",
+     "name": "Preventive Screening",
+     "offers": {
+      "@type": "Offer",
+      "price": 95,
+      "priceCurrency": "USD",
+      "description": "Demo example price — replace with the real clinic price."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://hiosvany83.github.io/happy-web/clinica-template/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Do I need an appointment, or can I walk in?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Both work. Appointments guarantee your slot; walk-ins are seen in order of arrival, and we hold urgent slots open every morning for patients who feel unwell today."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How fast will I get my lab results?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Most blood work, ECG and ultrasound results are ready the same day. A doctor reviews them and sends you a plain-words summary — no portal passwords, no waiting a week."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Are the prices on this page final?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "In this demo the prices are examples only. In a real clinic using this template, the published price is the price you pay for that service; if your doctor recommends anything extra, you hear the cost first and decide with full information."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do you accept insurance?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Demo example only: this template shows where to list accepted insurers (for example: Example PPO, Example HMO, Example Medicare Advantage). Replace with the real plans your clinic accepts, and confirm coverage on WhatsApp before the visit."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I book for my child or a family member?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Of course. Add their name in the notes field of the booking form, and choose Pediatrics for patients under 16."
+     }
+    }
+   ]
+  }
+ ]
+}
 </script>
 <style>
 /* ============ VidaPlena — Premium Clinic Template (single file) ============
@@ -251,10 +409,37 @@ footer a:hover{color:var(--accent)}
   *,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}
   .reveal{opacity:1;transform:none}
 }
+
+/* ---- v3: demo labelling, lang toggle, contextual WhatsApp ---- */
+.demo-banner{position:fixed;inset:0 0 auto;z-index:120;background:#7a1f1f;color:#fff;text-align:center;
+  font-size:.8rem;font-weight:600;letter-spacing:.02em;padding:.45rem .8rem;line-height:1.35}
+.demo-banner strong{background:#fff;color:#7a1f1f;border-radius:4px;padding:.05rem .4rem;margin-right:.45rem;letter-spacing:.08em}
+header{top:2.1rem}
+@media(max-width:640px){.demo-banner{font-size:.72rem}header{top:3.1rem}}
+.demo-tag{display:inline-block;background:#7a1f1f;color:#fff;font-size:.66rem;font-weight:700;letter-spacing:.09em;
+  border-radius:999px;padding:.18rem .55rem;text-transform:uppercase;vertical-align:middle}
+.price .demo-note{display:block;font-family:var(--sans);font-size:.66rem;font-weight:700;letter-spacing:.07em;
+  text-transform:uppercase;color:#b03a3a;margin-top:.15rem}
+html[data-theme="dark"] .price .demo-note{color:#e08a8a}
+.card-actions{display:flex;flex-direction:column;gap:.45rem;align-items:flex-end}
+.wa-service{display:inline-flex;align-items:center;gap:.35rem;background:#128c4b;color:#fff;font-size:.8rem;
+  font-weight:600;border-radius:999px;padding:.42rem .8rem;transition:transform .25s,background .25s}
+.wa-service:hover{background:#0e733d;transform:translateY(-1px)}
+.wa-service svg{width:15px;height:15px}
+.lang-toggle{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;
+  font:600 .8rem var(--sans);padding:.45rem .8rem;cursor:pointer}
+header:not(.scrolled) .lang-toggle{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.35)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.cred{font-size:.78rem;color:var(--muted);margin-top:.6rem}
+.insurance-note{margin-top:1.6rem;background:var(--surface);border:1px dashed var(--line);
+  border-radius:var(--radius);padding:1.1rem 1.3rem;font-size:.92rem;color:var(--muted)}
+.insurance-note strong{color:var(--ink)}
+@media(prefers-reduced-motion:reduce){.wa-service{transition:none}.wa-service:hover{transform:none}}
 </style>
 <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
 </head>
 <body>
+<div class="demo-banner" role="note"><strong>DEMO</strong><span data-es="Plantilla de demostración: clínica, precios, equipo, testimonios, dirección y teléfono son ejemplos ficticios. Sustitúyelos por datos reales antes de usarla.">Demo template: the clinic, prices, team, testimonials, address and phone are fictional examples. Replace them with real data before use.</span></div>
 <a class="skip" href="#main">Skip to content</a>
 
 <header id="header">
@@ -265,10 +450,10 @@ footer a:hover{color:var(--accent)}
     </a>
     <nav aria-label="Main">
       <ul class="nav-links" id="navLinks">
-        <li><a href="#services">Services</a></li>
-        <li><a href="#about">Why us</a></li>
-        <li><a href="#team">Doctors</a></li>
-        <li><a href="#reviews">Patients</a></li>
+        <li><a href="#services" data-es="Servicios">Services</a></li>
+        <li><a href="#about" data-es="Por qué nosotros">Why us</a></li>
+        <li><a href="#team" data-es="Médicos">Doctors</a></li>
+        <li><a href="#reviews" data-es="Pacientes">Patients</a></li>
         <li><a href="#faq">FAQ</a></li>
       </ul>
     </nav>
@@ -277,7 +462,8 @@ footer a:hover{color:var(--accent)}
         <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
         <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
       </button>
-      <a class="btn btn-primary nav-cta" href="#book">Book a visit</a>
+      <button class="lang-toggle" id="langToggle" type="button" aria-label="Cambiar a español">ES</button>
+      <a class="btn btn-primary nav-cta" href="#book" data-es="Reservar cita">Book a visit</a>
       <button class="icon-btn burger" id="burger" aria-label="Open menu" aria-expanded="false">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
       </button>
@@ -292,24 +478,24 @@ footer a:hover{color:var(--accent)}
     <img src="https://hiosvany83.github.io/happy-web/clinica-template/assets/img/facility-reception.jpg" alt="The bright reception area at VidaPlena clinic" fetchpriority="high" decoding="async">
   </div>
   <div class="hero-inner">
-    <span class="eyebrow reveal">Family clinic · Est. 2012</span>
-    <h1 class="reveal">Modern care that treats you like <em>a person</em></h1>
-    <p class="reveal">Family medicine, specialist consultations and an on-site laboratory — with same-week appointments, clear prices and results explained in plain words.</p>
+    <span class="eyebrow reveal">Family clinic · <span class="demo-tag">Demo</span></span>
+    <h1 class="reveal" data-es="Atención moderna que te trata como &lt;em&gt;una persona&lt;/em&gt;">Modern care that treats you like <em>a person</em></h1>
+    <p class="reveal" data-es="Medicina familiar, consultas con especialistas y laboratorio propio, con citas esta misma semana, precios claros de ejemplo y resultados explicados en palabras sencillas.">Family medicine, specialist consultations and an on-site laboratory — with same-week appointments, clear prices and results explained in plain words.</p>
     <div class="hero-ctas reveal">
       <a class="btn btn-primary" href="#book">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4m8-4v4M3 10h18"/></svg>
         Book an appointment
       </a>
-      <a class="btn btn-ghost wa-link" href="#" target="_blank" rel="noopener">
+      <a class="btn btn-ghost wa-link" href="https://wa.me/15551234567?text=Hello%20VidaPlena%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener">
         <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.1z"/></svg>
         WhatsApp us
       </a>
     </div>
     <div class="hero-bar reveal" role="list" aria-label="Clinic highlights">
       <div role="listitem"><strong><span class="open-dot" aria-hidden="true"></span><span id="openStatus">Open today</span></strong><span id="openHours">Mon–Fri 8:00 AM – 8:00 PM</span></div>
-      <div role="listitem"><strong>14+ years</strong><span>of neighbourhood care</span></div>
-      <div role="listitem"><strong>9 specialists</strong><span>under one roof</span></div>
-      <div role="listitem"><strong>20k patients</strong><span>seen every year</span></div>
+      <div role="listitem"><strong data-es="Esta semana">Same week</strong><span data-es="citas disponibles (demo)">appointments (demo)</span></div>
+      <div role="listitem"><strong>ES · EN</strong><span data-es="atención bilingüe">bilingual care</span></div>
+      <div role="listitem"><strong data-es="Precios claros">Clear prices</strong><span data-es="de ejemplo, en la página">example prices, on the page</span></div>
     </div>
   </div>
 </section>
@@ -325,9 +511,9 @@ footer a:hover{color:var(--accent)}
   <div class="wrap">
     <div class="sec-head reveal">
       <div>
-        <span class="eyebrow">What we do</span>
-        <h2>Featured services, <em>clearly priced</em></h2>
-        <p class="lead">The care our patients ask for most — thorough, unhurried, and with the price published before you book. No surprises on the bill, ever.</p>
+        <span class="eyebrow" data-es="Qué hacemos">What we do</span>
+        <h2 data-es="Servicios destacados, &lt;em&gt;con precio claro&lt;/em&gt;">Featured services, <em>clearly priced</em></h2>
+        <p class="lead" data-es="La atención más solicitada, sin prisas y con el precio de ejemplo publicado antes de reservar. En la clínica real: sin sorpresas en la factura.">The care our patients ask for most — thorough, unhurried, and with the price published before you book. No surprises on the bill, ever.</p>
       </div>
       <a class="btn btn-outline" href="#book">Ask about a service</a>
     </div>
@@ -336,59 +522,61 @@ footer a:hover{color:var(--accent)}
       <article class="card reveal">
         <div class="card-media"><span class="badge">Most booked</span><img src="https://hiosvany83.github.io/happy-web/clinica-template/assets/img/facility-consultation.jpg" alt="Private consultation room at VidaPlena" loading="lazy" decoding="async"></div>
         <div class="card-body">
-          <h3>Family Medicine</h3>
-          <p>Complete check-ups, chronic-care follow-up and preventive screening for every member of the family.</p>
-          <div class="card-foot"><div class="price">$45<small>per visit</small></div><a class="book-link" href="#book" data-service="Family Medicine">Book <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></div>
+          <h3 data-es="Medicina familiar">Family Medicine</h3>
+          <p data-es="Chequeos completos, seguimiento de enfermedades crónicas y prevención para toda la familia.">Complete check-ups, chronic-care follow-up and preventive screening for every member of the family.</p>
+          <div class="card-foot"><div class="price">$45<small>per visit</small><span class="demo-note" data-es="Precio de ejemplo (demo)">Demo example price</span></div><div class="card-actions"><a class="book-link" href="#book" data-service="Family Medicine">Book <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a><a class="wa-service" href="https://wa.me/15551234567?text=Hello%20VidaPlena%2C%20I%20would%20like%20to%20book%20Family%20Medicine%20%28demo%20example%20price%20%2445%29.%20What%20times%20are%20available%3F" target="_blank" rel="noopener" data-wa-service="Family Medicine" data-wa-price="45" aria-label="WhatsApp about Family Medicine"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.1z"/></svg><span data-es="WhatsApp">WhatsApp</span></a></div></div>
         </div>
       </article>
 
       <article class="card reveal">
         <div class="card-media"><span class="badge">Same-day results</span><img src="https://hiosvany83.github.io/happy-web/clinica-template/assets/img/facility-lab.jpg" alt="On-site laboratory at VidaPlena" loading="lazy" decoding="async"></div>
         <div class="card-body">
-          <h3>Laboratory &amp; Diagnostics</h3>
-          <p>Blood work, ECG and ultrasound in one visit — most results ready the same day, explained in plain words.</p>
-          <div class="card-foot"><div class="price">$30<small>from</small></div><a class="book-link" href="#book" data-service="Laboratory & Diagnostics">Book <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></div>
+          <h3 data-es="Laboratorio y diagnóstico">Laboratory &amp; Diagnostics</h3>
+          <p data-es="Análisis, ECG y ecografía en una visita; la mayoría de resultados el mismo día, explicados con claridad.">Blood work, ECG and ultrasound in one visit — most results ready the same day, explained in plain words.</p>
+          <div class="card-foot"><div class="price">$30<small>from</small><span class="demo-note" data-es="Precio de ejemplo (demo)">Demo example price</span></div><div class="card-actions"><a class="book-link" href="#book" data-service="Laboratory & Diagnostics">Book <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a><a class="wa-service" href="https://wa.me/15551234567?text=Hello%20VidaPlena%2C%20I%20would%20like%20to%20book%20Laboratory%20%26%20Diagnostics%20%28demo%20example%20price%20%2430%29.%20What%20times%20are%20available%3F" target="_blank" rel="noopener" data-wa-service="Laboratory & Diagnostics" data-wa-price="30" aria-label="WhatsApp about Laboratory & Diagnostics"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.1z"/></svg><span data-es="WhatsApp">WhatsApp</span></a></div></div>
         </div>
       </article>
 
       <article class="card reveal">
         <div class="card-media"><span class="badge">Specialist</span><img src="https://hiosvany83.github.io/happy-web/clinica-template/assets/img/facility-treatment.jpg" alt="Treatment and recovery area at VidaPlena" loading="lazy" decoding="async"></div>
         <div class="card-body">
-          <h3>Cardiology Care</h3>
-          <p>Heart-health screening, blood-pressure programmes and stress testing, with a clear plan after every visit.</p>
-          <div class="card-foot"><div class="price">$80<small>per consult</small></div><a class="book-link" href="#book" data-service="Cardiology Care">Book <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></div>
+          <h3 data-es="Cardiología">Cardiology Care</h3>
+          <p data-es="Revisión cardiovascular, control de presión arterial y pruebas de esfuerzo, con un plan claro tras cada visita.">Heart-health screening, blood-pressure programmes and stress testing, with a clear plan after every visit.</p>
+          <div class="card-foot"><div class="price">$80<small>per consult</small><span class="demo-note" data-es="Precio de ejemplo (demo)">Demo example price</span></div><div class="card-actions"><a class="book-link" href="#book" data-service="Cardiology Care">Book <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a><a class="wa-service" href="https://wa.me/15551234567?text=Hello%20VidaPlena%2C%20I%20would%20like%20to%20book%20Cardiology%20Care%20%28demo%20example%20price%20%2480%29.%20What%20times%20are%20available%3F" target="_blank" rel="noopener" data-wa-service="Cardiology Care" data-wa-price="80" aria-label="WhatsApp about Cardiology Care"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.1z"/></svg><span data-es="WhatsApp">WhatsApp</span></a></div></div>
         </div>
       </article>
 
       <article class="card reveal">
         <div class="card-media icon-only" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5"/><path d="M12 12v3m-1.5-1.5h3"/></svg></div>
         <div class="card-body">
-          <h3>Pediatrics</h3>
-          <p>Gentle, unhurried care for babies, children and teens — growth checks, vaccinations and same-day sick visits.</p>
-          <div class="card-foot"><div class="price">$40<small>per visit</small></div><a class="book-link" href="#book" data-service="Pediatrics">Book <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></div>
+          <h3 data-es="Pediatría">Pediatrics</h3>
+          <p data-es="Atención suave y sin prisas para bebés, niños y adolescentes: crecimiento, vacunas y visitas el mismo día.">Gentle, unhurried care for babies, children and teens — growth checks, vaccinations and same-day sick visits.</p>
+          <div class="card-foot"><div class="price">$40<small>per visit</small><span class="demo-note" data-es="Precio de ejemplo (demo)">Demo example price</span></div><div class="card-actions"><a class="book-link" href="#book" data-service="Pediatrics">Book <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a><a class="wa-service" href="https://wa.me/15551234567?text=Hello%20VidaPlena%2C%20I%20would%20like%20to%20book%20Pediatrics%20%28demo%20example%20price%20%2440%29.%20What%20times%20are%20available%3F" target="_blank" rel="noopener" data-wa-service="Pediatrics" data-wa-price="40" aria-label="WhatsApp about Pediatrics"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.1z"/></svg><span data-es="WhatsApp">WhatsApp</span></a></div></div>
         </div>
       </article>
 
       <article class="card reveal">
         <div class="card-media icon-only" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><path d="M12 3l7 3v5c0 4.5-3 8.5-7 10-4-1.5-7-5.5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg></div>
         <div class="card-body">
-          <h3>Dermatology</h3>
-          <p>Skin checks, mole mapping, acne and eczema treatment — with honest advice on what you do and don't need.</p>
-          <div class="card-foot"><div class="price">$65<small>per consult</small></div><a class="book-link" href="#book" data-service="Dermatology">Book <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></div>
+          <h3 data-es="Dermatología">Dermatology</h3>
+          <p data-es="Revisión de la piel y lunares, acné y eccema, con consejo honesto sobre lo que necesitas y lo que no.">Skin checks, mole mapping, acne and eczema treatment — with honest advice on what you do and don't need.</p>
+          <div class="card-foot"><div class="price">$65<small>per consult</small><span class="demo-note" data-es="Precio de ejemplo (demo)">Demo example price</span></div><div class="card-actions"><a class="book-link" href="#book" data-service="Dermatology">Book <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a><a class="wa-service" href="https://wa.me/15551234567?text=Hello%20VidaPlena%2C%20I%20would%20like%20to%20book%20Dermatology%20%28demo%20example%20price%20%2465%29.%20What%20times%20are%20available%3F" target="_blank" rel="noopener" data-wa-service="Dermatology" data-wa-price="65" aria-label="WhatsApp about Dermatology"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.1z"/></svg><span data-es="WhatsApp">WhatsApp</span></a></div></div>
         </div>
       </article>
 
       <article class="card reveal">
         <div class="card-media icon-only" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l2.5-6 4 12L16 12h5"/></svg></div>
         <div class="card-body">
-          <h3>Preventive Screening</h3>
-          <p>A full annual health panel — labs, ECG, blood pressure and a doctor's review — in a single morning.</p>
-          <div class="card-foot"><div class="price">$95<small>full panel</small></div><a class="book-link" href="#book" data-service="Preventive Screening">Book <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></div>
+          <h3 data-es="Chequeo preventivo">Preventive Screening</h3>
+          <p data-es="Chequeo anual completo — laboratorio, ECG, presión arterial y revisión médica — en una sola mañana.">A full annual health panel — labs, ECG, blood pressure and a doctor's review — in a single morning.</p>
+          <div class="card-foot"><div class="price">$95<small>full panel</small><span class="demo-note" data-es="Precio de ejemplo (demo)">Demo example price</span></div><div class="card-actions"><a class="book-link" href="#book" data-service="Preventive Screening">Book <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a><a class="wa-service" href="https://wa.me/15551234567?text=Hello%20VidaPlena%2C%20I%20would%20like%20to%20book%20Preventive%20Screening%20%28demo%20example%20price%20%2495%29.%20What%20times%20are%20available%3F" target="_blank" rel="noopener" data-wa-service="Preventive Screening" data-wa-price="95" aria-label="WhatsApp about Preventive Screening"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.1z"/></svg><span data-es="WhatsApp">WhatsApp</span></a></div></div>
         </div>
       </article>
     </div>
   </div>
 </section>
+
+<div class="wrap"><p class="insurance-note reveal"><span class="demo-tag">Demo</span> <strong data-es="Seguros de ejemplo:">Example insurance:</strong> <span data-es="aquí la clínica real lista sus planes aceptados (ej.: PPO de ejemplo, HMO de ejemplo, Medicare Advantage de ejemplo) y confirma cobertura por WhatsApp antes de la visita.">this is where a real clinic lists its accepted plans (e.g. Example PPO, Example HMO, Example Medicare Advantage) and confirms coverage on WhatsApp before the visit.</span></p></div>
 
 <!-- ================= WHY US ================= -->
 <section id="about" style="padding-top:0">
@@ -428,8 +616,8 @@ footer a:hover{color:var(--accent)}
     <div class="sec-head reveal">
       <div>
         <span class="eyebrow">Our doctors</span>
-        <h2>Meet the <em>team</em></h2>
-        <p class="lead">Nine specialists on staff — here are the four our patients see most. Replace these profiles with your real team and photos.</p>
+        <h2 data-es="Conoce al &lt;em&gt;equipo&lt;/em&gt;">Meet the <em>team</em></h2>
+        <p class="lead">Demo profiles — replace these fictional doctors with your real team, photos and licence numbers.</p>
       </div>
     </div>
     <div class="team">
@@ -438,24 +626,28 @@ footer a:hover{color:var(--accent)}
         <h3>Dr. Sarah Mitchell</h3><p class="role">Family Medicine</p>
         <p>Fifteen years of family practice, with a focus on preventive care and chronic-disease follow-up.</p>
         <p class="langs">English · Spanish</p>
+        <p class="cred"><span class="demo-tag">Demo</span> <span data-es="Credencial de ejemplo: MD — sustituir por título y n.º de licencia real.">Example credential: MD — replace with real degree and licence number.</span></p>
       </article>
       <article class="doc reveal">
         <div class="avatar" aria-hidden="true">JO</div>
         <h3>Dr. James Okafor</h3><p class="role">Cardiology</p>
         <p>Heart-health screening and blood-pressure programmes, explained without the jargon.</p>
         <p class="langs">English · French</p>
+        <p class="cred"><span class="demo-tag">Demo</span> <span data-es="Credencial de ejemplo: MD — sustituir por título y n.º de licencia real.">Example credential: MD — replace with real degree and licence number.</span></p>
       </article>
       <article class="doc reveal">
         <div class="avatar" aria-hidden="true">ER</div>
         <h3>Dr. Elena Ruiz</h3><p class="role">Pediatrics</p>
         <p>Gets down to a child's level, answers every parent question, and never rushes a visit.</p>
         <p class="langs">Spanish · English</p>
+        <p class="cred"><span class="demo-tag">Demo</span> <span data-es="Credencial de ejemplo: MD — sustituir por título y n.º de licencia real.">Example credential: MD — replace with real degree and licence number.</span></p>
       </article>
       <article class="doc reveal">
         <div class="avatar" aria-hidden="true">DC</div>
         <h3>Dr. David Chen</h3><p class="role">Dermatology</p>
         <p>Skin-cancer screening, mole mapping and evidence-based treatment for acne and eczema.</p>
         <p class="langs">English · Mandarin</p>
+        <p class="cred"><span class="demo-tag">Demo</span> <span data-es="Credencial de ejemplo: MD — sustituir por título y n.º de licencia real.">Example credential: MD — replace with real degree and licence number.</span></p>
       </article>
     </div>
   </div>
@@ -466,7 +658,7 @@ footer a:hover{color:var(--accent)}
   <div class="wrap">
     <div class="reveal">
       <span class="eyebrow">How it works</span>
-      <h2>Booked in a minute, <em>seen this week</em></h2>
+      <h2 data-es="Reserva en un minuto, &lt;em&gt;te vemos esta semana&lt;/em&gt;">Booked in a minute, <em>seen this week</em></h2>
     </div>
     <div class="steps">
       <article class="step reveal"><h3>Choose &amp; book</h3><p>Pick a service and a time that suits you — online form or WhatsApp, whichever is easier.</p></article>
@@ -474,21 +666,22 @@ footer a:hover{color:var(--accent)}
       <article class="step reveal"><h3>Results, explained</h3><p>Lab results the same day for most tests, with a doctor's plain-words summary sent to you.</p></article>
     </div>
 
+    <p class="lead" style="margin-top:2.2rem"><span class="demo-tag">Demo</span> <span data-es="Los testimonios siguientes son ficticios, solo para mostrar el diseño. Sustitúyelos por reseñas reales enlazadas a Google.">The testimonials below are fictional, shown only to demonstrate the layout. Replace them with real reviews linked to Google.</span></p>
     <div class="quotes">
       <figure class="quote reveal">
-        <div class="stars" aria-label="Rated 5 out of 5"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8L12 2z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8L12 2z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8L12 2z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8L12 2z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8L12 2z"/></svg></div>
+        <span class="demo-tag" data-es="Testimonio ficticio (demo)">Fictional testimonial (demo)</span>
         <blockquote>"Dr. Mitchell found in one visit what two other clinics had missed for a year. Calm, clear and kind — I finally feel looked after."</blockquote>
-        <figcaption><strong>Margaret L.</strong>Patient since 2019</figcaption>
+        <figcaption><strong>Margaret L.</strong>Fictional example patient</figcaption>
       </figure>
       <figure class="quote reveal">
-        <div class="stars" aria-label="Rated 5 out of 5"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8L12 2z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8L12 2z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8L12 2z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8L12 2z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8L12 2z"/></svg></div>
+        <span class="demo-tag" data-es="Testimonio ficticio (demo)">Fictional testimonial (demo)</span>
         <blockquote>"Booked at breakfast, seen before lunch, lab results by dinner. And the price on the website was the price on my bill, to the cent."</blockquote>
-        <figcaption><strong>Tomás Herrera</strong>Cardiology patient</figcaption>
+        <figcaption><strong>Tomás Herrera</strong>Fictional example patient</figcaption>
       </figure>
       <figure class="quote reveal">
-        <div class="stars" aria-label="Rated 5 out of 5"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8L12 2z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8L12 2z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8L12 2z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8L12 2z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8L12 2z"/></svg></div>
+        <span class="demo-tag" data-es="Testimonio ficticio (demo)">Fictional testimonial (demo)</span>
         <blockquote>"They are wonderful with my daughter. The pediatrician gets down to her level, explains everything, and never rushes us out the door."</blockquote>
-        <figcaption><strong>Priya Nair</strong>Pediatrics parent</figcaption>
+        <figcaption><strong>Priya Nair</strong>Fictional example patient</figcaption>
       </figure>
     </div>
   </div>
@@ -500,7 +693,7 @@ footer a:hover{color:var(--accent)}
     <div class="booking reveal">
       <div class="booking-info">
         <span class="eyebrow" style="color:var(--accent-soft)">Appointments</span>
-        <h2>Feeling unwell? <em>Don't wait it out.</em></h2>
+        <h2 data-es="¿Te sientes mal? &lt;em&gt;No esperes.&lt;/em&gt;">Feeling unwell? <em>Don't wait it out.</em></h2>
         <p class="lead">Book in under a minute — or just walk in. We keep urgent slots open every morning.</p>
         <ul class="hours" aria-label="Opening hours">
           <li><span>Monday – Friday</span><span>8:00 AM – 8:00 PM</span></li>
@@ -516,7 +709,7 @@ footer a:hover{color:var(--accent)}
 
       <div class="booking-form">
         <form id="bookForm" novalidate>
-          <h3>Request an appointment</h3>
+          <h3 data-es="Solicita una cita">Request an appointment</h3>
           <p>Fill this in and we'll open WhatsApp with your request ready to send. Prefer to talk? Call us — a person answers.</p>
           <div class="form-grid">
             <div class="field"><label for="fName">Full name *</label><input id="fName" name="name" type="text" autocomplete="name" placeholder="Jane Cooper" required></div>
@@ -558,13 +751,13 @@ footer a:hover{color:var(--accent)}
   <div class="wrap">
     <div class="reveal" style="text-align:center;margin-bottom:2.5rem">
       <span class="eyebrow" style="justify-content:center">Good to know</span>
-      <h2>Questions, <em>answered</em></h2>
+      <h2 data-es="Preguntas, &lt;em&gt;respondidas&lt;/em&gt;">Questions, <em>answered</em></h2>
     </div>
     <div class="faq reveal">
       <details><summary>Do I need an appointment, or can I walk in?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary><p>Both work. Appointments guarantee your slot; walk-ins are seen in order of arrival, and we hold urgent slots open every morning for patients who feel unwell today.</p></details>
       <details><summary>How fast will I get my lab results?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary><p>Most blood work, ECG and ultrasound results are ready the same day. A doctor reviews them and sends you a plain-words summary — no portal passwords, no waiting a week.</p></details>
-      <details><summary>Are the prices on this page final?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary><p>Yes — the published price is the price you pay for that service. If your doctor recommends anything extra, you'll hear the cost first and decide with full information.</p></details>
-      <details><summary>Do you accept insurance?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary><p>We work with most major insurers and provide itemised receipts for reimbursement. Message us your provider on WhatsApp and we'll confirm coverage before your visit.</p></details>
+      <details><summary>Are the prices on this page final?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary><p>In this demo the prices are examples only. In a real clinic using this template, the published price is the price you pay for that service; if your doctor recommends anything extra, you hear the cost first and decide with full information.</p></details>
+      <details><summary>Do you accept insurance?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary><p>Demo example only: this template shows where to list accepted insurers (for example: Example PPO, Example HMO, Example Medicare Advantage). Replace with the real plans your clinic accepts, and confirm coverage on WhatsApp before the visit.</p></details>
       <details><summary>Can I book for my child or a family member?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary><p>Of course. Add their name in the notes field of the booking form, and choose Pediatrics for patients under 16.</p></details>
     </div>
   </div>
@@ -576,7 +769,7 @@ footer a:hover{color:var(--accent)}
     <div class="foot-grid">
       <div>
         <a class="logo" href="#top"><span class="logo-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6V3z" fill="#e9c46a"/></svg></span><span>VidaPlena<small>Medical Clinic</small></span></a>
-        <p>Modern care that treats you like a person — family medicine, specialists and an on-site laboratory since 2012.</p>
+        <p>Modern care that treats you like a person — family medicine, specialists and an on-site laboratory. <span class="demo-tag">Demo template</span></p>
       </div>
       <div><h4>Services</h4><ul>
         <li><a href="#services">Family Medicine</a></li><li><a href="#services">Cardiology</a></li>
@@ -600,7 +793,7 @@ footer a:hover{color:var(--accent)}
 
 <nav class="mobile-bar" aria-label="Quick actions">
   <a href="tel:+15551234567"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg>Call</a>
-  <a class="mb-wa wa-link" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.1z"/></svg>WhatsApp</a>
+  <a class="mb-wa wa-link" href="https://wa.me/15551234567?text=Hello%20VidaPlena%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.1z"/></svg>WhatsApp</a>
   <a class="mb-book" href="#book">Book a visit</a>
 </nav>
 
@@ -669,11 +862,48 @@ footer a:hover{color:var(--accent)}
     }
   })();
 
-  /* ---- WhatsApp links ---- */
+  /* ---- Language ES/EN (core conversion path; demo labels included) ---- */
+  var lang = "en";
+  try { lang = localStorage.getItem("vidaplena-lang") || ((navigator.language||"en").slice(0,2) === "es" ? "es" : "en"); } catch(e){}
+  var SERVICE_ES = {"Family Medicine":"Medicina familiar","Laboratory & Diagnostics":"Laboratorio y diagnóstico",
+    "Cardiology Care":"Cardiología","Pediatrics":"Pediatría","Dermatology":"Dermatología",
+    "Preventive Screening":"Chequeo preventivo"};
+  function svcName(s){ return lang === "es" && SERVICE_ES[s] ? SERVICE_ES[s] : s; }
+
+  /* ---- WhatsApp links: contextual per service / appointment ---- */
   function waUrl(text){ return "https://wa.me/" + CONFIG.whatsapp + "?text=" + encodeURIComponent(text); }
-  $$(".wa-link").forEach(function(a){
-    a.href = waUrl("Hello " + CONFIG.clinicName + ", I would like to book an appointment.");
-  });
+  function refreshWaLinks(){
+    $$(".wa-link").forEach(function(a){
+      a.href = waUrl(lang === "es"
+        ? "Hola " + CONFIG.clinicName + ", quiero reservar una cita. ¿Qué horarios hay disponibles?"
+        : "Hello " + CONFIG.clinicName + ", I would like to book an appointment. What times are available?");
+    });
+    $$("[data-wa-service]").forEach(function(a){
+      var s = a.getAttribute("data-wa-service"), price = a.getAttribute("data-wa-price");
+      a.href = waUrl(lang === "es"
+        ? "Hola " + CONFIG.clinicName + ", quiero una cita de " + svcName(s) + " (precio de ejemplo demo $" + price + "). ¿Qué horarios hay disponibles?"
+        : "Hello " + CONFIG.clinicName + ", I would like to book " + s + " (demo example price $" + price + "). What times are available?");
+    });
+  }
+  function applyLang(next){
+    lang = next;
+    document.documentElement.setAttribute("lang", lang);
+    $$("[data-es]").forEach(function(el){
+      if (!el.dataset.en) el.dataset.en = el.innerHTML;
+      el.innerHTML = lang === "es" ? el.getAttribute("data-es") : el.dataset.en;
+    });
+    $$(".book-link").forEach(function(a){
+      if (a.firstChild) a.firstChild.textContent = lang === "es" ? "Reservar " : "Book ";
+    });
+    var btn = $("#langToggle");
+    if (btn) { btn.textContent = lang === "es" ? "EN" : "ES";
+      btn.setAttribute("aria-label", lang === "es" ? "Switch to English" : "Cambiar a español"); }
+    try { localStorage.setItem("vidaplena-lang", lang); } catch(e){}
+    refreshWaLinks();
+  }
+  var langBtn = $("#langToggle");
+  if (langBtn) langBtn.addEventListener("click", function(){ applyLang(lang === "es" ? "en" : "es"); });
+  applyLang(lang);
 
   /* ---- Service preselect from cards ---- */
   $$("[data-service]").forEach(function(a){
@@ -697,17 +927,22 @@ footer a:hover{color:var(--accent)}
       return;
     }
     err.textContent = "";
+    var es = lang === "es", svc = $("#fService").value;
+    var priceEl = document.querySelector('[data-wa-service="' + svc + '"]');
     var lines = [
-      "Hello " + CONFIG.clinicName + ", I would like to book an appointment.",
+      es ? "Hola " + CONFIG.clinicName + ", quiero reservar una cita."
+         : "Hello " + CONFIG.clinicName + ", I would like to book an appointment.",
       "",
-      "Name: " + name,
-      "Phone: " + phone,
-      "Service: " + $("#fService").value
+      (es ? "Nombre: " : "Name: ") + name,
+      (es ? "Teléfono: " : "Phone: ") + phone,
+      (es ? "Servicio: " : "Service: ") + svcName(svc) +
+        (priceEl ? (es ? " (precio de ejemplo demo $" : " (demo example price $") +
+                   priceEl.getAttribute("data-wa-price") + ")" : "")
     ];
-    if (dateInput.value) lines.push("Preferred date: " + dateInput.value);
-    lines.push("Preferred time: " + $("#fTime").value);
+    if (dateInput.value) lines.push((es ? "Fecha preferida: " : "Preferred date: ") + dateInput.value);
+    lines.push((es ? "Hora preferida: " : "Preferred time: ") + $("#fTime").value);
     var notes = $("#fNotes").value.trim();
-    if (notes) lines.push("Notes: " + notes);
+    if (notes) lines.push((es ? "Notas: " : "Notes: ") + notes);
     window.open(waUrl(lines.join("\n")), "_blank", "noopener");
     form.style.display = "none";
     $("#formSuccess").classList.add("show");
