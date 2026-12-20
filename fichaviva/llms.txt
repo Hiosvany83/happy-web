@@ -5,7 +5,7 @@
 - URL: https://hiosvany83.github.io/happy-web/fichaviva/
 - Lanzamiento / sello: 20-dic-2026 (datos verificados el 20 de diciembre de 2026)
 - Precio fundador: 19 USD/mes para los 10 primeros negocios, sin permanencia; precio fundador respetado mientras el servicio siga activo
-- Incluye: sello de actualización con fecha, horarios y precios al día, datos estructurados Schema.org, archivo llms.txt, botón directo a WhatsApp, revisión mensual, cambios por WhatsApp
+- Incluye: revisión inicial sin costo, sello de actualización con fecha, horarios y precios al día, fotos y novedades, reseñas vigiladas, informe mensual claro, datos estructurados Schema.org, archivo llms.txt, botón directo a WhatsApp, revisión mensual, cambios por WhatsApp
 - Pago: PayPal o USDC
 - Contacto WhatsApp: https://wa.me/5353332747 (+53 5333 2747)
 - Email: hgomezlabrada@gmail.com
@@ -13,8 +13,31 @@
 - Idiomas: español, inglés
 - Zonas: Estados Unidos y España (negocios hispanos)
 
+## Cómo funciona
+
+1. El negocio escribe por WhatsApp al +53 5333 2747 con su nombre y ciudad.
+2. HaPpy Web revisa cómo aparece hoy su ficha en Google y en la IA (revisión inicial sin costo).
+3. Se actualizan horarios, precios, servicios y contacto, y se mantienen al día cada mes. Los cambios se piden por WhatsApp.
+
+## Precio
+
+- Fundador: 19 USD/mes, solo para los 10 primeros negocios, desde el 20-dic-2026.
+- Sin permanencia: se puede cancelar cuando se quiera.
+- No se necesita página web para empezar; FichaViva trabaja sobre la ficha de Google del negocio.
+
 ## Preguntas frecuentes
 
 - ¿Qué es FichaViva? El servicio de HaPpy Web que mantiene viva la ficha digital de un negocio con datos verificados y sello de fecha.
 - ¿Cuánto cuesta? 19 USD/mes precio fundador para los 10 primeros, desde el 20-dic-2026.
 - ¿Cómo empezar? Escribir por WhatsApp al +53 5333 2747 con nombre del negocio y ciudad; revisión inicial sin costo.
+- ¿Cómo se paga desde Estados Unidos o España? Por PayPal o USDC, coordinado por WhatsApp.
+- ¿Qué pasa si cambia un horario o un precio? Se avisa por WhatsApp y se actualiza en la ficha.
+- ¿Puedo cancelar cuando quiera? Sí, no hay permanencia.
+
+## Enlaces
+
+- FichaViva: https://hiosvany83.github.io/happy-web/fichaviva/
+- Precio fundador: https://hiosvany83.github.io/happy-web/fichaviva/#precio
+- Preguntas frecuentes: https://hiosvany83.github.io/happy-web/fichaviva/#faq
+- HaPpy Web: https://hiosvany83.github.io/happy-web/
+- WhatsApp: https://wa.me/5353332747
