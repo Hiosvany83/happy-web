@@ -1,143 +1,340 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Reconly — AI Finance Operations Dashboard</title>
 <meta name="description" content="Reconly is a production-quality AI finance operations dashboard UI kit: cash flow, invoicing, AP automation, budgets, payroll and an AI finance copilot. 42 screens, light + dark, pure HTML/CSS/JS.">
-<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<meta name="theme-color" content="#07070d">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Reconly — AI Finance Operations Dashboard">
+<meta property="og:description" content="Reconly is a production-quality AI finance operations dashboard UI kit: cash flow, invoicing, AP automation, budgets, payroll and an AI finance copilot. 42 screens, light + dark, pure HTML/CSS/JS.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2307070d'/%3E%3Ctext x='32' y='44' font-family='Georgia' font-size='34' font-weight='900' fill='%2310b981' text-anchor='middle'%3ER%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/tokens.css">
-<link rel="stylesheet" href="css/base.css">
-<link rel="stylesheet" href="css/components.css">
-<link rel="stylesheet" href="css/app.css">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Reconly", "applicationCategory": "BusinessApplication", "operatingSystem": "Web", "description": "42 pantallas HTML/CSS/JS, claro y oscuro, licencia incluida", "offers": {"@type": "Offer", "price": "29", "priceCurrency": "USD", "url": "https://happyenergy.sell.app"}}</script>
-<style>@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}</style>
+<noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
+<style>
+:root{--bg:#07070d;--card:rgba(255,255,255,.045);--line:rgba(255,255,255,.1);--tx:#f4f2ec;--mut:#a7a5b5;--a1:#10b981;--a2:#34d399;--a3:#22d3ee;--r:22px}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--tx);font-family:Inter,system-ui,sans-serif;overflow-x:hidden;line-height:1.6}
+h1,h2,h3,.sora{font-family:Sora,Inter,sans-serif;line-height:1.05;letter-spacing:-.02em}
+a{color:inherit;text-decoration:none}.wrap{width:min(1180px,92%);margin:0 auto}
+::selection{background:var(--a1);color:#08110c}
+.ambient{position:fixed;inset:0;z-index:-2;background:radial-gradient(900px 600px at 85% -10%,#10b981A,transparent 60%),radial-gradient(800px 550px at -10% 30%,#34d399A,transparent 60%),radial-gradient(700px 500px at 60% 110%,#22d3eeA,transparent 60%),var(--bg)}
+.noise{position:fixed;inset:0;z-index:60;pointer-events:none;opacity:.05;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)' opacity='.6'/%3E%3C/svg%3E")}
+#glow{position:fixed;width:520px;height:520px;border-radius:50%;pointer-events:none;z-index:0;background:radial-gradient(circle,#10b981G,transparent 65%);transform:translate(-50%,-50%);display:none}
+@media(pointer:fine){#glow{display:block}}
+nav{position:fixed;top:14px;left:50%;transform:translateX(-50%);z-index:50;width:min(1180px,94%);display:flex;align-items:center;justify-content:space-between;gap:14px;padding:12px 18px;border:1px solid var(--line);border-radius:999px;background:rgba(10,10,18,.66);backdrop-filter:blur(16px)}
+.logo{font-family:Sora;font-weight:800;font-size:1.15rem}.logo b{color:var(--a1)}
+.logo small{display:block;font-family:Inter;font-weight:500;font-size:.6rem;letter-spacing:.18em;text-transform:uppercase;color:var(--mut)}
+.navlinks{display:none;gap:26px;font-size:.92rem;color:var(--mut)}.navlinks a:hover{color:var(--tx)}
+@media(min-width:900px){.navlinks{display:flex}}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:14px 26px;border-radius:999px;font-weight:700;font-size:.98rem;transition:transform .25s,box-shadow .25s}
+.btn-acc{background:linear-gradient(120deg,var(--a1),var(--a2));color:#0a0f14;box-shadow:0 10px 34px #10b981S}
+.btn-acc:hover{transform:translateY(-2px) scale(1.02)}
+.btn-ghost{border:1px solid var(--line);background:rgba(255,255,255,.04)}
+.btn-ghost:hover{transform:translateY(-2px);border-color:rgba(255,255,255,.35)}
+.btn-sm{padding:10px 20px;font-size:.9rem;white-space:nowrap}
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;padding:150px 0 100px;overflow:hidden}
+#hero3d{position:absolute;inset:0;z-index:0}#hero3d canvas{display:block}
+.hero-poster{position:absolute;inset:0;z-index:-1;background:radial-gradient(640px 640px at 78% 42%,#10b981P,transparent 62%),radial-gradient(520px 520px at 88% 70%,#34d399P,transparent 62%),radial-gradient(420px 420px at 62% 18%,#22d3eeP,transparent 60%)}
+.hero-fade{position:absolute;inset:auto 0 0;height:180px;background:linear-gradient(transparent,var(--bg));z-index:1}
+.hero-grid{position:relative;z-index:2;display:grid;gap:52px;align-items:center}
+@media(min-width:1020px){.hero-grid{grid-template-columns:1.02fr .98fr}}
+.pill{display:inline-flex;align-items:center;gap:9px;padding:8px 16px;border:1px solid var(--line);border-radius:999px;background:rgba(255,255,255,.05);font-size:.82rem;color:var(--mut);backdrop-filter:blur(8px)}
+.pill .dot{width:8px;height:8px;border-radius:50%;background:var(--a1);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 9px transparent}100%{box-shadow:0 0 0 0 transparent}}
+h1{font-size:clamp(2.6rem,7.4vw,5.2rem);font-weight:800;margin:26px 0 22px}
+h1 .grad{background:linear-gradient(95deg,var(--a1),var(--a2) 50%,var(--a3));-webkit-background-clip:text;background-clip:text;color:transparent}
+h1 .line{display:block;overflow:hidden}h1 .line>span{display:inline-block}
+.lead{font-size:clamp(1.02rem,2.3vw,1.24rem);color:#cfcdd9;max-width:600px}
+.hero-cta{display:flex;flex-wrap:wrap;gap:14px;margin:34px 0 28px}
+.hero-proof{display:flex;flex-wrap:wrap;gap:10px 24px;color:var(--mut);font-size:.92rem}.hero-proof b{color:var(--tx)}
+.scroll-hint{position:absolute;bottom:24px;left:50%;transform:translateX(-50%);z-index:2;color:var(--mut);font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;text-align:center}
+.scroll-hint::after{content:"";display:block;width:1px;height:40px;margin:10px auto 0;background:linear-gradient(var(--a1),transparent);animation:drip 1.8s infinite}
+@keyframes drip{0%{transform:scaleY(0);transform-origin:top}55%{transform:scaleY(1);transform-origin:top}56%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+/* dashboard mockup */
+.dash{position:relative;border:1px solid rgba(255,255,255,.16);border-radius:24px;background:linear-gradient(160deg,rgba(20,20,32,.92),rgba(10,10,18,.96));box-shadow:0 40px 90px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.03) inset;overflow:hidden;transform-style:preserve-3d}
+.dash .shine{position:absolute;inset:0;background:radial-gradient(460px circle at var(--mx,50%) var(--my,50%),rgba(255,255,255,.1),transparent 55%);opacity:0;transition:opacity .3s;pointer-events:none;z-index:5}
+.dash:hover .shine{opacity:1}
+.dash-bar{display:flex;align-items:center;gap:8px;padding:13px 16px;border-bottom:1px solid var(--line);font-size:.8rem;color:var(--mut)}
+.dash-bar i{width:11px;height:11px;border-radius:50%;background:#ff5f57}.dash-bar i:nth-child(2){background:#febc2e}.dash-bar i:nth-child(3){background:#28c840}
+.dash-bar .url{margin-left:8px;border:1px solid var(--line);border-radius:999px;padding:4px 14px;background:rgba(255,255,255,.04);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.demo-tag{margin-left:auto;font-weight:800;letter-spacing:.1em;text-transform:uppercase;font-size:.64rem;color:#0a0f14;background:linear-gradient(120deg,var(--a1),var(--a2));padding:5px 11px;border-radius:999px;white-space:nowrap}
+.dash-body{display:grid;grid-template-columns:1fr}
+@media(min-width:560px){.dash-body{grid-template-columns:150px 1fr}}
+.dash-side{display:none;border-right:1px solid var(--line);padding:18px 14px;font-size:.8rem;color:var(--mut)}
+@media(min-width:560px){.dash-side{display:block}}
+.dash-side .ws{font-family:Sora;font-weight:700;color:var(--tx);margin-bottom:4px}
+.dash-side .grp{font-size:.64rem;letter-spacing:.16em;text-transform:uppercase;margin:16px 0 7px;color:#7d7b8f}
+.dash-side a{display:block;padding:6px 9px;border-radius:9px}
+.dash-side a.on{background:#10b981B;color:var(--tx);font-weight:700}
+.dash-main{padding:18px;min-width:0}
+.dash-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+.dash-head h3{font-size:1.12rem}.dash-head span{color:var(--mut);font-size:.78rem}
+.kpis{display:grid;grid-template-columns:repeat(2,1fr);gap:11px;margin:16px 0}
+@media(min-width:560px){.kpis{grid-template-columns:repeat(4,1fr)}}
+.kpi{border:1px solid var(--line);border-radius:15px;padding:13px;background:rgba(255,255,255,.04)}
+.kpi small{display:block;color:var(--mut);font-size:.68rem;letter-spacing:.06em;text-transform:uppercase}
+.kpi b{font-family:Sora;font-size:1.28rem}
+.kpi em{display:block;font-style:normal;font-size:.74rem;color:var(--a1);font-weight:700}
+.panel{border:1px solid var(--line);border-radius:16px;padding:15px;background:rgba(255,255,255,.03);margin-top:11px}
+.panel h4{font-family:Sora;font-size:.9rem;display:flex;justify-content:space-between;gap:10px}
+.panel h4 span{color:var(--mut);font-family:Inter;font-weight:500;font-size:.74rem}
+.chart-line{fill:none;stroke:url(#lg);stroke-width:3;stroke-linecap:round;stroke-dasharray:900;stroke-dashoffset:900;animation:draw 2.6s ease forwards .4s}
+.chart-area{fill:url(#ag);opacity:0;animation:fadein 1.2s ease forwards 1.2s}
+@keyframes draw{to{stroke-dashoffset:0}}@keyframes fadein{to{opacity:1}}
+.bars{display:flex;align-items:flex-end;gap:7px;height:74px;margin-top:12px}
+.bars i{flex:1;border-radius:6px 6px 2px 2px;background:linear-gradient(180deg,var(--a1),var(--a2));opacity:.88;transform-origin:bottom;animation:grow 1.1s cubic-bezier(.2,.9,.3,1.2) both}
+@keyframes grow{from{transform:scaleY(0)}}
+.rows{margin-top:10px;font-size:.82rem}
+.row{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid rgba(255,255,255,.07);color:#d9d7e4}
+.row:last-child{border-bottom:0}.row span{color:var(--mut)}
+.badge{font-size:.68rem;font-weight:800;padding:3px 9px;border-radius:999px;background:#10b981B;color:var(--a1);white-space:nowrap}
+.ai-box{border:1px solid #10b981L;border-radius:16px;padding:15px;margin-top:11px;background:linear-gradient(140deg,#10b981B,transparent);font-size:.86rem;color:#e6e3f2}
+.ai-box b{color:var(--a1)}
+.dash-foot{padding:11px 16px;border-top:1px solid var(--line);color:var(--mut);font-size:.74rem}
+.marquee{border-block:1px solid var(--line);padding:20px 0;overflow:hidden;background:rgba(255,255,255,.02)}
+.marquee-track{display:flex;width:max-content;animation:scroll 28s linear infinite}
+.marquee span{font-family:Sora;font-weight:700;font-size:1.2rem;padding:0 26px;white-space:nowrap;color:#d9d7e4}
+.marquee i{color:var(--a1);font-style:normal}
+@keyframes scroll{to{transform:translateX(-50%)}}
+section{padding:105px 0;position:relative}
+.kicker{font-size:.78rem;letter-spacing:.26em;text-transform:uppercase;color:var(--a1);font-weight:700;margin-bottom:16px}
+h2{font-size:clamp(2rem,5.4vw,3.5rem);font-weight:800;max-width:840px}
+.sub{color:var(--mut);font-size:1.08rem;max-width:700px;margin-top:18px}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:10px}
+@media(min-width:900px){.stats{grid-template-columns:repeat(4,1fr)}}
+.stat{border:1px solid var(--line);border-radius:var(--r);padding:30px 24px;background:var(--card)}
+.stat .num{font-family:Sora;font-size:clamp(2.1rem,5vw,3.3rem);font-weight:800;background:linear-gradient(95deg,var(--a1),var(--a2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.stat p{color:var(--mut);font-size:.94rem;margin-top:6px}
+.grid{display:grid;gap:20px;margin-top:54px}
+@media(min-width:820px){.g2{grid-template-columns:1fr 1fr}.g3{grid-template-columns:repeat(3,1fr)}}
+.card{position:relative;border:1px solid var(--line);border-radius:var(--r);background:var(--card);overflow:hidden;transform-style:preserve-3d;transition:border-color .3s}
+.card:hover{border-color:#10b981L}
+.card .shine{position:absolute;inset:0;background:radial-gradient(420px circle at var(--mx,50%) var(--my,50%),rgba(255,255,255,.09),transparent 55%);opacity:0;transition:opacity .3s;pointer-events:none;z-index:2}
+.card:hover .shine{opacity:1}
+.card .body{padding:28px}
+.tag{display:inline-block;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--a1);border:1px solid #10b981L;padding:5px 12px;border-radius:999px;margin-bottom:14px}
+.card h3{font-size:1.42rem;margin-bottom:10px}.card p{color:var(--mut);font-size:.98rem}
+.card ul{list-style:none;margin-top:14px;color:#cfcdd9;font-size:.94rem}
+.card li{padding:5px 0 5px 26px;position:relative}.card li::before{content:"✓";position:absolute;left:0;color:var(--a1);font-weight:800}
+.chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:36px}
+.chip{border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:.88rem;background:rgba(255,255,255,.05);transition:border-color .25s,transform .25s}
+.chip:hover{border-color:var(--a1);transform:translateY(-2px)}
+.offer{border-radius:32px;padding:clamp(34px,6vw,70px);background:linear-gradient(135deg,#10b981D,#10101c 55%,#34d399D);border:1px solid #10b981L;position:relative;overflow:hidden}
+.offer::before{content:"";position:absolute;width:560px;height:560px;border-radius:50%;right:-180px;top:-220px;background:radial-gradient(circle,#10b981P,transparent 65%)}
+.offer .cols{display:grid;gap:36px;margin-top:38px;position:relative}
+@media(min-width:900px){.offer .cols{grid-template-columns:1.4fr 1fr}}
+.offer ul{list-style:none}
+.offer li{padding:11px 0 11px 34px;position:relative;color:#e6e3f2;border-bottom:1px solid rgba(255,255,255,.09)}
+.offer li::before{content:"✦";position:absolute;left:2px;color:var(--a1)}
+.pricebox{background:rgba(0,0,0,.35);border:1px solid var(--line);border-radius:var(--r);padding:32px;text-align:center;align-self:start}
+.pricebox .big{font-family:Sora;font-size:3.8rem;font-weight:800;color:var(--a1);line-height:1}
+.pricebox p{color:var(--mut);margin-top:12px}
+details{border:1px solid var(--line);border-radius:18px;background:var(--card);padding:22px 26px;margin-top:14px}
+summary{cursor:pointer;font-family:Sora;font-weight:700;font-size:1.08rem;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::after{content:"+";color:var(--a1);font-size:1.5rem;line-height:1;transition:transform .3s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:var(--mut);margin-top:14px}
+.final{text-align:center;padding:135px 0}
+.final h2{margin:0 auto;font-size:clamp(2.4rem,7vw,4.6rem)}
+.final p{color:var(--mut);margin:24px auto 40px;max-width:560px;font-size:1.1rem}
+footer{border-top:1px solid var(--line);padding:44px 0;color:var(--mut);font-size:.94rem}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}
+footer a{color:var(--a1)}
+.reveal{opacity:0;transform:translateY(44px)}.no-anim .reveal{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.001s!important;transition-duration:.001s!important}html{scroll-behavior:auto}.reveal{opacity:1;transform:none}.marquee-track{animation:none}.chart-line{stroke-dashoffset:0}.chart-area{opacity:1}}
+</style>
 </head>
 <body>
-<div class="shell" id="shell">
-
-  <div class="scrim" id="scrim"></div>
-
-  <!-- ============ SIDEBAR ============ -->
-  <aside class="sidebar" id="sidebar" aria-label="Primary">
-    <div class="brand">
-      <div class="logo">✓</div>
-      <span class="wordmark">Reconly</span>
-      <span class="version">v1.1</span>
+<div class="ambient"></div><div class="noise"></div><div id="glow"></div>
+<nav>
+  <a class="logo" href="#top">Re<b>c</b>only<small>AI Finance Operations</small></a>
+  <div class="navlinks"><a href="#features">Features</a><a href="#screens">Screens</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a></div>
+  <a class="btn btn-acc btn-sm" href="https://happyenergy.sell.app" target="_blank" rel="noopener">Buy — $29</a>
+</nav>
+<header class="hero" id="top">
+  <div class="hero-poster"></div><div id="hero3d" aria-hidden="true"></div><div class="hero-fade"></div>
+  <div class="wrap hero-grid">
+    <div>
+      <span class="pill"><span class="dot"></span> AI finance operations · UI kit · 42 screens</span>
+      <h1><span class="line"><span>Finance ops,</span></span><span class="line"><span class="grad">reconciled</span></span><span class="line"><span>by design.</span></span></h1>
+      <p class="lead">Reconly is a production-quality AI finance operations dashboard UI kit: cash flow, invoicing, AP automation, budgets, payroll and an AI finance copilot. 42 screens, light + dark, pure HTML/CSS/JS.</p>
+      <div class="hero-cta">
+        <a class="btn btn-acc" href="https://happyenergy.sell.app" target="_blank" rel="noopener">Get Reconly — $29 →</a>
+        <a class="btn btn-ghost" href="#screens">Explore the screens</a>
+      </div>
+      <div class="hero-proof"><span><b>42</b> screens</span><span><b>Light + dark</b></span><span><b>Pure</b> HTML/CSS/JS</span><span>License included</span></div>
     </div>
-
-    <div class="workspace-switcher" id="ws-switcher" tabindex="0" role="button" aria-label="Switch workspace">
-      <span class="avatar avatar-sm" style="background:#10b981">A</span>
-      <span class="grow" style="min-width:0">
-        <span class="ws-name">Arcadia Systems</span>
-        <span class="ws-plan">Scale plan</span>
-      </span>
-      <span class="text-3">⇅</span>
-    </div>
-
-    <button class="cmdk-trigger" id="cmdk-btn" aria-label="Open command palette">
-      <span>⌕</span><span class="grow" style="text-align:left">Search or command…</span><span class="kbd">⌘K</span>
-    </button>
-
-    <nav class="grow" style="overflow-y:auto">
-      <div class="nav-group">Overview</div>
-      <a class="nav-item" href="#/command" data-nav="command"><span class="icon">▦</span>Command Center</a>
-      <a class="nav-item" href="#/cashflow" data-nav="cashflow"><span class="icon">≋</span>Cash Flow</a>
-      <a class="nav-item" href="#/calendar" data-nav="calendar"><span class="icon">🗓</span>Cash Calendar</a>
-      <a class="nav-item" href="#/revenue" data-nav="revenue"><span class="icon">↗</span>Revenue Analytics</a>
-
-      <div class="nav-group">Money in</div>
-      <a class="nav-item" href="#/invoices" data-nav="invoices"><span class="icon">🧾</span>Invoices<span class="nav-badge warn">4 overdue</span></a>
-      <a class="nav-item" href="#/customers" data-nav="customers"><span class="icon">👤</span>Customers</a>
-      <a class="nav-item" href="#/invoice-detail" data-nav="invoice-detail"><span class="icon">📄</span>Invoice Detail</a>
-
-      <div class="nav-group">Money out</div>
-      <a class="nav-item" href="#/bills" data-nav="bills"><span class="icon">📥</span>Bills &amp; Payables</a>
-      <a class="nav-item" href="#/bill-detail" data-nav="bill-detail"><span class="icon">🔎</span>Bill &amp; Approval</a>
-      <a class="nav-item" href="#/approvals" data-nav="approvals"><span class="icon">✔</span>Approvals<span class="nav-badge">7</span></a>
-      <a class="nav-item" href="#/automation" data-nav="automation"><span class="icon">✦</span>AI Invoice Automation</a>
-      <a class="nav-item" href="#/spend" data-nav="spend"><span class="icon">💳</span>Spend &amp; Expenses</a>
-      <a class="nav-item" href="#/vendors" data-nav="vendors"><span class="icon">🏢</span>Vendors</a>
-      <a class="nav-item" href="#/vendor-detail" data-nav="vendor-detail"><span class="icon">🏷</span>Vendor Detail</a>
-      <a class="nav-item" href="#/cards" data-nav="cards"><span class="icon">▭</span>Cards &amp; Transactions</a>
-      <a class="nav-item" href="#/payroll" data-nav="payroll"><span class="icon">👥</span>Payroll</a>
-
-      <div class="nav-group">Intelligence</div>
-      <a class="nav-item" href="#/budgets" data-nav="budgets"><span class="icon">🎯</span>Budgets</a>
-      <a class="nav-item" href="#/ai-costs" data-nav="ai-costs"><span class="icon">🧠</span>AI Cost Intelligence</a>
-      <a class="nav-item" href="#/forecast" data-nav="forecast"><span class="icon">🔮</span>Forecast &amp; Scenarios</a>
-      <a class="nav-item" href="#/copilot" data-nav="copilot"><span class="icon">✦</span>AI Finance Copilot</a>
-      <a class="nav-item" href="#/tax" data-nav="tax"><span class="icon">🏛</span>Tax &amp; Compliance</a>
-      <a class="nav-item" href="#/reports" data-nav="reports"><span class="icon">📊</span>Reports</a>
-
-      <div class="nav-group">System</div>
-      <a class="nav-item" href="#/integrations" data-nav="integrations"><span class="icon">🔌</span>Integrations</a>
-      <a class="nav-item" href="#/search" data-nav="search"><span class="icon">⌕</span>Global Search</a>
-      <a class="nav-item" href="#/notifications" data-nav="notifications"><span class="icon">🔔</span>Notifications</a>
-      <a class="nav-item" href="#/settings-profile" data-nav="settings-profile"><span class="icon">⚙</span>Settings — Profile</a>
-      <a class="nav-item" href="#/settings-workspace" data-nav="settings-workspace"><span class="icon">🏠</span>Settings — Workspace</a>
-      <a class="nav-item" href="#/settings-team" data-nav="settings-team"><span class="icon">🛡</span>Settings — Team &amp; Roles</a>
-      <a class="nav-item" href="#/settings-billing" data-nav="settings-billing"><span class="icon">💎</span>Settings — Billing</a>
-
-      <div class="nav-group">Public &amp; states</div>
-      <a class="nav-item" href="#/landing" data-nav="landing"><span class="icon">🌐</span>Landing Page</a>
-      <a class="nav-item" href="#/pricing" data-nav="pricing"><span class="icon">🏷</span>Pricing</a>
-      <a class="nav-item" href="#/signin" data-nav="signin"><span class="icon">🔑</span>Sign In</a>
-      <a class="nav-item" href="#/signup" data-nav="signup"><span class="icon">✎</span>Sign Up</a>
-      <a class="nav-item" href="#/verify" data-nav="verify"><span class="icon">✉</span>Verify Email</a>
-      <a class="nav-item" href="#/reset" data-nav="reset"><span class="icon">↺</span>Reset Password</a>
-      <a class="nav-item" href="#/onboarding" data-nav="onboarding"><span class="icon">🚀</span>Onboarding</a>
-      <a class="nav-item" href="#/styleguide" data-nav="styleguide"><span class="icon">🎨</span>Style Guide</a>
-      <a class="nav-item" href="#/states" data-nav="states"><span class="icon">▢</span>Empty States</a>
-      <a class="nav-item" href="#/loading" data-nav="loading"><span class="icon">◌</span>Loading States</a>
-      <a class="nav-item" href="#/notfound" data-nav="notfound"><span class="icon">404</span>404 Page</a>
-      <a class="nav-item" href="#/maintenance" data-nav="maintenance"><span class="icon">🛠</span>Maintenance</a>
-    </nav>
-
-    <div class="sidebar-foot">
-      <div class="flex items-center gap-2">
-        <span class="avatar" style="background:#10b981">DW</span>
-        <div class="grow" style="min-width:0">
-          <div class="font-semibold text-sm" style="white-space:nowrap">Dana Whitfield</div>
-          <div class="text-sm text-3">CFO · Owner</div>
+    <div class="dash tilt" aria-label="Reconly dashboard preview with example demo data">
+      <div class="shine"></div>
+      <div class="dash-bar"><i></i><i></i><i></i><span class="url">reconly · Command Center</span><span class="demo-tag">Demo data</span></div>
+      <div class="dash-body">
+        <aside class="dash-side"><div class="ws">Arcadia Systems</div><div>Example workspace</div><div class="grp">Overview</div><a href="#screens" class="on">Command Center</a><a href="#screens" class="">Cash Flow</a><a href="#screens" class="">Cash Calendar</a><a href="#screens" class="">Revenue Analytics</a><div class="grp">Money in</div><a href="#screens" class="">Invoices</a><a href="#screens" class="">Customers</a><div class="grp">Money out</div><a href="#screens" class="">Bills &amp; Payables</a><a href="#screens" class="">Approvals</a><a href="#screens" class="">Payroll</a><div class="grp">Intelligence</div><a href="#screens" class="">Budgets</a><a href="#screens" class="">AI Finance Copilot</a><a href="#screens" class="">Forecast &amp; Scenarios</a></aside>
+        <div class="dash-main">
+          <div class="dash-head"><h3>Command Center</h3><span>Example figures — demo only</span></div>
+          <div class="kpis"><div class="kpi"><small>Cash balance</small><b>$248,590</b><em>▲ example</em></div><div class="kpi"><small>Revenue MTD</small><b>$96,240</b><em>▲ example</em></div><div class="kpi"><small>Overdue invoices</small><b>4</b><em>example</em></div><div class="kpi"><small>Approvals pending</small><b>7</b><em>example</em></div></div>
+          <div class="panel"><h4>Cash flow <span>example data</span></h4>
+            <svg viewBox="0 0 520 150" width="100%" height="118" role="img" aria-label="Animated example chart">
+              <defs><linearGradient id="lg" x1="0" x2="1"><stop offset="0" stop-color="#10b981"/><stop offset=".55" stop-color="#34d399"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+              <linearGradient id="ag" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#10b981" stop-opacity=".32"/><stop offset="1" stop-color="#10b981" stop-opacity="0"/></linearGradient></defs>
+              <path class="chart-area" d="M8,118 C70,104 105,72 160,82 C215,92 245,48 305,56 C365,64 395,30 455,36 L512,18 L512,150 L8,150 Z"/>
+              <path class="chart-line" d="M8,118 C70,104 105,72 160,82 C215,92 245,48 305,56 C365,64 395,30 455,36 L512,18"/>
+            </svg>
+            <div class="bars" aria-hidden="true"><i style="height:38%;animation-delay:0.00s"></i><i style="height:52%;animation-delay:0.07s"></i><i style="height:44%;animation-delay:0.14s"></i><i style="height:63%;animation-delay:0.21s"></i><i style="height:57%;animation-delay:0.28s"></i><i style="height:74%;animation-delay:0.35s"></i><i style="height:68%;animation-delay:0.42s"></i><i style="height:86%;animation-delay:0.49s"></i><i style="height:79%;animation-delay:0.56s"></i><i style="height:95%;animation-delay:0.63s"></i><i style="height:88%;animation-delay:0.70s"></i><i style="height:100%;animation-delay:0.77s"></i></div>
+          </div>
+          <div class="panel"><h4>Needs attention <span>example rows</span></h4><div class="rows"><div class="row"><div>Example invoice #1042<br><span>Due this week · example</span></div><span class="badge">Overdue</span></div><div class="row"><div>Example vendor bill<br><span>Approval requested · example</span></div><span class="badge">Approve</span></div><div class="row"><div>Payroll run<br><span>Scheduled · example</span></div><span class="badge">Ready</span></div></div></div>
+          <div class="ai-box"><b>✦ AI Finance Copilot</b><br>“Cash stays positive through the forecast window; 4 overdue invoices are the fastest lever.” <span style="color:var(--mut)">(example)</span></div>
         </div>
-        <button class="btn btn-ghost btn-icon btn-sm" id="theme-toggle" aria-label="Toggle color theme">◐</button>
       </div>
-      <div class="text-sm text-3 mt-2">October close · <a href="#/reports">6 of 8 tasks</a></div>
+      <div class="dash-foot">Preview mockup built with HTML/CSS. Every figure, name and row above is example demo data — not real customer metrics.</div>
     </div>
-  </aside>
-
-  <!-- ============ MAIN ============ -->
-  <div class="main">
-    <header class="topbar">
-      <button class="btn btn-ghost btn-icon" id="nav-toggle" aria-label="Toggle navigation">☰</button>
-      <div class="crumbs" style="min-width:0">
-        <h1 id="crumb-title">Command Center</h1>
-        <span class="sep">/</span><span id="crumb-sub">Real-time cash, revenue and payables</span>
-      </div>
-      <input class="input topbar-search" id="topbar-search" type="search" placeholder="Search invoices, bills, vendors…  ( / )" aria-label="Search">
-      <span class="badge badge-ai hide-sm">✦ AI on</span>
-      <span class="badge badge-neutral hide-md" id="today-label">Tue, Nov 11, 2026</span>
-      <button class="btn btn-primary btn-sm hide-sm" id="new-invoice-btn">＋ New invoice</button>
-      <a class="icon-btn" href="#/notifications" aria-label="Notifications">🔔<span class="dot"></span></a>
-    </header>
-
-    <main class="content" id="app" tabindex="-1"></main>
   </div>
-</div>
-
-<div id="toast-root" aria-live="polite"></div>
-
-<script src="js/data.js"></script>
-<script src="js/charts.js"></script>
-<script src="js/components.js"></script>
-<script src="js/screens-a.js"></script>
-<script src="js/screens-b.js"></script>
-<script src="js/screens-c.js"></script>
-<script src="js/screens-d.js"></script>
-<script src="js/app.js"></script>
+  <div class="scroll-hint">Scroll</div>
+</header>
+<div class="marquee" aria-hidden="true"><div class="marquee-track" id="mq"></div></div>
+<section><div class="wrap"><div class="stats"><div class="stat reveal"><div class="num"><span data-count="42">0</span></div><p>screens, from Command Center to maintenance states</p></div><div class="stat reveal"><div class="num"><span data-count="2">0</span></div><p>themes: light and dark, fully token-driven</p></div><div class="stat reveal"><div class="num">$<span data-count="29">0</span></div><p>one-time price for the full kit</p></div><div class="stat reveal"><div class="num"><span data-count="100">0</span>%</div><p>pure HTML/CSS/JS — no build step required</p></div></div></div></section>
+<section id="features"><div class="wrap">
+  <p class="kicker reveal">Inside the kit</p>
+  <h2 class="reveal">The whole finance<br>back office, coded.</h2>
+  <p class="sub reveal">Cash in, cash out and the intelligence layer on top — every module below is a real screen in the kit, not a roadmap promise.</p>
+  <div class="grid g3"><article class="card tilt reveal"><div class="shine"></div><div class="body"><span class="tag">Overview</span><h3>Command Center &amp; cash flow</h3><p>Real-time cash, revenue and payables in one place, with a calendar view of what lands and what leaves.</p><ul><li>Command Center</li><li>Cash Flow</li><li>Cash Calendar</li><li>Revenue Analytics</li></ul></div></article><article class="card tilt reveal"><div class="shine"></div><div class="body"><span class="tag">Money in</span><h3>Invoicing that chases itself</h3><p>Invoices, customers and a full invoice detail screen — including the overdue states most kits skip.</p><ul><li>Invoices</li><li>Customers</li><li>Invoice Detail</li></ul></div></article><article class="card tilt reveal"><div class="shine"></div><div class="body"><span class="tag">Money out</span><h3>Payables, approvals, payroll</h3><p>Bills, approval flows, spend, vendors, cards and payroll: the complete money-out side of the ledger.</p><ul><li>Bills &amp; Payables</li><li>Bill &amp; Approval</li><li>Approvals</li><li>Spend &amp; Expenses</li><li>Vendors</li><li>Cards &amp; Transactions</li><li>Payroll</li></ul></div></article><article class="card tilt reveal"><div class="shine"></div><div class="body"><span class="tag">Automation</span><h3>AI invoice automation</h3><p>The AI layer for AP: capture, matching and exception handling, designed as a first-class screen.</p><ul><li>AI Invoice Automation</li><li>AI Cost Intelligence</li></ul></div></article><article class="card tilt reveal"><div class="shine"></div><div class="body"><span class="tag">Intelligence</span><h3>Budgets, forecast, copilot</h3><p>Budgets, forecast &amp; scenarios, tax &amp; compliance, reports — and an AI finance copilot console.</p><ul><li>Budgets</li><li>Forecast &amp; Scenarios</li><li>AI Finance Copilot</li><li>Tax &amp; Compliance</li><li>Reports</li></ul></div></article><article class="card tilt reveal"><div class="shine"></div><div class="body"><span class="tag">System &amp; states</span><h3>The screens kits forget</h3><p>Integrations, global search, notifications, settings, auth, onboarding, style guide and empty/loading/404 states.</p><ul><li>Integrations</li><li>Global Search</li><li>Settings — Team &amp; Roles</li><li>Landing Page</li><li>Pricing</li><li>Style Guide</li><li>Empty &amp; Loading States</li></ul></div></article></div>
+</div></section>
+<section id="screens"><div class="wrap">
+  <p class="kicker reveal">Screen inventory</p>
+  <h2 class="reveal">42 screens.<br>Zero dead ends.</h2>
+  <p class="sub reveal">The core screens below are taken from the product navigation itself, in light and dark; the full kit also includes their detail, empty and loading states.</p>
+  <div class="chips reveal"><span class="chip">Command Center</span><span class="chip">Cash Flow</span><span class="chip">Cash Calendar</span><span class="chip">Revenue Analytics</span><span class="chip">Invoices</span><span class="chip">Customers</span><span class="chip">Invoice Detail</span><span class="chip">Bills &amp; Payables</span><span class="chip">Bill &amp; Approval</span><span class="chip">Approvals</span><span class="chip">AI Invoice Automation</span><span class="chip">Spend &amp; Expenses</span><span class="chip">Vendors</span><span class="chip">Vendor Detail</span><span class="chip">Cards &amp; Transactions</span><span class="chip">Payroll</span><span class="chip">Budgets</span><span class="chip">AI Cost Intelligence</span><span class="chip">Forecast &amp; Scenarios</span><span class="chip">AI Finance Copilot</span><span class="chip">Tax &amp; Compliance</span><span class="chip">Reports</span><span class="chip">Integrations</span><span class="chip">Global Search</span><span class="chip">Notifications</span><span class="chip">Settings — Profile</span><span class="chip">Settings — Workspace</span><span class="chip">Settings — Team &amp; Roles</span><span class="chip">Settings — Billing</span><span class="chip">Landing Page</span><span class="chip">Pricing</span><span class="chip">Sign In</span><span class="chip">Sign Up</span><span class="chip">Verify Email</span><span class="chip">Reset Password</span><span class="chip">Onboarding</span><span class="chip">Style Guide</span><span class="chip">Empty States</span><span class="chip">Loading States</span><span class="chip">404 Page</span><span class="chip">Maintenance</span></div>
+</div></section>
+<section id="pricing"><div class="wrap">
+  <div class="offer reveal">
+    <p class="kicker">Pricing</p>
+    <h2>One price. The whole finance dashboard.</h2>
+    <div class="cols">
+      <ul><li>42 screens in pure HTML/CSS/JS</li><li>Light + dark themes</li><li>Cash flow, invoicing, AP automation, budgets and payroll</li><li>AI finance copilot screens included</li><li>Auth, onboarding, pricing and landing screens</li><li>Empty, loading, 404 and maintenance states</li><li>License included</li></ul>
+      <div class="pricebox">
+        <span class="tag">Reconly · Full kit</span>
+        <div class="big">$29</div>
+        <p>One-time payment. License included. Sold and delivered through SellApp.</p>
+        <p style="margin-top:24px"><a class="btn btn-acc" href="https://happyenergy.sell.app" target="_blank" rel="noopener">Buy on SellApp →</a></p>
+      </div>
+    </div>
+  </div>
+</div></section>
+<section id="faq"><div class="wrap">
+  <p class="kicker reveal">FAQ</p>
+  <h2 class="reveal">Before you buy.</h2>
+  <div style="margin-top:44px"><details class="reveal"><summary>What exactly do I get?</summary><p>42 coded screens covering cash flow, invoicing, AP automation, budgets, payroll and an AI finance copilot — in light and dark, as pure HTML/CSS/JS.</p></details><details class="reveal"><summary>Do I need a framework or build step?</summary><p>No. Reconly is pure HTML/CSS/JS, so you can open it, restyle it with tokens, or port screens into your stack.</p></details><details class="reveal"><summary>Is a license included?</summary><p>Yes — the license is included with the kit.</p></details><details class="reveal"><summary>Are the figures on this page real customer data?</summary><p>No. The dashboard preview uses clearly labeled example demo data so you can judge the design, not invented metrics.</p></details><details class="reveal"><summary>How do I buy?</summary><p>Through SellApp at happyenergy.sell.app, for $29.</p></details></div>
+</div></section>
+<section class="final"><div class="wrap">
+  <p class="kicker reveal">Reconly</p>
+  <h2 class="reveal">Close the month<br><span style="background:linear-gradient(95deg,var(--a1),var(--a3));-webkit-background-clip:text;background-clip:text;color:transparent">without the spreadsheet.</span></h2>
+  <p class="reveal">42 screens, light and dark, pure HTML/CSS/JS. Start from a finance dashboard that already looks reconciled.</p>
+  <a class="btn btn-acc reveal" style="font-size:1.1rem;padding:18px 38px" href="https://happyenergy.sell.app" target="_blank" rel="noopener">Get Reconly — $29 →</a>
+</div></section>
+<footer><div class="wrap">
+  <span><b style="color:var(--tx)">Reconly</b> · AI Finance Operations Dashboard UI kit · 42 screens · light + dark</span>
+  <span><a href="https://happyenergy.sell.app" target="_blank" rel="noopener">happyenergy.sell.app</a> · <a href="../">HaPpy Web</a></span>
+</div></footer>
+<script>
+(function(){
+"use strict";
+var reduced=matchMedia("(prefers-reduced-motion: reduce)").matches;
+var items=["Cash Flow", "Invoicing", "AP Automation", "Budgets", "Payroll", "AI Finance Copilot", "Forecast & Scenarios", "42 Screens", "Light + Dark"];
+var half=items.map(function(t){return "<span>"+t+" <i>✦</i></span>"}).join("");
+document.getElementById("mq").innerHTML=half+half;
+var glow=document.getElementById("glow");
+addEventListener("pointermove",function(e){glow.style.left=e.clientX+"px";glow.style.top=e.clientY+"px";},{passive:true});
+if(matchMedia("(pointer:fine)").matches&&!reduced){
+ document.querySelectorAll(".tilt").forEach(function(c){
+  c.addEventListener("pointermove",function(e){
+   var r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;
+   c.style.setProperty("--mx",(x*100)+"%");c.style.setProperty("--my",(y*100)+"%");
+   var d=c.classList.contains("dash")?3.5:6;
+   c.style.transform="perspective(1000px) rotateX("+((0.5-y)*d)+"deg) rotateY("+((x-0.5)*(d+2))+"deg) translateY(-4px)";
+  });
+  c.addEventListener("pointerleave",function(){c.style.transform="";});
+ });
+}
+function load(src){return new Promise(function(res,rej){var s=document.createElement("script");s.src=src;s.onload=res;s.onerror=rej;document.body.appendChild(s);});}
+function revealAll(){document.body.classList.add("no-anim");}
+if(reduced){revealAll();}
+else{
+ load("../assets/gsap.min.js").then(function(){return load("../assets/ScrollTrigger.min.js");}).then(function(){
+  gsap.registerPlugin(ScrollTrigger);
+  gsap.from("h1 .line>span",{yPercent:115,duration:1.05,stagger:.14,ease:"power4.out",delay:.1});
+  gsap.from(".hero .pill,.hero .lead,.hero-cta,.hero-proof",{y:34,opacity:0,duration:.9,stagger:.12,ease:"power3.out",delay:.35});
+  gsap.from(".dash",{y:60,opacity:0,rotateX:8,duration:1.15,ease:"power3.out",delay:.5});
+  document.querySelectorAll(".reveal").forEach(function(el){
+   gsap.to(el,{opacity:1,y:0,duration:.95,ease:"power3.out",scrollTrigger:{trigger:el,start:"top 88%"}});
+  });
+  document.querySelectorAll("[data-count]").forEach(function(el){
+   var end=+el.dataset.count,obj={v:0};
+   gsap.to(obj,{v:end,duration:1.6,ease:"power2.out",scrollTrigger:{trigger:el,start:"top 90%"},
+    onUpdate:function(){el.textContent=Math.round(obj.v);}});
+  });
+ }).catch(revealAll);
+ var start3d=function(){load("../assets/three.min.js").then(init3d).catch(function(){});};
+ if("requestIdleCallback" in window){requestIdleCallback(start3d,{timeout:1600});}
+ else{setTimeout(start3d,700);}
+}
+function init3d(){
+ if(!window.THREE)return;
+ var box=document.getElementById("hero3d"),renderer;
+ try{renderer=new THREE.WebGLRenderer({antialias:true,alpha:true});}catch(e){return;}
+ renderer.setPixelRatio(Math.min(devicePixelRatio,1.8));
+ box.appendChild(renderer.domElement);
+ var scene=new THREE.Scene();
+ var cam=new THREE.PerspectiveCamera(48,1,.1,100);cam.position.z=9;
+ var group=new THREE.Group();scene.add(group);
+ var knot=new THREE.Mesh(new THREE.TorusKnotGeometry(1.55,.46,220,28),
+  new THREE.MeshStandardMaterial({color:0x10b981,metalness:.9,roughness:.22,emissive:0x022c1c}));
+ group.add(knot);
+ var wire=new THREE.Mesh(new THREE.IcosahedronGeometry(2.75,1),
+  new THREE.MeshBasicMaterial({color:0x34d399,wireframe:true,transparent:true,opacity:.3}));
+ group.add(wire);
+ var ring=new THREE.Mesh(new THREE.TorusGeometry(3.35,.035,10,140),
+  new THREE.MeshBasicMaterial({color:0x22d3ee,transparent:true,opacity:.6}));
+ ring.rotation.x=1.25;group.add(ring);
+ var N=700,pos=new Float32Array(N*3);
+ for(var i=0;i<N;i++){var r=3.4+Math.random()*4.5,th=Math.random()*Math.PI*2,ph=Math.acos(2*Math.random()-1);
+  pos[i*3]=r*Math.sin(ph)*Math.cos(th);pos[i*3+1]=r*Math.sin(ph)*Math.sin(th);pos[i*3+2]=r*Math.cos(ph);}
+ var pg=new THREE.BufferGeometry();
+ pg.setAttribute("position",new THREE.BufferAttribute(pos,3));
+ var pts=new THREE.Points(pg,new THREE.PointsMaterial({color:0x10b981,size:.045,transparent:true,opacity:.8}));
+ scene.add(pts);
+ scene.add(new THREE.AmbientLight(0xffffff,.55));
+ var l1=new THREE.PointLight(0x10b981,2.2,40);l1.position.set(6,4,6);scene.add(l1);
+ var l2=new THREE.PointLight(0x34d399,2,40);l2.position.set(-6,-3,4);scene.add(l2);
+ var l3=new THREE.PointLight(0x22d3ee,1.4,40);l3.position.set(0,6,-4);scene.add(l3);
+ var mx=0,my=0,tx=0,ty=0;
+ addEventListener("pointermove",function(e){mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5;},{passive:true});
+ function resize(){
+  var w=box.clientWidth,h=box.clientHeight;
+  renderer.setSize(w,h);cam.aspect=w/h;cam.updateProjectionMatrix();
+  group.position.x=w>1020?3.1:0;group.position.y=w>1020?0:2.4;
+  var s=w>1020?1:.66;group.scale.set(s,s,s);
+ }
+ resize();addEventListener("resize",resize);
+ var visible=true;
+ new IntersectionObserver(function(en){visible=en[0].isIntersecting;}).observe(box);
+ var t0=performance.now();
+ (function loop(now){
+  requestAnimationFrame(loop);
+  if(!visible)return;
+  var t=(now-t0)/1000;
+  tx+=(mx-tx)*.045;ty+=(my-ty)*.045;
+  knot.rotation.x=t*.32;knot.rotation.y=t*.45;
+  wire.rotation.y=-t*.12;wire.rotation.x=t*.07;
+  ring.rotation.z=t*.25;pts.rotation.y=t*.03;
+  group.rotation.y=tx*.7;group.rotation.x=ty*.5;
+  renderer.render(scene,cam);
+ })(t0);
+}
+})();
+</script>
 </body>
 </html>
