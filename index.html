@@ -150,7 +150,7 @@ footer a{color:var(--gold)}
 .wa-float{position:fixed;right:20px;bottom:20px;z-index:55;width:62px;height:62px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 14px 36px rgba(37,211,102,.45);animation:bob 3s ease-in-out infinite}
 @keyframes bob{50%{transform:translateY(-7px)}}
 .wa-float svg{width:32px;height:32px;fill:#06280f}
-.reveal{opacity:0;transform:translateY(44px)}
+.reveal{opacity:1;transform:none}
 .no-anim .reveal{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){
  *,*::before,*::after{animation-duration:.001s!important;transition-duration:.001s!important}
@@ -443,23 +443,22 @@ if(reduced){revealAll();}
 else{
  load("assets/gsap.min.js").then(function(){return load("assets/ScrollTrigger.min.js");}).then(function(){
   gsap.registerPlugin(ScrollTrigger);
-  gsap.from("h1 .line>span",{yPercent:115,duration:1.05,stagger:.14,ease:"power4.out",delay:.1});
-  gsap.from(".hero .pill,.hero .lead,.hero-cta,.hero-proof",{y:34,opacity:0,duration:.9,stagger:.12,ease:"power3.out",delay:.35});
+  ScrollTrigger.config({ignoreMobileResize:true});
+  gsap.from("h1 .line>span",{yPercent:115,duration:1.05,stagger:.14,ease:"power4.out",delay:.1,clearProps:"transform"});
+  gsap.from(".hero .pill,.hero .lead,.hero-cta,.hero-proof",{y:34,opacity:0,duration:.9,stagger:.12,ease:"power3.out",delay:.35,clearProps:"opacity,transform"});
   document.querySelectorAll(".reveal").forEach(function(el){
-   gsap.to(el,{opacity:1,y:0,duration:.95,ease:"power3.out",
-    scrollTrigger:{trigger:el,start:"top 88%"}});
+   gsap.from(el,{opacity:0,y:44,duration:.95,ease:"power3.out",clearProps:"opacity,transform",
+    scrollTrigger:{trigger:el,start:"top 88%",once:true,toggleActions:"play none none none"}});
   });
   document.querySelectorAll(".step").forEach(function(el,i){
-   ScrollTrigger.create({trigger:el,start:"top 85%",onEnter:function(){setTimeout(function(){el.classList.add("on");},i*160);}});
+   ScrollTrigger.create({trigger:el,start:"top 85%",once:true,onEnter:function(){setTimeout(function(){el.classList.add("on");},i*160);}});
   });
   document.querySelectorAll("[data-count]").forEach(function(el){
    var end=+el.dataset.count,obj={v:0};
    gsap.to(obj,{v:end,duration:1.6,ease:"power2.out",
-    scrollTrigger:{trigger:el,start:"top 90%"},
+    scrollTrigger:{trigger:el,start:"top 90%",once:true,toggleActions:"play none none none"},
     onUpdate:function(){el.textContent=Math.round(obj.v);}});
   });
-  gsap.to(".hero-in",{y:-70,opacity:.25,ease:"none",
-   scrollTrigger:{trigger:".hero",start:"top top",end:"bottom top",scrub:true}});
  }).catch(revealAll);
  /* Three.js diferido: no bloquea titular ni CTA */
  var start3d=function(){load("assets/three.min.js").then(init3d).catch(function(){});};
