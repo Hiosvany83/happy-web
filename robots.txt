@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hiosvany83.github.io/happy-web/sitemap.xml
