@@ -56,7 +56,7 @@ header::before{content:'';position:absolute;inset:0;background-image:linear-grad
 .hero{display:grid;grid-template-columns:1.04fr .96fr;gap:56px;align-items:center}
 @keyframes rise{from{opacity:0;transform:translateY(34px)}to{opacity:1;transform:none}}
 .hero-copy>*{animation:rise .9s var(--ease) both}
-.hero-copy>*:nth-child(2){animation-delay:.1s}.hero-copy>*:nth-child(3){animation-delay:.2s}.hero-copy>*:nth-child(4){animation-delay:.3s}.hero-copy>*:nth-child(5){animation-delay:.4s}.hero-copy>*:nth-child(6){animation-delay:.5s}
+.hero-copy>*:nth-child(2){animation-delay:.1s}.hero-copy>*:nth-child(3){animation-delay:.2s}.hero-copy>.cta{animation:none}.hero-copy>*:nth-child(5){animation-delay:.4s}.hero-copy>*:nth-child(6){animation-delay:.5s}
 .eyebrow{display:inline-flex;gap:9px;align-items:center;padding:8px 16px;border:1px solid rgba(61,220,132,.45);border-radius:999px;color:var(--gr);font-size:.83rem;font-weight:700;background:rgba(61,220,132,.07)}
 .dot{width:9px;height:9px;border-radius:50%;background:var(--gr);animation:pulse 2s infinite}
 @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(61,220,132,.55)}70%{box-shadow:0 0 0 11px transparent}100%{box-shadow:0 0 0 0 transparent}}
@@ -267,9 +267,9 @@ footer{border-top:1px solid var(--line);padding:52px 0 130px;color:var(--mut);fo
 </div>
 <div class="micro"><span>Revisión sin contraseña ni acceso</span><span>Sin permanencia</span><span>En español</span><span>EE. UU. y España</span></div>
 <div class="stats" aria-label="Datos clave de FichaViva">
-<div class="stat"><div class="num"><span data-count="10">10</span></div><div class="lbl">cupos con precio fundador</div></div>
-<div class="stat"><div class="num"><i>$</i><span data-count="19">19</span></div><div class="lbl">USD al mes, precio bloqueado</div></div>
-<div class="stat"><div class="num"><span data-count="24">24</span><i>/7</i></div><div class="lbl">tu ficha trabajando por ti</div></div>
+<div class="stat"><div class="num"><span>10</span></div><div class="lbl">cupos con precio fundador</div></div>
+<div class="stat"><div class="num"><i>$</i><span>19</span></div><div class="lbl">USD al mes, precio bloqueado</div></div>
+<div class="stat"><div class="num"><span>24</span><i>/7</i></div><div class="lbl">tu ficha trabajando por ti</div></div>
 </div>
 </div>
 <div class="stage" id="stage" role="img" aria-label="Representación 3D de una ficha de negocio actualizada, con insignias de Google y de IA al día">
@@ -422,7 +422,7 @@ footer{border-top:1px solid var(--line);padding:52px 0 130px;color:var(--mut);fo
 <div class="price-grid">
 <article class="plan tilt rv" id="plan">
 <span class="tag">★ Fundador · 10 cupos</span>
-<div class="amount"><span class="cur">$</span><span class="val" data-count="19">19</span><span class="per">USD / mes</span></div>
+<div class="amount"><span class="cur">$</span><span class="val">19</span><span class="per">USD / mes</span></div>
 <p class="lock">Precio bloqueado para ti, verificado el 20-dic-2026.</p>
 <ul><li>Revisión inicial completa de tu ficha, sin costo</li><li>Horarios, festivos, precios y servicios al día</li><li>Fotos, novedades y preguntas frecuentes actualizadas</li><li>Reseñas vigiladas, con aviso de lo importante</li><li>Datos alineados para Google y para la IA, con sello de fecha</li><li>Informe mensual claro por WhatsApp</li></ul>
 <a class="btn btn-wa mag" href="https://wa.me/5353332747?text=Hola%20Hiosvany%2C%20me%20interesa%20un%20cupo%20fundador%20de%20FichaViva%20por%2019%20USD%2Fmes.%20Primero%20hazme%20la%20revisi%C3%B3n%20gratis.%0ANegocio%3A%20%0ACiudad%3A%20%0AEnlace%20de%20la%20ficha%20%28si%20lo%20tengo%29%3A%20" target="_blank" rel="noopener">Reservar mi cupo fundador →</a>
@@ -484,10 +484,7 @@ window.addEventListener('scroll',function(){if(!ticking){ticking=true;requestAni
 var rvs=document.querySelectorAll('.rv');
 if(reduced||!('IntersectionObserver' in window)){rvs.forEach(function(el){el.classList.add('in');});}
 else{var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);setTimeout(function(){e.target.style.transitionDelay='0ms';},1100);}});},{threshold:.12,rootMargin:'0px 0px -6% 0px'});rvs.forEach(function(el,i){el.style.transitionDelay=((i%3)*90)+'ms';io.observe(el);});}
-/* Contadores animados */
-function animateCount(el){var target=+el.getAttribute('data-count');if(reduced){el.textContent=target;return;}var t0=null,dur=1600;function step(ts){if(!t0)t0=ts;var p=Math.min((ts-t0)/dur,1);var e=1-Math.pow(1-p,4);el.textContent=Math.round(target*e);if(p<1)requestAnimationFrame(step);}requestAnimationFrame(step);}
-var counters=document.querySelectorAll('[data-count]');
-if('IntersectionObserver' in window){var cio=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){animateCount(e.target);cio.unobserve(e.target);}});},{threshold:.5});counters.forEach(function(el){cio.observe(el);});}else{counters.forEach(animateCount);}
+/* Precio, cupos y 24/7 fijos: un contador que pasa por $17 o 22/7 miente, aunque sea un segundo */
 /* Tilt 3D con brillo que sigue el cursor */
 if(fine&&!reduced){document.querySelectorAll('.tilt').forEach(function(el){el.addEventListener('pointermove',function(ev){var r=el.getBoundingClientRect();var x=(ev.clientX-r.left)/r.width,y=(ev.clientY-r.top)/r.height;el.style.setProperty('--mx',(x*100)+'%');el.style.setProperty('--my',(y*100)+'%');el.style.transform='perspective(900px) rotateX('+((0.5-y)*7).toFixed(2)+'deg) rotateY('+((x-0.5)*9).toFixed(2)+'deg) translateY(-3px)';});el.addEventListener('pointerleave',function(){el.style.transform='';});});
 /* Botones magnéticos */
