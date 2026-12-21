@@ -39,3 +39,6 @@
 - [AgentDesk (demo)](https://hiosvany83.github.io/happy-web/agentdesk-demo/): panel de soporte con IA.
 - [Reconly (demo)](https://hiosvany83.github.io/happy-web/reconly-demo/): panel de operaciones financieras con IA.
 - [Raster (demo)](https://hiosvany83.github.io/happy-web/raster-demo/): plantilla admin y analítica estilo suizo.
+
+## HUECO (nuevo, 20-dic-2026)
+- [HUECO](https://hiosvany83.github.io/happy-web/hueco/): descubre en minutos qué busca la gente en Google cerca de ti y qué negocio falta en tu zona. Informe a tu WhatsApp en 48 horas. Básico $19 (una zona, top 5 huecos, competidores y precios) y Completo $39 (tres zonas, top 10 huecos, competidores, precios y plan de arranque). Pago único, sin suscripción. WhatsApp: https://wa.me/5353332747
