@@ -188,14 +188,69 @@ footer{border-top:1px solid var(--line);padding:52px 0 130px;color:var(--mut);fo
 @media(max-width:1020px){.hero{grid-template-columns:1fr;gap:48px}.stage{height:540px}.bento{grid-template-columns:repeat(2,1fr)}.navlinks{display:none}}
 @media(max-width:760px){header{padding:138px 0 64px}section{padding:76px 0}.grid3,.steps,.price-grid{grid-template-columns:1fr}.bento{grid-template-columns:1fr}.tile{grid-column:span 1}.stage{height:500px}.badge-b{display:none}.ficha-card{left:14px;right:14px;bottom:14px;padding:18px}.badge-a{left:14px;top:16px}.stats{flex-direction:column}.stat+.stat{border-left:0;border-top:1px solid var(--line)}.cmp{height:auto;display:grid}.cmp-layer{position:relative;inset:auto;padding:26px 22px 22px;justify-content:flex-start}.cmp-layer>*{max-width:100%}.cmp-before{background:linear-gradient(90deg,rgba(255,110,80,.20) 0 var(--pos),rgba(255,110,80,.04) var(--pos) 100%),#17100e}.cmp-after{clip-path:none;align-items:flex-start;text-align:left;border-top:1px solid var(--line);background:linear-gradient(90deg,rgba(61,220,132,.05) 0 var(--pos),rgba(61,220,132,.22) var(--pos) 100%),#07130d}.cmp-after .tag2{align-self:flex-start}.cmp-after ul{justify-items:start}.cmp h3{font-size:1.5rem;max-width:24ch}.cmp ul{margin-top:16px;gap:8px}.cmp .tag2{margin-bottom:14px}.seal{flex-wrap:wrap;justify-content:center;text-align:center;transform:none;padding:14px 18px;max-width:100%}.final{padding:40px 22px}details{padding:0 20px}details p{padding-right:0}.plan{padding:34px 26px}nav{padding-left:16px}nav .btn{padding:10px 16px;font-size:.86rem}.logo{font-size:1.08rem}.float-wa{right:14px;bottom:14px;padding:14px 20px 14px 16px}.cta{flex-direction:column;align-items:stretch}.cta .btn{flex:1;justify-content:center;text-align:center}@media(max-width:380px){nav .btn{white-space:nowrap;padding:9px 12px;font-size:.8rem}.logo small{letter-spacing:.16em;font-size:.56rem;white-space:nowrap}.eyebrow{font-size:.74rem}}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.mq-track{animation:mq 48s linear infinite!important;animation-play-state:running!important;flex-wrap:nowrap;width:max-content}.mq-set{flex-wrap:nowrap}.stage .fallback-pin{animation-duration:7s!important}}
-@media(max-width:760px){footer .wrap,footer nav,footer ul,.foot-links,.footer-links{flex-wrap:wrap!important}footer a{overflow-wrap:anywhere}header{padding-top:118px}h1{margin:18px 0 16px}.sub{font-size:1.05rem}.cta{margin-top:24px}}</style>
+@media(max-width:760px){footer .wrap,footer nav,footer ul,.foot-links,.footer-links{flex-wrap:wrap!important}footer a{overflow-wrap:anywhere}header{padding-top:118px}h1{margin:18px 0 16px}.sub{font-size:1.05rem}.cta{margin-top:24px}}/* Vitrina del entregable: mockups HTML/CSS, 0 imagenes, 0 JS nuevo */
+.show{background:radial-gradient(900px 520px at 85% 0%,rgba(61,220,132,.14),transparent 60%),radial-gradient(700px 460px at 0% 55%,rgba(255,180,58,.09),transparent 60%)}
+.demo-cap{display:flex;align-items:baseline;gap:14px;margin:54px 0 20px}.demo-cap:first-of-type{margin-top:0}
+.demo-cap b{color:var(--gold);font-size:.85rem;letter-spacing:.18em}.demo-cap h3{font-size:1.45rem;letter-spacing:-.02em}.demo-cap span{color:var(--mut);font-size:.92rem}
+.demo-ficha{display:grid;grid-template-columns:.8fr 1.2fr;gap:22px;align-items:start}
+.gcard{background:#fff;color:#202124;border-radius:26px;overflow:hidden;box-shadow:0 34px 80px -28px rgba(0,0,0,.85);font-family:Arial,Helvetica,sans-serif;line-height:1.45}
+.gcard.antes{background:#e9e7e2;color:#5f6368;box-shadow:0 20px 50px -26px rgba(0,0,0,.8)}
+.gtag{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:13px 20px;font-size:.74rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+.antes .gtag{background:#d8d3ca;color:#7a3b2e}.despues .gtag{background:#062d1a;color:#8ff0b6}
+.gphotos{display:grid;grid-template-columns:2fr 1fr 1fr;gap:4px;height:150px}
+.gphotos i{display:block;position:relative}
+.gphotos .p1{background:radial-gradient(240px 150px at 25% 20%,#ffe1ae,transparent 60%),linear-gradient(145deg,#14532d,#0a2a19 65%)}
+.gphotos .p2{background:radial-gradient(140px 120px at 70% 25%,#b8ff5c,transparent 62%),linear-gradient(160deg,#166534,#04120c)}
+.gphotos .p3{background:radial-gradient(140px 120px at 30% 80%,#ffb43a,transparent 62%),linear-gradient(150deg,#27272a,#0a2a19)}
+.gphotos .p1::after{content:'Fotos de este mes';position:absolute;left:14px;bottom:12px;background:rgba(4,18,12,.82);color:#d9f2e1;font-size:.72rem;font-weight:700;padding:6px 11px;border-radius:999px;font-style:normal}
+.gphoto-old{height:92px;background:linear-gradient(145deg,#b9b4aa,#8f8a80);display:grid;place-items:center;color:#5c574d;font-size:.8rem;font-weight:700;letter-spacing:.08em}
+.gbody{padding:22px}
+.gbody h4{font-size:1.45rem;letter-spacing:-.015em;color:#202124;line-height:1.2}.antes .gbody h4{color:#4b4f53;font-size:1.2rem}
+.ej{display:inline-block;vertical-align:middle;margin-left:7px;background:#fff3d6;color:#7a4d00;border:1px solid #f0cf8a;font-size:.68rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:3px 9px;border-radius:999px}
+.grate{margin-top:6px;font-size:.92rem;color:#5f6368}.grate .st{color:#f9ab00;letter-spacing:2px}
+.gopen{margin-top:8px;font-size:.94rem}.gopen b{color:#137333}.gopen .bad2{color:#b3261e;font-weight:700}
+.gbtns{display:flex;gap:9px;flex-wrap:wrap;margin:18px 0 4px}
+.gbtns span{font-size:.86rem;font-weight:700;padding:10px 17px;border-radius:999px;border:1px solid #dadce0;color:#0b57d0}
+.gbtns .prim{background:#0b57d0;border-color:#0b57d0;color:#fff}.gbtns .wa2{background:#e6f4ea;border-color:#a8dab5;color:#137333}
+.gsec{border-top:1px solid #e8eaed;margin-top:18px;padding-top:16px}
+.gsec>small{display:block;font-size:.7rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#80868b;margin-bottom:10px}
+.grow{display:flex;justify-content:space-between;gap:16px;padding:7px 0;font-size:.95rem}.grow b{white-space:nowrap}
+.gnews{background:#e6f4ea;border:1px solid #a8dab5;border-radius:16px;padding:14px 16px;font-size:.94rem}
+.gqa{font-size:.94rem;color:#3c4043}.gqa b{color:#202124}
+.gseal{margin-top:18px;background:#062d1a;color:#d9f2e1;border-radius:16px;padding:14px 16px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.88rem}.gseal b{color:#b8ff5c}
+.gfails{list-style:none;margin-top:14px;display:grid;gap:9px;font-size:.92rem}.gfails li::before{content:'✕ ';color:#b3261e;font-weight:700}
+.demo-2{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:start}
+.phone{max-width:400px;margin:auto;background:#0b141a;border:9px solid #151a17;border-radius:40px;overflow:hidden;box-shadow:0 34px 80px -28px rgba(0,0,0,.9);font-family:Arial,Helvetica,sans-serif}
+.wa-head{background:#1f2c34;color:#e9edef;padding:16px 20px;display:flex;gap:12px;align-items:center}
+.wa-av{width:42px;height:42px;flex:none;border-radius:50%;background:linear-gradient(145deg,var(--gr),#129a52);display:grid;place-items:center;color:#04120c;font-weight:800}
+.wa-head b{display:block;line-height:1.2}.wa-head small{color:#8696a0}
+.wa-body{padding:20px 16px 24px;background:radial-gradient(400px 260px at 80% 0%,rgba(37,211,102,.1),transparent 60%),#0b141a}
+.bubble{background:#202c33;color:#e9edef;border-radius:6px 18px 18px 18px;padding:18px;font-size:.94rem;line-height:1.55;box-shadow:0 8px 22px rgba(0,0,0,.35)}
+.bubble h4{font-size:1rem;margin-bottom:4px}.bubble .when2{color:#8696a0;font-size:.8rem}
+.bubble ul{list-style:none;margin:14px 0;display:grid;gap:10px}.bubble li{padding-left:26px;position:relative}
+.bubble li::before{content:'✓';position:absolute;left:0;top:0;color:#25d366;font-weight:800}
+.bubble .next{border-top:1px solid rgba(255,255,255,.12);padding-top:13px;color:#cfe4d3}
+.browser{background:#f8faf8;color:#17201a;border-radius:26px;overflow:hidden;box-shadow:0 34px 80px -28px rgba(0,0,0,.85);font-family:Arial,Helvetica,sans-serif}
+.br-bar{background:#e3e8e3;padding:13px 16px;display:flex;gap:12px;align-items:center}
+.br-dots{display:flex;gap:6px;flex:none}.br-dots i{width:11px;height:11px;border-radius:50%;background:#c3ccc3}.br-dots i:first-child{background:#ffb43a}
+.br-url{background:#fff;border-radius:999px;padding:7px 14px;font-size:.78rem;color:#5f6b60;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.br-body{padding:22px}.br-body h4{font-size:1.2rem;letter-spacing:-.01em}.br-body .verif{color:#137333;font-weight:700;font-size:.88rem;margin:5px 0 16px}
+.drow{display:grid;grid-template-columns:96px 1fr;gap:12px;padding:9px 0;border-top:1px solid #e0e7e0;font-size:.92rem}.drow small{color:#6b776c;font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:.68rem;padding-top:3px}
+.tech{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}.tech span{font-family:ui-monospace,Menlo,monospace;font-size:.74rem;background:#062d1a;color:#8ff0b6;padding:6px 11px;border-radius:8px}
+.ai-q{margin-top:20px;background:#fff;border:1px solid #dbe4db;border-radius:18px;padding:16px;font-size:.93rem;line-height:1.55}.ai-q .q2{color:#5f6b60}.ai-q b{color:#062d1a}
+.demo-note{color:var(--mut);font-size:.92rem;margin-top:16px;max-width:52ch}.demo-note a{color:var(--gr);font-weight:700}
+.show-cta{margin-top:52px;text-align:center;border:1px solid rgba(61,220,132,.4);background:linear-gradient(160deg,rgba(61,220,132,.13),rgba(61,220,132,.03));border-radius:28px;padding:36px 24px}
+.show-cta p{color:var(--mut);margin:0 auto 22px;max-width:52ch}.show-cta h3{font-size:1.6rem;letter-spacing:-.02em;margin-bottom:10px}
+@media(max-width:900px){.demo-ficha,.demo-2{grid-template-columns:1fr}.demo-cap{flex-wrap:wrap;gap:6px 14px}}
+@media(max-width:760px){.stats{flex-direction:row}.stat{padding:14px 10px}.stat+.stat{border-top:0;border-left:1px solid var(--line)}.stat .num{font-size:1.45rem}.stat .lbl{font-size:.68rem}.stage{height:440px}.gbody,.br-body{padding:19px}.gphotos{height:128px}.drow{grid-template-columns:82px 1fr}.demo-cap{margin-top:44px}}
+</style>
 </head>
 <body>
 <a class="skip" href="#contenido">Saltar al contenido</a>
 <div id="progress" aria-hidden="true"></div>
 <nav id="nav" aria-label="Principal">
 <a class="logo" href="../" aria-label="FichaViva, de HaPpy Web — inicio"><span class="pin" aria-hidden="true">◎</span><span>Ficha<b>Viva</b><small>by HaPpy Web</small></span></a>
-<div class="navlinks"><a href="#incluye">Qué incluye</a><a href="#como">Cómo funciona</a><a href="#precio">Precio</a><a href="#faq">Preguntas</a></div>
+<div class="navlinks"><a href="#entregable">El entregable</a><a href="#incluye">Qué incluye</a><a href="#como">Cómo funciona</a><a href="#precio">Precio</a><a href="#faq">Preguntas</a></div>
 <a class="btn btn-wa mag" href="https://wa.me/5353332747?text=Hola%20Hiosvany%2C%20quiero%20la%20revisi%C3%B3n%20gratis%20de%20mi%20ficha%20de%20Google%20%28FichaViva%29.%0ANegocio%3A%20%0ACiudad%3A%20%0AEnlace%20de%20la%20ficha%20%28si%20lo%20tengo%29%3A%20" target="_blank" rel="noopener">Revisión gratis</a>
 </nav>
 <header>
@@ -208,7 +263,7 @@ footer{border-top:1px solid var(--line);padding:52px 0 130px;color:var(--mut);fo
 <p class="sub">Mantenimiento mensual de tu ficha de Google, en español. FichaViva mantiene tus <strong>horarios, precios, servicios y contacto</strong> actualizados cada mes, para que ningún cliente llegue con un dato viejo — y ninguna IA invente el tuyo.</p>
 <div class="cta">
 <a class="btn btn-wa mag" href="https://wa.me/5353332747?text=Hola%20Hiosvany%2C%20quiero%20la%20revisi%C3%B3n%20gratis%20de%20mi%20ficha%20de%20Google%20%28FichaViva%29.%0ANegocio%3A%20%0ACiudad%3A%20%0AEnlace%20de%20la%20ficha%20%28si%20lo%20tengo%29%3A%20" target="_blank" rel="noopener">Pedir mi revisión gratis →</a>
-<a class="btn btn-ghost mag" href="#precio">Ver precio: 19 USD/mes</a>
+<a class="btn btn-ghost mag" href="#entregable">Ver qué recibes ↓</a>
 </div>
 <div class="micro"><span>Revisión sin contraseña ni acceso</span><span>Sin permanencia</span><span>En español</span><span>EE. UU. y España</span></div>
 <div class="stats" aria-label="Datos clave de FichaViva">
@@ -233,8 +288,89 @@ footer{border-top:1px solid var(--line);padding:52px 0 130px;color:var(--mut);fo
 <div class="marquee" aria-hidden="true"><div class="mq-track" id="mq"><div class="mq-set">
 <span>Horarios <i>✦</i></span><span>Precios <i>✦</i></span><span>Servicios <i>✦</i></span><span>Google Maps <i>✦</i></span><span>ChatGPT <i>✦</i></span><span>Reseñas <i>✦</i></span><span>Festivos <i>✦</i></span><span>Contacto <i>✦</i></span>
 <span>Horarios <i>✦</i></span><span>Precios <i>✦</i></span><span>Servicios <i>✦</i></span><span>Google Maps <i>✦</i></span><span>ChatGPT <i>✦</i></span><span>Reseñas <i>✦</i></span><span>Festivos <i>✦</i></span><span>Contacto <i>✦</i></span>
-</div></div>
+</div></div></div>
 <main>
+<section id="entregable" class="show"><div class="wrap">
+<p class="kicker rv">El entregable</p>
+<h2 class="rv">No te lo cuento. <em>Míralo.</em></h2>
+<p class="lead rv">Tres piezas, cada mes: tu ficha al día en Google, tu informe por WhatsApp y tus datos claros para la IA. Abajo, un ejemplo ilustrativo con un negocio ficticio — sin testimonios inventados ni gráficas de humo. Así se verá el tuyo, con tus datos reales.</p>
+
+<div class="demo-cap rv"><b>01</b><h3>Tu ficha en Google</h3><span>lo que ve tu cliente antes de llamarte</span></div>
+<div class="demo-ficha">
+<article class="gcard antes rv" aria-label="Ejemplo de ficha abandonada">
+<div class="gtag"><span>Antes</span><span>Olvidada</span></div>
+<div class="gphoto-old">FOTO DE HACE AÑOS</div>
+<div class="gbody">
+<h4>Barbería Horizonte</h4>
+<p class="grate">Barbería · Hialeah</p>
+<p class="gopen"><span class="bad2">Horario sin confirmar</span> · festivos sin marcar</p>
+<ul class="gfails"><li>Sin precios: el cliente tiene que adivinar</li><li>Servicios incompletos</li><li>Última novedad: hace más de un año</li><li>La IA no sabe si sigues abierto</li></ul>
+</div></article>
+
+<article class="gcard despues rv" aria-label="Ejemplo de ficha mantenida con FichaViva">
+<div class="gtag"><span>Con FichaViva</span><span>Al día ✓</span></div>
+<div class="gphotos" aria-hidden="true"><i class="p1"></i><i class="p2"></i><i class="p3"></i></div>
+<div class="gbody">
+<h4>Barbería Horizonte<span class="ej">Ejemplo</span></h4>
+<p class="grate">4,8 <span class="st">★★★★★</span> · Barbería en Hialeah · Se habla español</p>
+<p class="gopen"><b>Abierto ahora</b> · Cierra 20:00 · Domingo 10:00–15:00 · Festivo marcado</p>
+<div class="gbtns" aria-hidden="true"><span class="prim">Cómo llegar</span><span>Llamar</span><span class="wa2">WhatsApp</span></div>
+<div class="gsec"><small>Servicios y precios reales</small>
+<div class="grow"><span>Corte clásico</span><b>25 USD</b></div>
+<div class="grow"><span>Corte + barba</span><b>35 USD</b></div>
+<div class="grow"><span>Arreglo de barba</span><b>15 USD</b></div></div>
+<div class="gsec"><small>Novedad de este mes</small>
+<p class="gnews">Esta semana abrimos también el domingo, de 10:00 a 15:00. Sin cita o con cita por WhatsApp.</p></div>
+<div class="gsec"><small>Preguntas frecuentes</small>
+<p class="gqa"><b>¿Aceptan sin cita?</b> Sí. Los sábados recomendamos escribir antes por WhatsApp.</p></div>
+<div class="gseal"><span>Datos verificados por FichaViva</span><b>Sello con fecha ✓</b></div>
+</div></article>
+</div>
+
+<div class="demo-2">
+<div>
+<div class="demo-cap rv"><b>02</b><h3>Tu informe mensual</h3></div>
+<div class="phone rv" aria-label="Ejemplo de formato del informe mensual por WhatsApp">
+<div class="wa-head"><span class="wa-av" aria-hidden="true">H</span><span><b>Hiosvany · HaPpy Web</b><small>WhatsApp · en español</small></span></div>
+<div class="wa-body"><div class="bubble">
+<h4>Tu informe de FichaViva</h4><p class="when2">Ejemplo de formato · lo que se hizo este mes</p>
+<ul>
+<li>Horario de festivos actualizado en Google</li>
+<li>Precio de corte + barba corregido</li>
+<li>1 foto nueva y 1 novedad publicadas</li>
+<li>Reseñas nuevas revisadas: nada urgente</li>
+<li>Datos para la IA re-verificados, con sello de fecha</li>
+</ul>
+<p class="next">¿Cambias algo el mes que viene? Me lo dices por aquí y queda hecho.</p>
+</div></div></div>
+<p class="demo-note rv">Sin paneles y sin cifras inventadas: una lista clara de lo que se hizo, en el WhatsApp que ya usas.</p>
+</div>
+
+<div>
+<div class="demo-cap rv"><b>03</b><h3>Tus datos para la IA</h3></div>
+<div class="browser rv" aria-label="Ejemplo de página de datos verificados para asistentes de IA">
+<div class="br-bar"><span class="br-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="br-url">tu-negocio · datos verificados</span></div>
+<div class="br-body">
+<h4>Barbería Horizonte <span class="ej">Ejemplo</span></h4>
+<p class="verif">✓ Datos verificados · con fecha de última revisión</p>
+<div class="drow"><small>Horario</small><span>L–S 9:00–20:00 · D 10:00–15:00</span></div>
+<div class="drow"><small>Servicios</small><span>Corte 25 · Corte + barba 35 · Barba 15 USD</span></div>
+<div class="drow"><small>Contacto</small><span>Teléfono, WhatsApp y dirección, los mismos en todas partes</span></div>
+<div class="drow"><small>Idioma</small><span>Español e inglés</span></div>
+<div class="tech" aria-hidden="true"><span>schema.org</span><span>llms.txt</span><span>sello de fecha</span></div>
+<div class="ai-q"><p class="q2">«¿Qué barbería abre el domingo en Hialeah y cuánto cuesta el corte?»</p>
+<p>Con los datos así de claros, una IA puede responder con <b>tu horario y tu precio reales</b>, en vez de inventarlos o recomendar a otro.</p></div>
+</div></div>
+<p class="demo-note rv">Ejemplo, no una promesa de ranking: nadie controla a la IA. La mía sí es real — <a href="../ai-info/">mira la página de datos de HaPpy Web →</a></p>
+</div>
+</div>
+
+<div class="show-cta rv">
+<h3>¿Quieres esto para tu negocio?</h3>
+<p>Empieza por la revisión gratis de tu ficha actual: solo tu negocio y tu ciudad, sin contraseña. Después decides si vale 19 USD al mes.</p>
+<a class="btn btn-wa mag" href="https://wa.me/5353332747?text=Hola%20Hiosvany%2C%20quiero%20la%20revisi%C3%B3n%20gratis%20de%20mi%20ficha%20de%20Google%20%28FichaViva%29.%0ANegocio%3A%20%0ACiudad%3A%20%0AEnlace%20de%20la%20ficha%20%28si%20lo%20tengo%29%3A%20" target="_blank" rel="noopener">Pedir mi revisión gratis →</a>
+</div>
+</div></section>
 <section id="problema"><div class="wrap">
 <p class="kicker rv">El problema</p>
 <h2 class="rv">Una ficha vieja vende por tu <em>competencia</em>.</h2>
