@@ -73,12 +73,12 @@ h1 em{font-style:normal;background:linear-gradient(92deg,var(--gr) 10%,var(--lim
 .stage{position:relative;height:580px;border:1px solid rgba(61,220,132,.28);border-radius:32px;background:radial-gradient(560px 420px at 70% 18%,rgba(61,220,132,.22),transparent 65%),radial-gradient(420px 340px at 12% 88%,rgba(255,180,58,.16),transparent 65%),linear-gradient(165deg,rgba(255,255,255,.06),rgba(255,255,255,.015));overflow:hidden;box-shadow:0 44px 90px -34px rgba(0,0,0,.8),inset 0 1px 0 rgba(255,255,255,.14);animation:rise 1s .25s var(--ease) both}
 .stage::before{content:'';position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:44px 44px;mask-image:radial-gradient(ellipse at 50% 42%,#000,transparent 82%);-webkit-mask-image:radial-gradient(ellipse at 50% 42%,#000,transparent 82%)}
 #scene{position:absolute;inset:0;width:100%;height:100%;display:block}
-.stage .fallback-pin{position:absolute;left:50%;top:38%;transform:translate(-50%,-50%);width:150px;height:150px;border-radius:50%;border:1px dashed rgba(61,220,132,.5);display:grid;place-items:center;font-size:4rem;color:var(--gr);transition:opacity .6s}
+.stage .fallback-pin{position:absolute;left:50%;top:38%;transform:translate(-50%,-50%);animation:pinFloat 4.5s ease-in-out infinite;will-change:transform,opacity;width:150px;height:150px;border-radius:50%;border:1px dashed rgba(61,220,132,.5);display:grid;place-items:center;font-size:4rem;color:var(--gr);transition:opacity .6s}
 .stage.webgl .fallback-pin{opacity:0}
 .badge{position:absolute;z-index:3;display:flex;align-items:center;gap:9px;padding:10px 16px;border-radius:999px;background:rgba(6,26,17,.78);border:1px solid rgba(61,220,132,.4);backdrop-filter:blur(10px);font-size:.84rem;font-weight:700;box-shadow:0 16px 34px -14px rgba(0,0,0,.8);animation:float 5.5s ease-in-out infinite}
 .badge .ok{color:var(--gr)}
 .badge-a{top:26px;left:24px}.badge-b{top:92px;right:22px;animation-delay:-2.6s;border-color:rgba(255,180,58,.45)}
-@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-11px)}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-11px)}}@keyframes pinFloat{0%,100%{transform:translate(-50%,-50%) rotate(0deg);opacity:.85}50%{transform:translate(-50%,-58%) rotate(6deg);opacity:1}}
 .ficha-card{position:absolute;z-index:3;left:24px;right:24px;bottom:24px;padding:22px 24px;border-radius:24px;background:rgba(7,24,16,.82);border:1px solid rgba(255,255,255,.15);backdrop-filter:blur(16px) saturate(1.3);box-shadow:0 30px 60px -22px rgba(0,0,0,.85);transform-style:preserve-3d}
 .ficha-card .top{display:flex;justify-content:space-between;align-items:flex-start;gap:14px}
 .ficha-card h3{font-size:1.22rem;letter-spacing:-.01em;line-height:1.25}
@@ -94,10 +94,10 @@ h1 em{font-style:normal;background:linear-gradient(92deg,var(--gr) 10%,var(--lim
 .seal small{color:var(--mut);font-weight:600;line-height:1.35;display:block}
 .marquee{border-block:1px solid var(--line);background:rgba(255,255,255,.025);overflow:hidden;padding:20px 0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
 .mq-track{display:flex;width:max-content;animation:mq 30s linear infinite;will-change:transform}.mq-set{display:flex;flex:0 0 auto;align-items:center}
-.marquee:hover .mq-track{animation-play-state:paused}
+@media(hover:hover) and (pointer:fine){.marquee:hover .mq-track{animation-play-state:paused}}
 .mq-track span{flex:0 0 auto;display:inline-flex;align-items:center;gap:52px;font-weight:800;letter-spacing:.14em;font-size:.95rem;text-transform:uppercase;color:var(--mut);padding:0 26px;white-space:nowrap}
 .mq-track span i{font-style:normal;color:var(--gr);flex:0 0 auto}
-@keyframes mq{to{transform:translateX(-50%)}}
+@keyframes mq{from{transform:translate3d(0,0,0)}to{transform:translate3d(-50%,0,0)}}
 section{padding:104px 0;position:relative}
 .kicker{color:var(--gr);font-weight:800;letter-spacing:.2em;text-transform:uppercase;font-size:.8rem;display:flex;align-items:center;gap:14px}
 .kicker::after{content:'';height:1px;width:64px;background:linear-gradient(90deg,var(--gr),transparent)}
@@ -187,7 +187,7 @@ footer{border-top:1px solid var(--line);padding:52px 0 130px;color:var(--mut);fo
 @keyframes ring{0%{opacity:1;transform:scale(.96)}100%{opacity:0;transform:scale(1.14)}}
 @media(max-width:1020px){.hero{grid-template-columns:1fr;gap:48px}.stage{height:540px}.bento{grid-template-columns:repeat(2,1fr)}.navlinks{display:none}}
 @media(max-width:760px){header{padding:138px 0 64px}section{padding:76px 0}.grid3,.steps,.price-grid{grid-template-columns:1fr}.bento{grid-template-columns:1fr}.tile{grid-column:span 1}.stage{height:500px}.badge-b{display:none}.ficha-card{left:14px;right:14px;bottom:14px;padding:18px}.badge-a{left:14px;top:16px}.stats{flex-direction:column}.stat+.stat{border-left:0;border-top:1px solid var(--line)}.cmp{height:auto;display:grid}.cmp-layer{position:relative;inset:auto;padding:26px 22px 22px;justify-content:flex-start}.cmp-layer>*{max-width:100%}.cmp-before{background:linear-gradient(90deg,rgba(255,110,80,.20) 0 var(--pos),rgba(255,110,80,.04) var(--pos) 100%),#17100e}.cmp-after{clip-path:none;align-items:flex-start;text-align:left;border-top:1px solid var(--line);background:linear-gradient(90deg,rgba(61,220,132,.05) 0 var(--pos),rgba(61,220,132,.22) var(--pos) 100%),#07130d}.cmp-after .tag2{align-self:flex-start}.cmp-after ul{justify-items:start}.cmp h3{font-size:1.5rem;max-width:24ch}.cmp ul{margin-top:16px;gap:8px}.cmp .tag2{margin-bottom:14px}.seal{flex-wrap:wrap;justify-content:center;text-align:center;transform:none;padding:14px 18px;max-width:100%}.final{padding:40px 22px}details{padding:0 20px}details p{padding-right:0}.plan{padding:34px 26px}nav{padding-left:16px}nav .btn{padding:10px 16px;font-size:.86rem}.logo{font-size:1.08rem}.float-wa{right:14px;bottom:14px;padding:14px 20px 14px 16px}.cta{flex-direction:column;align-items:stretch}.cta .btn{flex:1;justify-content:center;text-align:center}@media(max-width:380px){nav .btn{white-space:nowrap;padding:9px 12px;font-size:.8rem}.logo small{letter-spacing:.16em;font-size:.56rem;white-space:nowrap}.eyebrow{font-size:.74rem}}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}.mq-track{animation:none;flex-wrap:wrap;width:auto}.mq-set{flex-wrap:wrap}.float-wa::before{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.mq-track{animation:mq 48s linear infinite!important;animation-play-state:running!important;flex-wrap:nowrap;width:max-content}.mq-set{flex-wrap:nowrap}.stage .fallback-pin{animation-duration:7s!important}}
 @media(max-width:760px){footer .wrap,footer nav,footer ul,.foot-links,.footer-links{flex-wrap:wrap!important}footer a{overflow-wrap:anywhere}}</style>
 </head>
 <body>
@@ -370,9 +370,9 @@ function initGSAP(){
 }
 function initThree(){
  var canvas=document.getElementById('scene'),stage=document.getElementById('stage');
- if(!window.THREE||!canvas)return;
+ if(!window.THREE||!canvas||canvas.dataset.on)return;canvas.dataset.on='1';
  var renderer;
- try{renderer=new THREE.WebGLRenderer({canvas:canvas,alpha:true,antialias:true});}catch(e){return;}
+ try{renderer=new THREE.WebGLRenderer({canvas:canvas,alpha:true,antialias:true});}catch(e){canvas.dataset.on='';stage.classList.add('no-webgl');return;} /* queda el fallback CSS animado */
  stage.classList.add('webgl');
  renderer.setPixelRatio(Math.min(window.devicePixelRatio||1,window.innerWidth<760?1.6:2));
  var scene=new THREE.Scene();
@@ -438,17 +438,17 @@ function initThree(){
  frame();
 }
 function lazyLoad(){
- if(reduced)return; /* Sin movimiento: no se descargan GSAP ni Three.js */
- loadScript('../assets/gsap.min.js')
+ /* Chrome iOS (WebKit) con «Reducir movimiento»: se carga igual; el CSS solo lo hace más lento, no lo apaga. */
+ loadScript('../assets/three.min.js').then(initThree).catch(function(){}); /* 3D en paralelo, sin esperar GSAP */ loadScript('../assets/gsap.min.js')
   .then(function(){return loadScript('../assets/ScrollTrigger.min.js');})
   .then(initGSAP)
   .catch(function(){})
-  .then(function(){return loadScript('../assets/three.min.js');})
+  
   .then(initThree)
   .catch(function(){});
 }
-if(document.readyState==='complete'){schedule();}else{window.addEventListener('load',schedule);}
-function schedule(){if('requestIdleCallback' in window){requestIdleCallback(lazyLoad,{timeout:1600});}else{setTimeout(lazyLoad,700);}}
+schedule(); /* Sin esperar window load: en móvil puede tardar y dejaba el héroe plano. */
+function schedule(){setTimeout(lazyLoad,60);setTimeout(function(){if(!window.gsap){document.querySelectorAll('.rv').forEach(function(el){el.classList.add('in');});}},3500);} /* Sin requestIdleCallback: no existe en WebKit/Chrome iOS. */
 })();
 </script>
 </body>
