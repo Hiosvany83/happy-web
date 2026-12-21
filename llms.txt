@@ -28,3 +28,14 @@
 
 - [FichaViva](https://hiosvany83.github.io/happy-web/fichaviva/): ficha de negocio siempre actualizada (horarios, precios, servicios) con sello 20-dic, Schema.org y llms.txt propio. Precio fundador 19 USD/mes para los 10 primeros, sin permanencia. WhatsApp: https://wa.me/5353332747
 - [Datos IA de FichaViva](https://hiosvany83.github.io/happy-web/fichaviva/llms.txt)
+
+
+## Demos y plantillas
+- [Clínica VidaPlena (demo)](https://hiosvany83.github.io/happy-web/clinica-template/): plantilla de clínica con servicios, precios y reserva por WhatsApp.
+- [Sabor Miami (demo)](https://hiosvany83.github.io/sabor-demo/): restaurante con carta en USD y reservas por WhatsApp.
+- [El Corte Fino (demo)](https://hiosvany83.github.io/barberia-demo/): barbería en Hialeah con servicios y precios.
+- [Cafetería El Faro (demo)](https://hiosvany83.github.io/catalogo-demo/): catálogo WhatsApp en USD.
+- [Mi Tienda Offline (demo)](https://hiosvany83.github.io/happy-web/tienda-demo/): catálogo, carrito y pedido por WhatsApp.
+- [AgentDesk (demo)](https://hiosvany83.github.io/happy-web/agentdesk-demo/): panel de soporte con IA.
+- [Reconly (demo)](https://hiosvany83.github.io/happy-web/reconly-demo/): panel de operaciones financieras con IA.
+- [Raster (demo)](https://hiosvany83.github.io/happy-web/raster-demo/): plantilla admin y analítica estilo suizo.
