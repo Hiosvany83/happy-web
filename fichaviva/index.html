@@ -14,7 +14,7 @@
 <meta property="og:title" content="FichaViva — Tu ficha, siempre viva">
 <meta property="og:description" content="Horarios, precios y servicios al día en Google y en la IA. Precio fundador 19 USD/mes, solo 10 primeros.">
 <meta property="og:url" content="https://hiosvany83.github.io/happy-web/fichaviva/">
-<meta property="og:image" content="https://hiosvany83.github.io/happy-web/assets/og-image.svg">
+<meta property="og:image" content="https://hiosvany83.github.io/happy-web/assets/og-image.svg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="HaPpy Web — Tu negocio visible en Google y en la IA">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2304120c'/%3E%3Cpath d='M32 8a15 15 0 0 1 15 15c0 11-15 25-15 25S17 34 17 23A15 15 0 0 1 32 8z' fill='%233ddc84'/%3E%3Ccircle cx='32' cy='23' r='6' fill='%2304120c'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -93,10 +93,10 @@ h1 em{font-style:normal;background:linear-gradient(92deg,var(--gr) 10%,var(--lim
 .seal .big{font-size:1.55rem;font-weight:800;color:var(--gold);letter-spacing:.01em;line-height:1}
 .seal small{color:var(--mut);font-weight:600;line-height:1.35;display:block}
 .marquee{border-block:1px solid var(--line);background:rgba(255,255,255,.025);overflow:hidden;padding:20px 0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
-.mq-track{display:flex;gap:0;width:max-content;animation:mq 30s linear infinite}
+.mq-track{display:flex;width:max-content;animation:mq 30s linear infinite;will-change:transform}.mq-set{display:flex;flex:0 0 auto;align-items:center}
 .marquee:hover .mq-track{animation-play-state:paused}
-.mq-track span{font-weight:800;letter-spacing:.14em;font-size:.95rem;text-transform:uppercase;color:var(--mut);padding:0 26px;white-space:nowrap}
-.mq-track span i{font-style:normal;color:var(--gr);padding-right:52px}
+.mq-track span{flex:0 0 auto;display:inline-flex;align-items:center;gap:52px;font-weight:800;letter-spacing:.14em;font-size:.95rem;text-transform:uppercase;color:var(--mut);padding:0 26px;white-space:nowrap}
+.mq-track span i{font-style:normal;color:var(--gr);flex:0 0 auto}
 @keyframes mq{to{transform:translateX(-50%)}}
 section{padding:104px 0;position:relative}
 .kicker{color:var(--gr);font-weight:800;letter-spacing:.2em;text-transform:uppercase;font-size:.8rem;display:flex;align-items:center;gap:14px}
@@ -136,7 +136,7 @@ h2 em{font-style:normal;color:var(--gr)}
 .step h3{font-size:1.3rem;margin-bottom:10px;letter-spacing:-.015em;position:relative}
 .step p{color:var(--mut);position:relative}
 .step .when{display:inline-block;margin-top:18px;font-size:.82rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--gr)}
-.cmp{position:relative;border-radius:30px;overflow:hidden;border:1px solid var(--line);height:430px;--pos:58%;box-shadow:0 40px 80px -36px rgba(0,0,0,.85)}
+.cmp{position:relative;border-radius:30px;overflow:hidden;border:1px solid var(--line);height:430px;--pos:50%;box-shadow:0 40px 80px -36px rgba(0,0,0,.85)}
 .cmp-layer{position:absolute;inset:0;padding:44px;display:flex;flex-direction:column;justify-content:center}
 .cmp-before{background:radial-gradient(700px 420px at 18% 20%,rgba(255,110,80,.16),transparent 60%),linear-gradient(160deg,#181310,#0d0f0c)}
 .cmp-after{background:radial-gradient(700px 420px at 84% 18%,rgba(61,220,132,.3),transparent 62%),linear-gradient(160deg,#0a2a19,#05170e);clip-path:inset(0 0 0 var(--pos))}
@@ -147,10 +147,10 @@ h2 em{font-style:normal;color:var(--gr)}
 .cmp ul{list-style:none;margin-top:20px;display:grid;gap:9px;color:var(--mut);font-weight:600}
 .cmp-before li::before{content:'✕ ';color:#ff8a70;font-weight:800}
 .cmp-after li{color:#d9f2e1}.cmp-after li::before{content:'✓ ';color:var(--gr);font-weight:800}
-.cmp-after{align-items:flex-end;text-align:right}.cmp-after .tag2{align-self:flex-end}.cmp-after ul{justify-items:end}
+.cmp-after{align-items:flex-end;text-align:right}.cmp-after .tag2{align-self:flex-end}.cmp-after ul{justify-items:end}.cmp-layer>*{max-width:min(460px,44%)}
 .cmp-handle{position:absolute;top:0;bottom:0;left:var(--pos);width:2px;background:linear-gradient(180deg,transparent,var(--lime),transparent);z-index:4;pointer-events:none}
 .cmp-handle::after{content:'◂ ▸';position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:var(--lime);color:#04120c;font-weight:800;font-size:.85rem;padding:12px 14px;border-radius:999px;box-shadow:0 14px 30px -10px rgba(0,0,0,.8);white-space:nowrap}
-.cmp input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;z-index:5;margin:0}
+.cmp input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;z-index:5;margin:0;touch-action:pan-y;-webkit-appearance:none;appearance:none}.cmp:focus-within{outline:3px solid var(--lime);outline-offset:4px}
 .price-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:22px;align-items:stretch}
 .plan{position:relative;border-radius:32px;padding:44px;border:1px solid rgba(61,220,132,.5);background:radial-gradient(620px 380px at 88% -10%,rgba(184,255,92,.2),transparent 62%),linear-gradient(165deg,rgba(61,220,132,.14),rgba(255,255,255,.03));overflow:hidden;box-shadow:0 44px 90px -38px rgba(61,220,132,.35);transform-style:preserve-3d}
 .plan .tag{display:inline-block;padding:7px 16px;border-radius:999px;background:var(--gold);color:#2a1800;font-weight:800;font-size:.82rem;letter-spacing:.06em;text-transform:uppercase}
@@ -186,8 +186,8 @@ footer{border-top:1px solid var(--line);padding:52px 0 130px;color:var(--mut);fo
 .float-wa::before{content:'';position:absolute;inset:-5px;border-radius:999px;border:2px solid rgba(37,211,102,.55);animation:ring 2.4s ease-out infinite;pointer-events:none}
 @keyframes ring{0%{opacity:1;transform:scale(.96)}100%{opacity:0;transform:scale(1.14)}}
 @media(max-width:1020px){.hero{grid-template-columns:1fr;gap:48px}.stage{height:540px}.bento{grid-template-columns:repeat(2,1fr)}.navlinks{display:none}}
-@media(max-width:760px){header{padding:138px 0 64px}section{padding:76px 0}.grid3,.steps,.price-grid{grid-template-columns:1fr}.bento{grid-template-columns:1fr}.tile{grid-column:span 1}.stage{height:500px}.badge-b{display:none}.ficha-card{left:14px;right:14px;bottom:14px;padding:18px}.badge-a{left:14px;top:16px}.stats{flex-direction:column}.stat+.stat{border-left:0;border-top:1px solid var(--line)}.cmp{height:480px}.cmp-layer{padding:30px 24px}.plan{padding:34px 26px}nav{padding-left:16px}nav .btn{padding:10px 16px;font-size:.86rem}.logo{font-size:1.08rem}.float-wa{right:14px;bottom:14px;padding:14px 20px 14px 16px}.cta .btn{flex:1}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}.mq-track{animation:none;flex-wrap:wrap;width:auto}.float-wa::before{display:none}}
+@media(max-width:760px){header{padding:138px 0 64px}section{padding:76px 0}.grid3,.steps,.price-grid{grid-template-columns:1fr}.bento{grid-template-columns:1fr}.tile{grid-column:span 1}.stage{height:500px}.badge-b{display:none}.ficha-card{left:14px;right:14px;bottom:14px;padding:18px}.badge-a{left:14px;top:16px}.stats{flex-direction:column}.stat+.stat{border-left:0;border-top:1px solid var(--line)}.cmp{height:auto;display:grid}.cmp-layer{position:relative;inset:auto;padding:26px 22px 22px;justify-content:flex-start}.cmp-layer>*{max-width:100%}.cmp-before{background:linear-gradient(90deg,rgba(255,110,80,.20) 0 var(--pos),rgba(255,110,80,.04) var(--pos) 100%),#17100e}.cmp-after{clip-path:none;align-items:flex-start;text-align:left;border-top:1px solid var(--line);background:linear-gradient(90deg,rgba(61,220,132,.05) 0 var(--pos),rgba(61,220,132,.22) var(--pos) 100%),#07130d}.cmp-after .tag2{align-self:flex-start}.cmp-after ul{justify-items:start}.cmp h3{font-size:1.5rem;max-width:24ch}.cmp ul{margin-top:16px;gap:8px}.cmp .tag2{margin-bottom:14px}.seal{flex-wrap:wrap;justify-content:center;text-align:center;transform:none;padding:14px 18px;max-width:100%}.final{padding:40px 22px}details{padding:0 20px}details p{padding-right:0}.plan{padding:34px 26px}nav{padding-left:16px}nav .btn{padding:10px 16px;font-size:.86rem}.logo{font-size:1.08rem}.float-wa{right:14px;bottom:14px;padding:14px 20px 14px 16px}.cta .btn{flex:1}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}.mq-track{animation:none;flex-wrap:wrap;width:auto}.mq-set{flex-wrap:wrap}.float-wa::before{display:none}}
 </style>
 </head>
 <body>
@@ -230,7 +230,7 @@ footer{border-top:1px solid var(--line);padding:52px 0 130px;color:var(--mut);fo
 </div>
 <div class="wrap seal-row"><div class="seal"><span class="big">20-dic-2026</span><small>Precio y cupos verificados<br>en esta fecha · HaPpy Web</small></div></div>
 </header>
-<div class="marquee" aria-hidden="true"><div class="mq-track" id="mq">
+<div class="marquee" aria-hidden="true"><div class="mq-track" id="mq"><div class="mq-set">
 <span>Horarios <i>✦</i></span><span>Precios <i>✦</i></span><span>Servicios <i>✦</i></span><span>Google Maps <i>✦</i></span><span>ChatGPT <i>✦</i></span><span>Reseñas <i>✦</i></span><span>Festivos <i>✦</i></span><span>Contacto <i>✦</i></span>
 <span>Horarios <i>✦</i></span><span>Precios <i>✦</i></span><span>Servicios <i>✦</i></span><span>Google Maps <i>✦</i></span><span>ChatGPT <i>✦</i></span><span>Reseñas <i>✦</i></span><span>Festivos <i>✦</i></span><span>Contacto <i>✦</i></span>
 </div></div>
@@ -276,7 +276,7 @@ footer{border-top:1px solid var(--line);padding:52px 0 130px;color:var(--mut);fo
 <div class="cmp-layer cmp-before"><span class="tag2">Antes</span><h3>Datos de hace un año</h3><ul><li>Horario viejo, festivos sin marcar</li><li>Precios que ya no cobras</li><li>Servicios que ya no ofreces</li><li>La IA recomienda a otro</li></ul></div>
 <div class="cmp-layer cmp-after"><span class="tag2">Con FichaViva</span><h3>Siempre al día</h3><ul><li>Horario y festivos correctos</li><li>Precios reales, sin sorpresas</li><li>Servicios actuales y claros</li><li>Google y la IA te recomiendan</li></ul></div>
 <div class="cmp-handle" aria-hidden="true"></div>
-<input type="range" id="cmpRange" min="4" max="96" value="58" aria-label="Comparar la ficha antes y después de FichaViva">
+<input type="range" id="cmpRange" min="4" max="96" value="50" aria-label="Comparar la ficha antes y después de FichaViva">
 </div>
 </div></section>
 <section id="precio" style="background:linear-gradient(180deg,transparent,rgba(255,180,58,.045),transparent)"><div class="wrap">
@@ -363,7 +363,7 @@ function initGSAP(){
  gsap.registerPlugin(ScrollTrigger);
  document.querySelectorAll('[data-parallax]').forEach(function(el){gsap.to(el,{y:+el.getAttribute('data-parallax'),ease:'none',scrollTrigger:{trigger:el.parentElement,start:'top bottom',end:'bottom top',scrub:1.2}});});
  gsap.to('#stage',{y:-46,ease:'none',scrollTrigger:{trigger:'header',start:'top top',end:'bottom top',scrub:1.2}});
- gsap.fromTo('#mq',{x:0},{x:-140,ease:'none',scrollTrigger:{trigger:'.marquee',start:'top bottom',end:'bottom top',scrub:1}});
+ /* Marquesina: loop CSS continuo (-50% de dos mitades idénticas); sin transform de GSAP que compita y haga saltar el texto. */
  var plan=document.getElementById('plan');
  if(plan){plan.classList.add('in');plan.style.transition='none';plan.style.transitionDelay='0ms';gsap.fromTo(plan,{scale:.96,y:0},{scale:1,y:0,ease:'power2.out',scrollTrigger:{trigger:'#precio',start:'top 78%',end:'top 30%',scrub:1}});}
  document.querySelectorAll('section h2').forEach(function(h){h.classList.add('in');h.style.transition='none';h.style.transitionDelay='0ms';gsap.fromTo(h,{x:-34,y:0,opacity:0},{x:0,y:0,opacity:1,ease:'power3.out',scrollTrigger:{trigger:h,start:'top 90%',end:'top 58%',scrub:1}});});
