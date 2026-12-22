@@ -243,6 +243,21 @@ footer{border-top:1px solid var(--line);padding:52px 0 130px;color:var(--mut);fo
 .show-cta p{color:var(--mut);margin:0 auto 22px;max-width:52ch}.show-cta h3{font-size:1.6rem;letter-spacing:-.02em;margin-bottom:10px}
 @media(max-width:900px){.demo-ficha,.demo-2{grid-template-columns:1fr}.demo-cap{flex-wrap:wrap;gap:6px 14px}}
 @media(max-width:760px){.stats{flex-direction:row}.stat{padding:14px 10px}.stat+.stat{border-top:0;border-left:1px solid var(--line)}.stat .num{font-size:1.45rem}.stat .lbl{font-size:.68rem}.stage{height:440px}.gbody,.br-body{padding:19px}.gphotos{height:128px}.drow{grid-template-columns:82px 1fr}.demo-cap{margin-top:44px}}
+
+/* Movil 22-dic: cabecera y boton flotante sin tapar contenido */
+@media(max-width:760px){
+ html{scroll-padding-top:92px}
+ body{padding-bottom:calc(88px + env(safe-area-inset-bottom))}
+ nav{top:calc(8px + env(safe-area-inset-top));width:calc(100% - 20px);padding:8px 8px 8px 14px;gap:8px;background:rgba(4,18,12,.94);backdrop-filter:blur(18px) saturate(1.2);box-shadow:0 14px 34px -16px rgba(0,0,0,.85);z-index:100}
+ nav.scrolled{background:rgba(4,18,12,.97)}
+ nav .btn{padding:9px 14px;font-size:.84rem;white-space:nowrap}
+ .logo{font-size:1.02rem}.logo .pin{width:28px;height:28px}
+ section,header,footer{scroll-margin-top:92px}
+ .float-wa{right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:90;padding:11px 16px 11px 13px;gap:8px;font-size:.92rem;box-shadow:0 16px 34px -14px rgba(37,211,102,.7)}
+ .float-wa svg{width:22px;height:22px}
+ .float-wa::before{display:none}
+ footer{padding-bottom:calc(96px + env(safe-area-inset-bottom))!important}
+}
 </style>
 </head>
 <body>
