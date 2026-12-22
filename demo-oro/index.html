@@ -3,24 +3,25 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>ORÉNNE — Oro macizo de 18 quilates | Concepto demo HaPpy Web</title>
+<title>COLADA — Oro macizo de 18 quilates | Concepto demo HaPpy Web</title>
 <meta name="description" content="Concepto demo premium de HaPpy Web: del oro líquido al anillo macizo, controlado por el scroll. Colección, proceso y especificaciones.">
 <meta name="theme-color" content="#070503">
 <meta property="og:type" content="website">
-<meta property="og:title" content="ORÉNNE — Oro macizo de 18 quilates | Concepto demo HaPpy Web">
+<meta property="og:title" content="COLADA — Oro macizo de 18 quilates | Concepto demo HaPpy Web">
 <meta property="og:description" content="Del oro líquido al anillo macizo, controlado por tu dedo al hacer scroll. Concepto demo premium de HaPpy Web.">
 <meta name="twitter:card" content="summary">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ccircle cx='8' cy='8' r='5.4' fill='none' stroke='%23c9972f' stroke-width='2.4'/%3E%3C/svg%3E">
+<link rel="preload" as="script" href="chunks/c10.js?v=10" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,800;1,400;1,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;1,600&display=swap" rel="stylesheet">
 <style>
-:root{--night:#070503;--night2:#100b05;--cream:#f3ecdc;--cream2:#e9dec6;--ink:#171106;--mut:#6d6046;--gold:#c9972f;--gold2:#f0cd7a;--line:#d8c9a3;--serif:"Playfair Display",Didot,"Bodoni MT",Georgia,serif;--sans:Inter,system-ui,-apple-system,sans-serif}
+:root{--night:#070503;--night2:#100b05;--cream:#f3ecdc;--cream2:#e9dec6;--ink:#171106;--mut:#6d6046;--gold:#c9972f;--gold2:#f0cd7a;--line:#d8c9a3;--serif:"Playfair Display",Didot,"Bodoni MT",Georgia,serif;--sans:system-ui,-apple-system,sans-serif}
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
 html,body{overflow-x:hidden;overflow-x:clip}
 body{background:var(--night);color:var(--cream);font-family:var(--sans);-webkit-font-smoothing:antialiased}
-img{display:block;max-width:100%}
+img{display:block;max-width:100%}img[data-frame]{opacity:0;transition:opacity .5s ease}img[data-frame].ready{opacity:1}
 a{color:inherit}
 ::selection{background:var(--gold);color:#fff}
 .nav{position:fixed;top:0;left:0;right:0;z-index:60;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:calc(16px + env(safe-area-inset-top)) clamp(18px,4vw,46px) 14px;mix-blend-mode:difference;color:#fff}
@@ -56,7 +57,7 @@ a{color:inherit}
 .chapter small::after{content:"";width:44px;height:1px;background:rgba(240,205,122,.75)}
 .chapter.pos-b small,.chapter.pos-d small{flex-direction:row-reverse}
 .chapter h2{font-family:var(--serif);font-weight:600;font-size:clamp(42px,8vw,84px);line-height:.95}
-.chapter h2 em{font-style:italic;font-weight:400}
+.chapter h2 em{font-style:italic;font-weight:600}
 .chapter p{margin-top:14px;font-size:15px;line-height:1.65;color:rgba(243,236,220,.88);max-width:340px}
 .chapter.pos-a{left:clamp(20px,6vw,90px);bottom:12svh}
 .chapter.pos-b{right:clamp(20px,6vw,90px);bottom:12svh;text-align:right}
@@ -87,7 +88,7 @@ p{text-wrap:pretty}
 .wrap{max-width:1280px;margin:0 auto;padding:clamp(72px,11vw,140px) clamp(20px,5vw,64px)}
 .kicker{font-size:11px;letter-spacing:.34em;text-transform:uppercase;color:var(--gold);margin-bottom:18px}
 h2.big{font-family:var(--serif);font-weight:600;font-size:clamp(40px,7vw,84px);line-height:.98}
-h2.big em{font-style:italic;font-weight:400;color:var(--gold)}
+h2.big em{font-style:italic;font-weight:600;color:var(--gold)}
 .lead{margin-top:20px;font-size:16px;line-height:1.7;max-width:560px}
 .rv{opacity:0;transform:translateY(34px);transition:opacity .9s ease,transform .9s cubic-bezier(.22,1,.36,1)}
 .rv.in{opacity:1;transform:none}
@@ -99,7 +100,7 @@ h2.big em{font-style:italic;font-weight:400;color:var(--gold)}
 .pcard:hover img{transform:scale(1.06)}
 .pcard .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,5,3,.34),transparent 34%,transparent 58%,rgba(7,5,3,.78))}
 .pcard .meta{position:absolute;left:0;right:0;top:34px;text-align:center;padding:0 18px}
-.pcard .meta h3{font-family:var(--serif);font-weight:700;font-size:clamp(36px,5vw,58px);line-height:1}
+.pcard .meta h3{font-family:var(--serif);font-weight:600;font-size:clamp(36px,5vw,58px);line-height:1}
 .pcard .meta p{margin-top:14px;font-size:10px;letter-spacing:.5em;text-transform:uppercase;color:rgba(243,236,220,.85)}
 .pcard .foot{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-between;align-items:center;padding:24px clamp(20px,3vw,34px) calc(24px + env(safe-area-inset-bottom))}
 .pcard .idx{position:absolute;left:22px;top:22px;font-size:11px;letter-spacing:.34em;color:rgba(243,236,220,.85);text-shadow:0 1px 10px rgba(7,5,3,.8)}
@@ -135,7 +136,7 @@ h2.big em{font-style:italic;font-weight:400;color:var(--gold)}
 .buy:hover{filter:brightness(1.09)}
 .sale{margin-top:64px;border:1px solid rgba(240,205,122,.32);border-radius:26px;background:linear-gradient(160deg,rgba(201,151,47,.14),rgba(201,151,47,.03) 60%);padding:clamp(28px,4vw,44px);display:flex;flex-wrap:wrap;gap:26px;align-items:center;justify-content:space-between}
 .sale h3{font-family:var(--serif);font-weight:600;font-size:clamp(28px,4.4vw,46px);line-height:1.05;max-width:640px}
-.sale h3 em{font-style:italic;font-weight:400;color:var(--gold2)}
+.sale h3 em{font-style:italic;font-weight:600;color:var(--gold2)}
 .sale p{margin-top:12px;color:rgba(243,236,220,.75);font-size:15px;line-height:1.65;max-width:560px}
 footer{background:var(--night);border-top:1px solid rgba(243,236,220,.14)}
 .foot{max-width:1280px;margin:0 auto;padding:44px clamp(20px,5vw,64px) calc(110px + env(safe-area-inset-bottom));display:flex;flex-wrap:wrap;gap:18px;justify-content:space-between;font-size:12px;line-height:1.7;color:rgba(243,236,220,.6)}
@@ -176,7 +177,7 @@ body::after{content:"";position:fixed;inset:-12%;z-index:45;pointer-events:none;
 body.ready .split .c{transform:none}
 .marquee{overflow:hidden;background:var(--gold);color:#241703;border-block:1px solid rgba(23,17,6,.25)}
 .marquee .track{display:flex;width:max-content;animation:marq 26s linear infinite}
-.marquee span{font-family:var(--serif);font-weight:700;font-size:clamp(18px,3vw,30px);letter-spacing:.08em;text-transform:uppercase;padding:16px 0;white-space:nowrap}
+.marquee span{font-family:var(--serif);font-weight:600;font-size:clamp(18px,3vw,30px);letter-spacing:.08em;text-transform:uppercase;padding:16px 0;white-space:nowrap}
 @keyframes marq{to{transform:translateX(-50%)}}
 .statement{background:var(--cream);color:var(--ink)}
 .statement .wrap{padding-block:clamp(90px,14vw,170px)}
@@ -199,9 +200,9 @@ body.ready .split .c{transform:none}
 </head>
 <body>
 <header class="nav">
-<a class="brand" href="#inicio">OR<i>É</i>NNE</a>
+<a class="brand" href="#inicio">COL<i>A</i>DA</a>
 <nav><a href="#coleccion">Colección</a><a href="#proceso">Proceso</a><a href="#especificaciones">Especificaciones</a><a href="#cierre">La casa</a></nav>
-<a class="cta" href="https://wa.me/5353332747?text=Hola%20Hiosvani%2C%20quiero%20una%20web%20premium%20como%20la%20demo%20OR%C3%89NNE" target="_blank" rel="noopener">Quiero la mía</a>
+<a class="cta" href="https://wa.me/5353332747?text=Hola%20Hiosvani%2C%20quiero%20una%20web%20premium%20como%20la%20demo%20COLADA" target="_blank" rel="noopener">Quiero la mía</a>
 </header>
 
 <div class="journey" id="inicio">
@@ -213,7 +214,7 @@ body.ready .split .c{transform:none}
 <canvas id="film" width="432" height="768" aria-label="Película al scroll: el oro se vierte, nace el anillo y gira sobre mármol"></canvas>
 <div class="shade"></div>
 </div>
-<div class="ghost" id="ghost">ORÉNNE</div>
+<div class="ghost" id="ghost">COLADA</div>
 <div class="side" id="side"><i></i><span>Oro macizo · 18 quilates</span></div>
 <div class="scrollcue" id="cue" aria-hidden="true">↓</div>
 <div class="hero-copy" id="heroCopy">
@@ -302,32 +303,31 @@ body.ready .split .c{transform:none}
 <div>
 <p class="kicker rv">La casa</p>
 <h2 class="big rv">Un oro raro.<br><em>Un diseño eterno.</em></h2>
-<p class="lead rv">ORÉNNE une metal macizo y oficio de taller en piezas hechas para los momentos que importan, fundidas una a una y pensadas para durar toda la vida.</p>
-<a class="buy rv magnetic" href="https://wa.me/5353332747?text=Hola%20Hiosvani%2C%20quiero%20una%20web%20premium%20como%20la%20demo%20OR%C3%89NNE" target="_blank" rel="noopener">Comprar ahora</a>
+<p class="lead rv">COLADA une metal macizo y oficio de taller en piezas hechas para los momentos que importan, fundidas una a una y pensadas para durar toda la vida.</p>
+<a class="buy rv magnetic" href="https://wa.me/5353332747?text=Hola%20Hiosvani%2C%20quiero%20una%20web%20premium%20como%20la%20demo%20COLADA" target="_blank" rel="noopener">Comprar ahora</a>
 </div>
-<div class="shot rv"><img loading="lazy" decoding="async" data-frame="116" alt="Anillo ORÉNNE de frente, reflejo sobre mármol"></div>
+<div class="shot rv"><img loading="lazy" decoding="async" data-frame="116" alt="Anillo COLADA de frente, reflejo sobre mármol"></div>
 </div>
 <div class="sale rv">
 <div>
 <h3>Tu marca puede verse así: <em>una película, no una plantilla.</em></h3>
 <p>Concepto demo de HaPpy Web: un solo clip continuo —el oro se vierte, nace el anillo y gira sobre mármol— controlado por tu dedo al hacer scroll, con capítulos, colección y especificaciones. Web premium desde $450, cobro con tarjeta.</p>
 </div>
-<a class="pill magnetic" href="https://wa.me/5353332747?text=Hola%20Hiosvani%2C%20quiero%20una%20web%20premium%20como%20la%20demo%20OR%C3%89NNE" target="_blank" rel="noopener">Quiero la mía</a>
+<a class="pill magnetic" href="https://wa.me/5353332747?text=Hola%20Hiosvani%2C%20quiero%20una%20web%20premium%20como%20la%20demo%20COLADA" target="_blank" rel="noopener">Quiero la mía</a>
 </div>
 </div>
 </section>
 
 <footer>
 <div class="foot">
-<span class="brand">ORÉNNE</span>
-<span>Concepto demo · HaPpy Web, La Habana. ORÉNNE es una marca ficticia de demostración:<br>piezas, precios y especificaciones son ilustrativos. Clip generado para este concepto.</span>
+<span class="brand">COLADA</span>
+<span>Concepto demo · HaPpy Web, La Habana. COLADA es una nombre descriptivo ficticio de demostración, sin marca registrada:<br>piezas, precios y especificaciones son ilustrativos. Clip generado para este concepto.</span>
 <span>WhatsApp +53 5333 2747</span>
 </div>
 </footer>
 
-<a class="fixedcta" id="fixedCta" href="https://wa.me/5353332747?text=Hola%20Hiosvani%2C%20quiero%20una%20web%20premium%20como%20la%20demo%20OR%C3%89NNE" target="_blank" rel="noopener">Quiero una web así</a>
+<a class="fixedcta" id="fixedCta" href="https://wa.me/5353332747?text=Hola%20Hiosvani%2C%20quiero%20una%20web%20premium%20como%20la%20demo%20COLADA" target="_blank" rel="noopener">Quiero una web así</a>
 
-<script defer src="frames.js?v=9"></script>
 <script>
 (function(){
 "use strict";
@@ -336,46 +336,82 @@ var clamp=function(v,a,b){return Math.min(b,Math.max(a,v));};
 var seg=function(p,a,b){return clamp((p-a)/(b-a),0,1);};
 var ease=function(t){return 1-Math.pow(1-t,3);};
 var mix=function(a,b,t){return a+(b-a)*t;};
-var frames=[],imgs=[],assigned=[],lastDrawn=-1,forceDraw=true;
+var TOTAL=120,imgs=[],queued=[],loaded=[],lastDrawn=-1,forceDraw=true,queue=[],dirty=true;
 var canvas=document.getElementById("film"),ctx=canvas.getContext("2d");
-function ensureWindow(center){
-  if(!frames.length)return;
-  var lo=Math.max(0,center-20),hi=Math.min(frames.length-1,center+30);
-  for(var i=lo;i<=hi;i++){
-    if(!assigned[i]){assigned[i]=true;imgs[i].src=frames[i];if(imgs[i].decode)imgs[i].decode().catch(function(){});}
+var chunkState=[],chunkTries=[];
+for(var ci=0;ci<12;ci++){chunkState.push(0);chunkTries.push(0);}
+function hydrateStatic(c){
+  var data=(window.__COLADA_CHUNKS||{})[c];if(!data)return;
+  document.querySelectorAll("img[data-frame]").forEach(function(el){
+    var i=parseInt(el.getAttribute("data-frame"),10);
+    if(Math.floor(i/10)===c&&!el.getAttribute("src")){
+      el.onload=function(){el.classList.add("ready");};
+      el.src=data[i-c*10];
+      if(el.complete&&el.naturalWidth)el.classList.add("ready");
+    }
+  });
+}
+function registerChunk(c){
+  var data=(window.__COLADA_CHUNKS||{})[c];if(!data)return false;
+  chunkState[c]=2;
+  for(var j=0;j<10;j++){
+    var i=c*10+j;
+    if(i<TOTAL&&!queued[i]){
+      queued[i]=true;
+      (function(idx,src){
+        var im=imgs[idx];
+        im.onload=function(){loaded[idx]=true;forceDraw=true;dirty=true;};
+        im.src=src;
+        if(im.decode)im.decode().then(function(){loaded[idx]=true;forceDraw=true;dirty=true;}).catch(function(){});
+      })(i,data[j]);
+    }
   }
+  hydrateStatic(c);
+  forceDraw=true;dirty=true;
+  return true;
+}
+function ensureChunk(c){
+  if(c<0||c>11||chunkState[c]!==0)return;
+  if(registerChunk(c))return;
+  chunkState[c]=1;chunkTries[c]++;
+  var sc=document.createElement("script");
+  sc.src="chunks/c"+("0"+c).slice(-2)+".js?v=10";
+  sc.async=true;
+  sc.onload=function(){if(!registerChunk(c)){chunkState[c]=0;retryChunk(c);}};
+  sc.onerror=function(){chunkState[c]=0;sc.remove();retryChunk(c);};
+  document.head.appendChild(sc);
+}
+function retryChunk(c){
+  if(chunkTries[c]<3)setTimeout(function(){ensureChunk(c);},700*chunkTries[c]);
+}
+function loadFrame(i){
+  if(i<0||i>=TOTAL)return;
+  ensureChunk(Math.floor(i/10));
+}
+function prioritize(center){
+  center=Math.round(center);
+  loadFrame(center);
+  loadFrame(center+10);
+  loadFrame(center-10);
 }
 function draw(idx){
-  if(!imgs.length)return;
-  idx=clamp(Math.round(idx),0,imgs.length-1);
+  idx=clamp(Math.round(idx),0,TOTAL-1);
   if(idx===lastDrawn&&!forceDraw)return;
   var im=imgs[idx];
-  if(!im||!im.complete||!im.naturalWidth){
+  if(!im||!loaded[idx]||!im.naturalWidth){
     im=null;
-    for(var d=1;d<=30;d++){
+    for(var d=1;d<=TOTAL;d++){
       var a=imgs[idx-d],b=imgs[idx+d];
-      if(a&&a.complete&&a.naturalWidth){im=a;break;}
-      if(b&&b.complete&&b.naturalWidth){im=b;break;}
+      if(a&&loaded[idx-d]&&a.naturalWidth){im=a;break;}
+      if(b&&loaded[idx+d]&&b.naturalWidth){im=b;break;}
     }
     if(!im)return;
   }
   ctx.drawImage(im,0,0,canvas.width,canvas.height);
   lastDrawn=idx;forceDraw=false;
 }
-function initFrames(){
-  frames=window.ORO_FRAMES||[];
-  if(!frames.length)return;
-  document.querySelectorAll("img[data-frame]").forEach(function(img){
-    var i=clamp(parseInt(img.getAttribute("data-frame"),10)||0,0,frames.length-1);
-    if(frames[i])img.src=frames[i];
-  });
-  imgs=frames.map(function(){return new Image();});
-  assigned=frames.map(function(){return false;});
-  ensureWindow(104);
-  forceDraw=true;dirty=true;
-}
-if(document.readyState==="loading"){document.addEventListener("DOMContentLoaded",initFrames);}
-else{initFrames();}
+for(var fi=0;fi<TOTAL;fi++){imgs.push(new Image());queued.push(false);loaded.push(false);}
+prioritize(104);
 var journey=document.getElementById("inicio");
 var wash=document.getElementById("wash"),halo=document.getElementById("halo"),wrap=document.getElementById("filmwrap");
 var ghost=document.getElementById("ghost"),side=document.getElementById("side"),cue=document.getElementById("cue"),heroCopy=document.getElementById("heroCopy");
@@ -399,8 +435,8 @@ function render(p){
   var film=seg(p,.14,.78);
   var light=ease(seg(p,.78,.90));
   var blend=ease(seg(p,.125,.19));
-  var frameIdx=mix(104,116,seg(p,0,.125))*(1-blend)+film*Math.max(0,imgs.length-1)*blend;
-  ensureWindow(Math.round(frameIdx));
+  var frameIdx=mix(104,116,seg(p,0,.125))*(1-blend)+film*(TOTAL-1)*blend;
+  prioritize(frameIdx);
   draw(frameIdx);
   ghost.style.opacity=1-heroOut;
   ghost.style.transform="translateX(-50%) translateY("+(-46*heroOut)+"px)";
@@ -449,6 +485,15 @@ function render(p){
   });
   bar.style.width=(p*100)+"%";
 }
+var frameObs=new IntersectionObserver(function(entries){
+  entries.forEach(function(e){
+    if(e.isIntersecting){
+      ensureChunk(Math.floor(parseInt(e.target.getAttribute("data-frame"),10)/10));
+      frameObs.unobserve(e.target);
+    }
+  });
+},{rootMargin:"700px 0px"});
+document.querySelectorAll("img[data-frame]").forEach(function(el){frameObs.observe(el);});
 cacheLayout();measure();shown=target;render(shown);
 window.addEventListener("resize",cacheLayout);
 window.addEventListener("orientationchange",function(){setTimeout(cacheLayout,60);});
