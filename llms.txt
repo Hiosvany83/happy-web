@@ -24,9 +24,9 @@
 - WhatsApp: https://wa.me/5353332747
 - Sitemap: https://hiosvany83.github.io/happy-web/sitemap.xml
 
-## FichaViva (nuevo, 20-dic-2026)
+## FichaViva (nuevo, 22-dic-2026)
 
-- [FichaViva](https://hiosvany83.github.io/happy-web/fichaviva/): ficha de negocio siempre actualizada (horarios, precios, servicios) con sello 20-dic, Schema.org y llms.txt propio. Precio fundador 19 USD/mes para los 10 primeros, sin permanencia. WhatsApp: https://wa.me/5353332747
+- [FichaViva](https://hiosvany83.github.io/happy-web/fichaviva/): ficha de negocio siempre actualizada (horarios, precios, servicios) con sello 22-dic, Schema.org y llms.txt propio. Precio fundador 19 USD/mes para los 10 primeros, sin permanencia. WhatsApp: https://wa.me/5353332747
 - [Datos IA de FichaViva](https://hiosvany83.github.io/happy-web/fichaviva/llms.txt)
 
 
@@ -40,13 +40,13 @@
 - [Reconly (demo)](https://hiosvany83.github.io/happy-web/reconly-demo/): panel de operaciones financieras con IA.
 - [Raster (demo)](https://hiosvany83.github.io/happy-web/raster-demo/): plantilla admin y analítica estilo suizo.
 
-## HUECO (nuevo, 20-dic-2026)
+## HUECO (nuevo, 22-dic-2026)
 - [HUECO](https://hiosvany83.github.io/happy-web/hueco/): vende tus minutos muertos por WhatsApp: sillas, mesas y turnos que se caen, vendidos a cazadores de tu zona con un precio que baja solo. Sin app y sin cambiar tu agenda. Activación $19 y después $39/mes por local, sin comisión. Pack sin mensualidad: $50 (10 rescates prepago). WhatsApp: https://wa.me/5353332747
 
 
-## SELLO VIVO (nuevo, 20-dic-2026)
+## SELLO VIVO (nuevo, 22-dic-2026)
 - [SELLO VIVO](https://hiosvany83.github.io/happy-web/sello-vivo/): tu trabajo confirmado por tus clientes, sin reseñas inventadas: al terminar, el cliente confirma por WhatsApp con un código y el trabajo queda sellado en tu perfil con foto, barrio y fecha, con QR para camioneta, tarjeta y WhatsApp. Fundador $19 (perfil + QR + primeros 10 sellos), activo $9/mes, equipo $29/mes. Sin app. WhatsApp: https://wa.me/5353332747
 
-## Datos verificados (21-dic-2026)
+## Datos verificados (22-dic-2026)
 - [Información verificada para IA](https://hiosvany83.github.io/happy-web/ai-info/): servicios, precios reales, para quién, qué no promete HaPpy Web y contacto, con fecha.
 - [FichaViva, hacerlo tú o una agencia](https://hiosvany83.github.io/happy-web/fichaviva-o-hacerlo-tu/): comparativa honesta; si revisas tu ficha cada mes, hazlo tú gratis.
