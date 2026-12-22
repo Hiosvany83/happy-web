@@ -1,254 +1,101 @@
 <!doctype html>
-<html lang="es">
-<head>
-<meta charset="utf-8">
+<html lang="es"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>ORÉNNE — Oro que guarda la luz · Concepto demo</title>
-<meta name="description" content="Concepto demo de joyería en oro: una pieza nace con el scroll. Diseño HaPpy Web.">
-<meta property="og:title" content="ORÉNNE — Oro que guarda la luz">
-<meta property="og:description" content="Concepto demo · HaPpy Web">
-<meta property="og:type" content="website">
+<title>ORÉNNE — Oro que se vierte | Concepto demo HaPpy Web</title>
+<meta name="description" content="Concepto demo de web premium para joyería: película real controlada por el scroll. HaPpy Web.">
 <style>
-:root{--bg:#070605;--ink:#f3e9d2;--muted:#b8a888;--gold:#d4af37;--gold2:#f6e27a;--line:rgba(212,175,55,.28);--serif:Georgia,'Times New Roman',serif;--sans:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--ink);font-family:var(--sans);overflow-x:hidden;-webkit-font-smoothing:antialiased}
-::selection{background:var(--gold);color:#171106}
-a{color:inherit}
-header{position:fixed;inset:0 0 auto 0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:calc(14px + env(safe-area-inset-top)) 20px 14px;mix-blend-mode:difference}
-.logo{font-family:var(--serif);letter-spacing:.42em;font-size:15px}
-.demo{font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
-/* ---- scroll film ---- */
-.film{height:680svh;position:relative}
-.stage{position:sticky;top:0;height:100svh;overflow:hidden;background:radial-gradient(120% 90% at 50% 38%,#241a0c 0%,#100b06 46%,#070605 78%)}
-#cv{position:absolute;inset:0;width:100%;height:100%;display:block}
-.grain{position:absolute;inset:0;pointer-events:none;opacity:.5;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 0.9 0 0 0 0 0.8 0 0 0 0 0.55 0 0 0 .06 0'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)'/%3E%3C/svg%3E")}
-.vig{position:absolute;inset:0;pointer-events:none;background:radial-gradient(90% 75% at 50% 45%,transparent 55%,rgba(0,0,0,.72) 100%)}
-.ghost{position:absolute;left:50%;top:47%;transform:translate(-50%,-50%);font-family:var(--serif);font-style:italic;font-size:34vw;line-height:1;color:transparent;-webkit-text-stroke:1px rgba(212,175,55,.13);pointer-events:none;white-space:nowrap}
-.chapter{position:absolute;left:22px;right:64px;bottom:calc(11svh + env(safe-area-inset-bottom));opacity:0;transform:translateY(26px);pointer-events:none;will-change:opacity,transform}
-.chapter .no{font-size:11px;letter-spacing:.34em;color:var(--gold);text-transform:uppercase}
-.chapter h1,.chapter h2{font-family:var(--serif);font-weight:400;font-size:clamp(38px,11.5vw,64px);line-height:1.02;margin:12px 0 12px}
-.chapter h1 em,.chapter h2 em{font-style:italic;color:var(--gold2)}
-.chapter p{color:var(--muted);font-size:15px;line-height:1.65;max-width:31ch}
-.rail{position:absolute;right:20px;top:50%;transform:translateY(-50%);height:34svh;width:1px;background:rgba(243,233,210,.16)}
-.rail i{position:absolute;left:0;top:0;width:1px;background:var(--gold);height:0%}
-.rail b{position:absolute;right:10px;top:-6px;font-size:10px;letter-spacing:.3em;color:var(--muted);font-weight:400}
-.hint{position:absolute;left:50%;bottom:calc(26px + env(safe-area-inset-bottom));transform:translateX(-50%);font-size:10px;letter-spacing:.34em;text-transform:uppercase;color:var(--muted);transition:opacity .4s}
-.hint:after{content:"";display:block;width:1px;height:34px;margin:10px auto 0;background:linear-gradient(var(--gold),transparent);animation:drop 2.2s ease-in-out infinite}
-@keyframes drop{0%,100%{transform:scaleY(.4);transform-origin:top;opacity:.4}50%{transform:scaleY(1);opacity:1}}
-.side{position:absolute;left:16px;top:50%;transform:rotate(180deg) translateY(50%);writing-mode:vertical-rl;font-size:9px;letter-spacing:.42em;text-transform:uppercase;color:rgba(184,168,136,.65)}
-/* ---- editorial ---- */
-section{padding:18svh 22px;max-width:760px;margin:0 auto}
-.kick{font-size:11px;letter-spacing:.34em;text-transform:uppercase;color:var(--gold)}
-.big{font-family:var(--serif);font-weight:400;font-size:clamp(34px,9.5vw,56px);line-height:1.12;margin:18px 0}
-.big em{font-style:italic;color:var(--gold2)}
-.lead{color:var(--muted);line-height:1.8;font-size:16px;max-width:56ch}
-.index{border-top:1px solid var(--line);margin-top:8svh}
-.piece{display:grid;grid-template-columns:52px 1fr auto;gap:14px;align-items:baseline;padding:30px 2px;border-bottom:1px solid var(--line)}
-.piece .n{font-family:var(--serif);font-style:italic;color:var(--gold)}
-.piece h3{font-family:var(--serif);font-weight:400;font-size:26px}
-.piece small{display:block;color:var(--muted);margin-top:7px;line-height:1.6;font-size:13px}
-.piece .pr{font-family:var(--serif);color:var(--gold2);white-space:nowrap}
-.note{color:var(--muted);font-size:12px;line-height:1.7;margin-top:18px}
-.ritual{background:linear-gradient(180deg,#070605,#171006 55%,#070605);max-width:none}
-.ritual .inner{max-width:760px;margin:0 auto}
-.steps{display:grid;gap:0;margin-top:7svh}
-.step{display:grid;grid-template-columns:64px 1fr;gap:18px;padding:28px 0;border-top:1px solid var(--line)}
-.step b{font-family:var(--serif);font-style:italic;font-weight:400;font-size:30px;color:var(--gold)}
-.step h3{font-family:var(--serif);font-weight:400;font-size:23px;margin-bottom:8px}
-.step p{color:var(--muted);line-height:1.75;font-size:15px}
-.close{text-align:center;padding-bottom:calc(16svh + env(safe-area-inset-bottom))}
-.close .big{font-size:clamp(40px,12vw,72px)}
-.btn{display:inline-block;margin-top:34px;padding:17px 34px;border:1px solid var(--gold);border-radius:999px;text-decoration:none;letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#171106;background:linear-gradient(120deg,#b98a1e,var(--gold2) 55%,#c99b2e)}
-.btn:active{transform:scale(.98)}
-footer{padding:34px 22px calc(110px + env(safe-area-inset-bottom));text-align:center;color:var(--muted);font-size:12px;line-height:1.9;border-top:1px solid var(--line)}
-.cta{position:fixed;left:16px;right:16px;bottom:calc(14px + env(safe-area-inset-bottom));z-index:60;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 18px;border-radius:18px;background:rgba(18,13,6,.88);backdrop-filter:blur(14px);border:1px solid var(--line);text-decoration:none;transform:translateY(140%);transition:transform .55s cubic-bezier(.2,.8,.2,1)}
-.cta.on{transform:none}
-.cta span{font-size:13px;line-height:1.45}
-.cta strong{font-family:var(--serif);font-weight:400;color:var(--gold2)}
-.cta i{font-style:normal;background:var(--gold);color:#171106;border-radius:999px;padding:10px 16px;font-size:12px;letter-spacing:.08em;white-space:nowrap}
-@media(min-width:760px){.chapter{left:8vw;right:auto;bottom:14svh}.ghost{font-size:19vw}.side{left:28px}}
-@media(prefers-reduced-motion:reduce){.hint:after{animation:none}html{scroll-behavior:auto}}
-</style>
-</head>
-<body>
-<header><div class="logo">ORÉNNE</div><div class="demo">Concepto demo · HaPpy Web</div></header>
-
-<div class="film" id="film">
- <div class="stage">
-  <div class="ghost">oro</div>
-  <canvas id="cv" aria-label="Una pieza de oro nace mientras haces scroll"></canvas>
-  <div class="grain"></div><div class="vig"></div>
-  <div class="side">Oro 18 quilates — hecho a mano</div>
-
-  <article class="chapter"><div class="no">01 · Materia</div><h1>Antes de ser joya,<br>fue <em>polvo de luz.</em></h1><p>Todo empieza en silencio: oro, paciencia y una idea que todavía no tiene forma.</p></article>
-  <article class="chapter"><div class="no">02 · Fuego</div><h2>El fuego no destruye.<br><em>Revela.</em></h2><p>A 1.064 grados, el metal suelta lo que sobra y se queda con lo esencial.</p></article>
-  <article class="chapter"><div class="no">03 · Forma</div><h2>Una línea.<br>Un círculo <em>sin fin.</em></h2><p>La mano gira, mide, corrige. Milésimas que el ojo no ve y la piel sí siente.</p></article>
-  <article class="chapter"><div class="no">04 · Luz</div><h2>El pulido es<br><em>otra forma de luz.</em></h2><p>Cada faceta se trabaja hasta que la pieza devuelve el día que la mira.</p></article>
-  <article class="chapter"><div class="no">05 · Detalle</div><h2>Lo último que se graba<br>es <em>lo primero que se lee.</em></h2><p>Una fecha, un nombre, una promesa. Dentro del aro, donde solo tú sabes.</p></article>
-  <article class="chapter"><div class="no">06 · Pieza</div><h2>ORÉNNE.<br><em>Oro que guarda la luz.</em></h2><p>Una sola pieza. Ninguna otra igual. Hecha para quedarse.</p></article>
-
-  <div class="rail"><b id="railNo">01 / 06</b><i id="railFill"></i></div>
-  <div class="hint" id="hint">Desliza</div>
- </div>
-</div>
-
-<section>
- <div class="kick">La colección</div>
- <h2 class="big">Tres piezas.<br><em>Ninguna prisa.</em></h2>
- <p class="lead">Trabajamos en series cortas, numeradas a mano. Cuando una serie se cierra, no vuelve: el oro que queda se funde para la siguiente.</p>
- <div class="index">
-  <div class="piece"><span class="n">Nº1</span><div><h3>Aro Alba</h3><small>Oro amarillo 18k · interior grabado a mano · serie de 30</small></div><span class="pr">$1.480</span></div>
-  <div class="piece"><span class="n">Nº2</span><div><h3>Colgante Marea</h3><small>Oro rosa 18k · cadena forjada eslabón a eslabón · serie de 18</small></div><span class="pr">$2.150</span></div>
-  <div class="piece"><span class="n">Nº3</span><div><h3>Anillo Vela</h3><small>Oro amarillo 18k · piedra central engastada a garra · serie de 12</small></div><span class="pr">$3.290</span></div>
- </div>
- <p class="note">Marca, piezas y precios ilustrativos de este concepto demo. Tu joyería, con tus piezas reales y tu historia.</p>
-</section>
-
-<section class="ritual"><div class="inner">
- <div class="kick">El ritual</div>
- <h2 class="big">Del metal en bruto<br>a <em>tu mano.</em></h2>
- <div class="steps">
-  <div class="step"><b>I</b><div><h3>Conversamos</h3><p>Nos cuentas para quién es y qué debe guardar. Sin catálogo: empezamos por la historia.</p></div></div>
-  <div class="step"><b>II</b><div><h3>Dibujamos</h3><p>Recibes el boceto y el presupuesto cerrado antes de tocar el metal. Sin sorpresas.</p></div></div>
-  <div class="step"><b>III</b><div><h3>Forjamos</h3><p>Entre tres y cinco semanas de taller. Te enviamos fotos del proceso, del fuego a la caja.</p></div></div>
- </div>
-</div></section>
-
-<section class="close">
- <div class="kick">Tu marca puede verse así</div>
- <h2 class="big">Una web que se siente<br><em>como tu pieza.</em></h2>
- <p class="lead" style="margin:0 auto">Diseño premium, móvil primero, con tu historia contada en movimiento. Desde $450.</p>
- <a class="btn" href="https://wa.me/5353332747?text=Hola%20Hiosvani%2C%20vi%20la%20demo%20OR%C3%89NNE%20y%20quiero%20una%20web%20as%C3%AD%20para%20mi%20negocio" target="_blank" rel="noopener">Quiero mi web</a>
-</section>
-
-<footer>ORÉNNE es una marca ficticia creada como concepto demo por HaPpy Web.<br>Hecho por Hiosvani · La Habana · WhatsApp +53 5333 2747</footer>
-
-<a class="cta" id="cta" href="https://wa.me/5353332747?text=Hola%20Hiosvani%2C%20vi%20la%20demo%20OR%C3%89NNE%20y%20quiero%20una%20web%20as%C3%AD%20para%20mi%20negocio" target="_blank" rel="noopener"><span><strong>¿Tu negocio así?</strong><br>Web premium desde $450</span><i>WhatsApp</i></a>
-
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--gold:#d8a94e;--pale:#f3e5c3;--ink:#0a0703}
+body{background:var(--ink);color:var(--pale);font-family:Georgia,'Times New Roman',serif;overflow-x:hidden}
+.film{height:650svh;position:relative}
+.stage{position:sticky;top:0;height:100svh;overflow:hidden;background:#000}
+video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0}
+#v1{opacity:1}
+.shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.55),transparent 30%,transparent 55%,rgba(0,0,0,.78));pointer-events:none}
+.grain{position:absolute;inset:0;opacity:.14;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)' opacity='.55'/%3E%3C/svg%3E");mix-blend-mode:overlay}
+header{position:absolute;top:0;left:0;right:0;padding:calc(18px + env(safe-area-inset-top)) 22px;display:flex;justify-content:space-between;align-items:baseline;z-index:5;letter-spacing:.35em;font-size:12px;text-transform:uppercase}
+header b{font-size:20px;letter-spacing:.45em;font-weight:400}.demo{color:var(--gold)}
+.hero{position:absolute;left:22px;right:22px;bottom:16svh;z-index:4}
+.hero small{letter-spacing:.4em;text-transform:uppercase;font-size:11px;color:var(--gold)}
+.hero h1{font-size:clamp(52px,15vw,120px);line-height:.92;font-weight:400;text-transform:uppercase;margin:14px 0}
+.hero p{font-style:italic;font-size:18px;max-width:30ch;color:#fff3d6}
+.chapter{position:absolute;left:22px;right:70px;bottom:14svh;z-index:4;opacity:0}
+.chapter .no{color:var(--gold);letter-spacing:.4em;font-size:12px}
+.chapter h2{font-size:clamp(44px,13vw,96px);font-weight:400;text-transform:uppercase;line-height:.95;margin:10px 0}
+.chapter p{font-style:italic;font-size:17px;max-width:32ch;color:#fff3d6}
+.rail{position:absolute;right:20px;top:50%;transform:translateY(-50%);z-index:5;display:flex;flex-direction:column;gap:14px;font-size:11px}
+.rail span{opacity:.35}.rail span.on{opacity:1;color:var(--gold)}
+.bar{position:absolute;left:0;bottom:0;height:3px;background:var(--gold);width:0;z-index:6}
+.hint{position:absolute;bottom:calc(26px + env(safe-area-inset-bottom));left:22px;z-index:5;letter-spacing:.35em;font-size:11px;text-transform:uppercase}
+section{padding:18svh 22px;max-width:980px;margin:auto}
+.kicker{color:var(--gold);letter-spacing:.4em;text-transform:uppercase;font-size:11px}
+section h2{font-size:clamp(40px,11vw,84px);font-weight:400;line-height:1.02;margin:18px 0}
+section p{font-size:19px;line-height:1.65;color:#e8d9b8;max-width:58ch}
+.piece{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:34px 0;border-top:1px solid #4a3814}
+.piece h3{font-size:clamp(28px,7vw,48px);font-weight:400}.piece span{color:var(--gold);white-space:nowrap}
+.piece small{display:block;font-style:italic;color:#b9a678;margin-top:6px;font-size:15px}
+.cta{display:inline-block;margin-top:34px;background:var(--gold);color:#160e02;text-decoration:none;padding:18px 30px;letter-spacing:.18em;text-transform:uppercase;font-size:13px}
+footer{padding:60px 22px calc(110px + env(safe-area-inset-bottom));border-top:1px solid #33270e;color:#9c8a5f;font-size:14px;line-height:1.7}
+.fixed{position:fixed;left:16px;right:16px;bottom:calc(14px + env(safe-area-inset-bottom));z-index:20;background:var(--gold);color:#160e02;text-align:center;text-decoration:none;padding:17px;letter-spacing:.16em;text-transform:uppercase;font-size:13px;transform:translateY(140%);transition:transform .35s}
+.fixed.show{transform:none}
+@media(min-width:760px){.hero,.chapter{left:7vw}.rail{right:4vw}header{padding-left:7vw;padding-right:7vw}}
+@media(prefers-reduced-motion:reduce){.film{height:100svh}.chapter{display:none}}
+</style></head><body>
+<div class="film" id="film"><div class="stage">
+<video id="v1" muted playsinline preload="auto" src="https://videos.pexels.com/video-files/5121750/5121750-hd_1920_1080_25fps.mp4"></video>
+<video id="v2" muted playsinline preload="auto" src="https://videos.pexels.com/video-files/6262813/6262813-hd_1920_1080_25fps.mp4"></video>
+<video id="v3" muted playsinline preload="auto" src="https://videos.pexels.com/video-files/6262753/6262753-hd_1920_1080_25fps.mp4"></video>
+<div class="shade"></div><div class="grain"></div>
+<header><b>Orénne</b><span class="demo">Concepto demo · HaPpy Web</span></header>
+<div class="hero" id="hero"><small>Oro macizo · Fundido cada semana</small><h1>Vierte<br>el oro.</h1><p>Desliza. La película avanza contigo, fotograma a fotograma.</p></div>
+<div class="chapter" data-a="0.04" data-b="0.20"><div class="no">01 — Materia</div><h2>Antes era<br>roca.</h2><p>El metal despierta a mil grados.</p></div>
+<div class="chapter" data-a="0.20" data-b="0.36"><div class="no">02 — Fuego</div><h2>Se vierte.</h2><p>Un hilo de luz, sin prisa y sin vuelta atrás.</p></div>
+<div class="chapter" data-a="0.38" data-b="0.54"><div class="no">03 — Forma</div><h2>Manos que<br>saben.</h2><p>El orfebre escucha el metal antes de tocarlo.</p></div>
+<div class="chapter" data-a="0.54" data-b="0.68"><div class="no">04 — Luz</div><h2>Se pule.</h2><p>Hasta que la superficie devuelve la mirada.</p></div>
+<div class="chapter" data-a="0.70" data-b="0.85"><div class="no">05 — Detalle</div><h2>La piedra<br>respira.</h2><p>Cada faceta, puesta para atrapar un instante.</p></div>
+<div class="chapter" data-a="0.85" data-b="1.01"><div class="no">06 — Pieza</div><h2>Para<br>siempre.</h2><p>Del fuego a tu mano. Nada en serie.</p></div>
+<nav class="rail" id="rail"><span>01</span><span>02</span><span>03</span><span>04</span><span>05</span><span>06</span></nav>
+<div class="hint">Desliza ↓</div><div class="bar" id="bar"></div>
+</div></div>
+<section><div class="kicker">La colección</div><h2>Tres piezas.<br>Ninguna igual.</h2>
+<div class="piece"><div><h3>Nº 1 — Vertiente</h3><small>Anillo macizo, acabado cepillado a mano</small></div><span>desde $890*</span></div>
+<div class="piece"><div><h3>Nº 2 — Brasa</h3><small>Solitario con piedra central</small></div><span>desde $1,450*</span></div>
+<div class="piece"><div><h3>Nº 3 — Río</h3><small>Alianza continua, grabado interior</small></div><span>desde $640*</span></div>
+<p style="margin-top:18px;font-size:14px">*Piezas y precios ilustrativos de este concepto demo.</p></section>
+<section><div class="kicker">Tu marca puede verse así</div><h2>Una película,<br>no una plantilla.</h2>
+<p>Concepto demo de HaPpy Web: vídeo real controlado por el scroll, capítulos sincronizados y diseño editorial a medida. Web premium desde $450, cobro con tarjeta.</p>
+<a class="cta" href="https://wa.me/5353332747?text=Hola%20Hiosvani%2C%20quiero%20una%20web%20premium%20como%20la%20demo%20de%20oro">Quiero la mía</a></section>
+<footer>ORÉNNE es una marca ficticia de demostración. Vídeo real de Pexels (licencia libre): ArtHouse Studio y Tima Miroshnichenko. Concepto demo · HaPpy Web, La Habana.</footer>
+<a class="fixed" id="fixed" href="https://wa.me/5353332747?text=Hola%20Hiosvani%2C%20quiero%20una%20web%20premium%20como%20la%20demo%20de%20oro">Quiero una web así</a>
 <script>
-(function(){
-"use strict";
-var cv=document.getElementById('cv'),ctx=cv.getContext('2d');
-var film=document.getElementById('film'),chapters=[].slice.call(document.querySelectorAll('.chapter'));
-var railFill=document.getElementById('railFill'),railNo=document.getElementById('railNo'),hint=document.getElementById('hint'),cta=document.getElementById('cta');
-var W=0,H=0,DPR=1,target=0,shown=0,reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
-function resize(){DPR=Math.min(devicePixelRatio||1,2);W=cv.clientWidth;H=cv.clientHeight;cv.width=W*DPR;cv.height=H*DPR;ctx.setTransform(DPR,0,0,DPR,0,0);draw(shown)}
-addEventListener('resize',resize);
-/* seeded particles */
-var seed=7;function rnd(){seed=(seed*16807)%2147483647;return(seed-1)/2147483646}
-var P=[];for(var i=0;i<340;i++)P.push({a:rnd()*6.283,r:Math.pow(rnd(),.6),s:.6+rnd()*1.9,ph:rnd()*6.283,sp:.4+rnd()});
-function clamp(x){return x<0?0:x>1?1:x}
-function seg(t,a,b){return clamp((t-a)/(b-a))}
-function ease(x){return x*x*(3-2*x)}
-function lerp(a,b,x){return a+(b-a)*x}
-function draw(t){
- if(!W)return;
- ctx.clearRect(0,0,W,H);
- var cx=W/2,cy=H*.40,R=Math.min(W,H)*.30;
- var form=ease(seg(t,.30,.58));          /* particles -> ring */
- var fire=seg(t,.12,.34)*(1-seg(t,.34,.55));
- var polish=ease(seg(t,.55,.78));
- var gem=ease(seg(t,.78,.94));
- var rot=lerp(-.9,.55,ease(seg(t,.30,1)));
- var tilt=lerp(.92,.34,ease(seg(t,.45,.9)));
- /* halo */
- var halo=ctx.createRadialGradient(cx,cy,0,cx,cy,R*2.5);
- halo.addColorStop(0,'rgba(246,226,122,'+(.10+.22*polish+.10*fire)+')');
- halo.addColorStop(.55,'rgba(212,175,55,.05)');halo.addColorStop(1,'rgba(0,0,0,0)');
- ctx.fillStyle=halo;ctx.fillRect(0,0,W,H);
- /* molten stream */
- if(fire>0.01){
-   var grd=ctx.createLinearGradient(cx,0,cx,cy);
-   grd.addColorStop(0,'rgba(255,214,120,0)');grd.addColorStop(1,'rgba(255,190,80,'+(.75*fire)+')');
-   ctx.strokeStyle=grd;ctx.lineWidth=2.4;ctx.beginPath();
-   ctx.moveTo(cx,H*.06);
-   ctx.bezierCurveTo(cx+14*Math.sin(t*40),H*.18,cx-12*Math.sin(t*34),H*.28,cx,cy-R*.55);
-   ctx.stroke();
- }
- /* particles: dust -> ring surface */
- for(var i=0;i<P.length;i++){var p=P[i];
-   var dustX=cx+Math.cos(p.a+t*2*p.sp)*R*1.55*p.r;
-   var dustY=cy+Math.sin(p.a*1.7+t*1.6*p.sp)*R*1.25*p.r - fire*R*.25*Math.sin(p.ph+t*20);
-   var th=p.a+rot, ringX=cx+Math.cos(th)*R, ringY=cy+Math.sin(th)*R*tilt;
-   var x=lerp(dustX,ringX,form),y=lerp(dustY,ringY,form);
-   var tw=.35+.65*Math.abs(Math.sin(p.ph+t*14));
-   ctx.fillStyle='rgba(246,226,122,'+((1-form)*.55*tw+form*.28*tw)+')';
-   ctx.beginPath();ctx.arc(x,y,p.s*(1-form*.35),0,6.283);ctx.fill();
- }
- /* ring body */
- if(form>0.02){
-   var lw=R*.115;
-   for(var pass=0;pass<3;pass++){
-     ctx.beginPath();
-     ctx.ellipse(cx,cy,R,R*tilt,0,0,6.283);
-     var g=ctx.createLinearGradient(cx-R,cy-R,cx+R,cy+R);
-     var a=form*(pass===0?.16:pass===1?.5:.95);
-     g.addColorStop(0,'rgba(122,84,18,'+a+')');
-     g.addColorStop(.28,'rgba(212,175,55,'+a+')');
-     g.addColorStop(.5,'rgba(255,244,190,'+a+')');
-     g.addColorStop(.72,'rgba(185,138,30,'+a+')');
-     g.addColorStop(1,'rgba(96,64,12,'+a+')');
-     ctx.strokeStyle=g;ctx.lineWidth=lw*(pass===0?1.55:pass===1?1.18:.82);ctx.stroke();
-   }
-   /* moving specular sweep */
-   var sweep=lerp(-2.6,2.6,polish);
-   ctx.beginPath();ctx.ellipse(cx,cy,R,R*tilt,0,sweep,sweep+.55);
-   ctx.strokeStyle='rgba(255,252,225,'+(.85*polish)+')';ctx.lineWidth=lw*.5;ctx.lineCap='round';ctx.stroke();
-   /* engraving ticks appear ch.05 */
-   var eng=ease(seg(t,.66,.86));
-   if(eng>0){ctx.strokeStyle='rgba(60,40,8,'+(.8*eng)+')';ctx.lineWidth=1.4;
-     for(var k=0;k<44;k++){var aa=k/44*6.283+rot*.2;
-       ctx.beginPath();
-       ctx.moveTo(cx+Math.cos(aa)*(R-lw*.28),cy+Math.sin(aa)*(R*tilt-lw*.28*tilt));
-       ctx.lineTo(cx+Math.cos(aa)*(R+lw*.28),cy+Math.sin(aa)*(R*tilt+lw*.28*tilt));
-       ctx.stroke();}}
- }
- /* gem */
- if(gem>0.01){
-   var gy=cy-R*tilt-R*.16*gem,gs=R*.20*gem;
-   ctx.save();ctx.translate(cx,gy);
-   var gg=ctx.createLinearGradient(-gs,-gs,gs,gs);
-   gg.addColorStop(0,'rgba(255,255,245,'+gem+')');gg.addColorStop(.5,'rgba(246,226,122,'+gem+')');gg.addColorStop(1,'rgba(160,110,25,'+gem+')');
-   ctx.fillStyle=gg;ctx.beginPath();
-   ctx.moveTo(0,-gs);ctx.lineTo(gs*.72,-gs*.25);ctx.lineTo(gs*.4,gs*.85);ctx.lineTo(-gs*.4,gs*.85);ctx.lineTo(-gs*.72,-gs*.25);ctx.closePath();ctx.fill();
-   ctx.strokeStyle='rgba(255,255,255,'+(.75*gem)+')';ctx.lineWidth=1;
-   ctx.beginPath();ctx.moveTo(-gs*.72,-gs*.25);ctx.lineTo(gs*.72,-gs*.25);ctx.moveTo(0,-gs);ctx.lineTo(-gs*.4,gs*.85);ctx.moveTo(0,-gs);ctx.lineTo(gs*.4,gs*.85);ctx.stroke();
-   /* sparkle */
-   var sp=gs*2.6*(0.7+0.3*Math.sin(t*60));
-   ctx.strokeStyle='rgba(255,250,220,'+(.8*gem)+')';
-   ctx.beginPath();ctx.moveTo(-sp,0);ctx.lineTo(sp,0);ctx.moveTo(0,-sp);ctx.lineTo(0,sp);ctx.stroke();
-   ctx.restore();
- }
- /* floor reflection */
- ctx.save();ctx.globalAlpha=.16*form;ctx.translate(0,cy*2+R*tilt*1.55);ctx.scale(1,-.55);
- ctx.beginPath();ctx.ellipse(cx,cy,R,R*tilt,0,0,6.283);
- ctx.strokeStyle='rgba(212,175,55,.8)';ctx.lineWidth=R*.1;ctx.stroke();ctx.restore();
-}
-function onScroll(){
- var r=film.getBoundingClientRect(),total=r.height-innerHeight;
- target=clamp(-r.top/total);
- hint.style.opacity=target>.02?'0':'1';
- cta.classList.toggle('on',target>=.995&&scrollY<document.body.scrollHeight-innerHeight-700);
-}
-addEventListener('scroll',onScroll,{passive:true});
+const film=document.getElementById('film'),hero=document.getElementById('hero'),bar=document.getElementById('bar'),fixed=document.getElementById('fixed');
+const chapters=[...document.querySelectorAll('.chapter')],rail=[...document.querySelectorAll('#rail span')];
+const clips=[
+ {el:document.getElementById('v1'),t0:0.5,t1:10.2,p0:0,p1:0.36},
+ {el:document.getElementById('v2'),t0:1.0,t1:15.5,p0:0.34,p1:0.69},
+ {el:document.getElementById('v3'),t0:0.1,t1:5.9,p0:0.67,p1:1}
+];
+let target=0,shown=0;
+function read(){const r=film.getBoundingClientRect();target=Math.min(1,Math.max(0,-r.top/(film.offsetHeight-innerHeight)))}
+addEventListener('scroll',read,{passive:true});addEventListener('resize',read);read();
+const clamp=(v,a,b)=>Math.min(b,Math.max(a,v));
 function frame(){
- shown+= (target-shown)*(reduced?1:.085);
- if(Math.abs(target-shown)<.0004)shown=target;
- draw(shown);
- var idx=Math.min(5,Math.floor(shown*6));
- chapters.forEach(function(c,i){
-   var local=shown*6-i,vis=clamp(1-Math.abs(local-.5)*2.4);
-   if(i===5)vis=clamp((shown*6-5)*2.2);
-   if(i===0&&shown<.02)vis=1;
-   c.style.opacity=vis;c.style.transform='translateY('+((1-vis)*26)+'px)';
+ shown+=(target-shown)*0.09;if(Math.abs(target-shown)<0.0004)shown=target;
+ const p=shown;
+ clips.forEach(c=>{
+  const local=clamp((p-c.p0)/(c.p1-c.p0),0,1);
+  const fi=clamp((p-(c.p0-0.025))/0.025,0,1),fo=clamp(((c.p1+0.025)-p)/0.025,0,1);
+  c.el.style.opacity=(c.p0===0?1:fi)*(c.p1===1?1:fo);
+  if(c.el.readyState>=1){const t=c.t0+local*(c.t1-c.t0);if(Math.abs(c.el.currentTime-t)>0.03)c.el.currentTime=t;}
  });
- railFill.style.height=(shown*100)+'%';
- railNo.textContent='0'+(idx+1)+' / 06';
+ hero.style.opacity=clamp(1-p/0.045,0,1);
+ chapters.forEach((ch,i)=>{const a=+ch.dataset.a,b=+ch.dataset.b;
+  const o=clamp((p-a)/0.03,0,1)*clamp((b-p)/0.03,0,1);
+  ch.style.opacity=o;ch.style.transform=`translateY(${24*(1-o)}px)`;
+  rail[i].classList.toggle('on',p>=a&&p<b);});
+ bar.style.width=(p*100)+'%';
+ fixed.classList.toggle('show',target>=0.995);
  requestAnimationFrame(frame);
 }
-resize();onScroll();frame();
-})();
-</script>
-</body>
-</html>
+requestAnimationFrame(frame);
+</script></body></html>
