@@ -4,9 +4,9 @@
 .i3d img{animation:k3d 14s ease-in-out var(--d) infinite alternate}
 .i3d canvas{opacity:0;pointer-events:none;transform:translateZ(.1px)}
 .i3d.on canvas{opacity:1}.i3d.on img{animation:none;opacity:0}
-.ly{position:absolute;inset:5%;width:90%;height:90%;pointer-events:none;overflow:visible}
+.ly{position:absolute;inset:-8%;width:116%;height:116%;max-width:none;pointer-events:none;overflow:visible}
 .ly.l1{transform:translate3d(calc(var(--px,0) * 9px),calc(var(--py,0) * 9px),var(--z1))}
-.ly.l2{transform:translate3d(calc(var(--px,0) * 20px),calc(var(--py,0) * 20px),var(--z2));filter:drop-shadow(0 0 5px #fff8)}
+.ly.l2{transform:translate3d(calc(var(--px,0) * 20px),calc(var(--py,0) * 20px),var(--z2));mix-blend-mode:screen}
 .hero-bg .ly,.bg .ly{opacity:.45}
 @keyframes orb{from{transform:rotateY(calc(var(--ry) * -1)) rotateX(var(--rx)) scale(1.06)}to{transform:rotateY(var(--ry)) rotateX(calc(var(--rx) * -1)) scale(1.1)}}
 @keyframes k3d{from{transform:scale(1.04)}to{transform:scale(1.16) translate(1.5%,-1%)}}
@@ -65,3 +65,39 @@
 .layer b{display:block;font:800 1.15rem Sora,sans-serif}.layer span{color:var(--mu)}
 .calc{max-width:560px;margin:auto;text-align:center}.calc input{padding:0;accent-color:var(--a);height:44px}
 .stats h3{color:var(--b)}
+
+/* v3.1: ritmo vertical */
+.sec{padding:clamp(34px,5vw,60px) 0}
+.hero{min-height:min(100svh,820px);padding:100px 0 48px}
+.phead{min-height:0;padding:104px 0 48px}
+.stage{height:min(64vw,460px);min-height:250px}
+.ringbox{height:322px}.ring{margin-top:30px}
+.split{margin-top:14px}.lead{margin-bottom:20px}
+.foot{padding-top:36px}
+@media(max-width:700px){.phead{padding-bottom:110px}}
+/* v3.1: showroom */
+.rc{overflow:hidden;isolation:isolate}
+.rc .rcimg{position:absolute;inset:0;width:100%;height:100%;aspect-ratio:auto;z-index:-2}
+.rc::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,#05050a55,#05050a33 35%,#05050af2 78%)}
+.rc small{text-shadow:0 2px 12px #000}.rc span:not(.i3d):not(.st){color:#e4e2ee}
+/* v3.1: comparador */
+.cmp{height:470px;background:#f6f4ff;color:#17131f;touch-action:pan-y}
+.cmp-d,.cmp-a{position:absolute;inset:0}
+.cmp-d{background:#f6f4ff}
+.cmp-d .half{position:absolute;inset:0 0 0 50%;padding:52px 12px 12px;display:flex;flex-direction:column;gap:8px}
+.cmp-d .cmp-img{height:140px;flex:none;aspect-ratio:auto;border-radius:14px}
+.cmp-d h3{margin:0;font-size:1.05rem}
+.cmp-d ul{list-style:none}.cmp-d li{display:flex;justify-content:space-between;gap:6px;padding:8px 0;border-bottom:1px solid #0000001a;font-size:.88rem}
+.cmp-d .go{margin-top:auto;background:var(--g);color:#04210f;border-radius:14px;text-align:center;font-weight:700;font-size:.82rem;padding:10px 6px}
+.cmp-a{background:#e9dfd2;clip-path:inset(0 calc(100% - var(--x)) 0 0);z-index:1;padding:0}
+.cmp-a .half{position:absolute;inset:0 50% 0 0;padding:52px 8px 10px;display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start}
+.cmp-a .msg{margin:0;max-width:92%;width:auto;background:#fff;color:#17131f;font-size:.84rem;padding:8px 11px;box-shadow:0 1px 3px #0003}
+.cmp-a .msg.me{background:#d4f8c4;align-self:flex-end;margin:0}
+.lab{position:absolute;top:12px;z-index:3;font:800 .85rem Sora,sans-serif;font-style:normal;padding:6px 14px;border-radius:99px;background:#0b0b14;color:#fff;pointer-events:none}
+.lab.l{left:12px}.lab.r{right:12px}
+.cmp i{bottom:0;width:4px;margin-left:-2px;background:#8b5cf6;box-shadow:0 0 0 1px #fff;z-index:2;pointer-events:none}
+.cmp i span{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:50px;height:50px;border-radius:50%;background:#8b5cf6;border:3px solid #fff;color:#fff;display:grid;place-items:center;font:800 1.1rem Sora,sans-serif;font-style:normal;white-space:nowrap;box-shadow:0 6px 18px #0006}
+.cmp input{position:absolute;inset:0;width:100%;height:100%;margin:0;padding:0;opacity:0;z-index:4;cursor:ew-resize;background:none;touch-action:pan-y;-webkit-appearance:none;appearance:none}
+.cmp input::-webkit-slider-thumb{-webkit-appearance:none;width:56px;height:470px}
+.cmp input::-moz-range-thumb{width:56px;height:470px}
+.cmp:focus-within i span{outline:3px solid var(--b);outline-offset:3px}

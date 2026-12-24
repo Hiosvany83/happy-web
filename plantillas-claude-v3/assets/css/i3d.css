@@ -4,9 +4,9 @@
 .i3d img{animation:k3d 14s ease-in-out var(--d) infinite alternate}
 .i3d canvas{opacity:0;pointer-events:none;transform:translateZ(.1px)}
 .i3d.on canvas{opacity:1}.i3d.on img{animation:none;opacity:0}
-.ly{position:absolute;inset:5%;width:90%;height:90%;pointer-events:none;overflow:visible}
+.ly{position:absolute;inset:-8%;width:116%;height:116%;max-width:none;pointer-events:none;overflow:visible}
 .ly.l1{transform:translate3d(calc(var(--px,0) * 9px),calc(var(--py,0) * 9px),var(--z1))}
-.ly.l2{transform:translate3d(calc(var(--px,0) * 20px),calc(var(--py,0) * 20px),var(--z2));filter:drop-shadow(0 0 5px #fff8)}
+.ly.l2{transform:translate3d(calc(var(--px,0) * 20px),calc(var(--py,0) * 20px),var(--z2));mix-blend-mode:screen}
 .hero-bg .ly,.bg .ly{opacity:.45}
 @keyframes orb{from{transform:rotateY(calc(var(--ry) * -1)) rotateX(var(--rx)) scale(1.06)}to{transform:rotateY(var(--ry)) rotateX(calc(var(--rx) * -1)) scale(1.1)}}
 @keyframes k3d{from{transform:scale(1.04)}to{transform:scale(1.16) translate(1.5%,-1%)}}

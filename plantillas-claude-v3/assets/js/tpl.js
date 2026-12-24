@@ -18,9 +18,9 @@ gsap.registerPlugin(ScrollTrigger); gsap.ticker.lagSmoothing(0);
 gsap.from('.th-tx > *',{y:30,opacity:0,duration:.8,stagger:.1});
 var k = document.body.className;
 var from = /t-(raster|motor|filo)/.test(k) ? {x:-40} : /t-(aura|promesa|vital|brisa)/.test(k) ? {scale:.9} : /t-(imposible|vitrina|catedra|mercado)/.test(k) ? {rotationX:28,y:40,transformPerspective:800} : {y:50};
-gsap.set('.rv', Object.assign({opacity:0}, from));
+gsap.set('.rv', from);
 ScrollTrigger.batch('.rv',{start:'top 92%',once:true,onEnter:function(els){
-  gsap.to(els,{opacity:1,x:0,y:0,scale:1,rotationX:0,duration:.8,stagger:.1,ease:'power3.out',overwrite:true,clearProps:'transform'});
+  gsap.to(els,{x:0,y:0,scale:1,rotationX:0,duration:.8,stagger:.1,ease:'power3.out',overwrite:true,clearProps:'transform'});
 }});
 $$('.bg').forEach(function(i){gsap.fromTo(i,{yPercent:-4},{yPercent:6,ease:'none',scrollTrigger:{trigger:i.parentNode,start:'top bottom',end:'bottom top',scrub:true}})});
 /* tilt 3D con ratón y con el dedo */

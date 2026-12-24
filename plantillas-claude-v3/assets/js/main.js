@@ -92,9 +92,9 @@ if(f){
 if(reduce || !window.gsap) return;
 gsap.registerPlugin(ScrollTrigger); gsap.ticker.lagSmoothing(0);
 gsap.from('.hero .wrap > *, .phead .wrap > *',{y:36,opacity:0,duration:.9,stagger:.12,ease:'power3.out'});
-gsap.set('.reveal',{opacity:0,y:50});
+gsap.set('.reveal',{y:28});
 ScrollTrigger.batch('.reveal',{start:'top 92%',once:true,onEnter:function(els){
-  gsap.to(els,{opacity:1,y:0,duration:.8,stagger:.1,ease:'power3.out',overwrite:true});
+  gsap.to(els,{y:0,duration:.8,stagger:.1,ease:'power3.out',overwrite:true});
 }});
 $$('.hero-bg').forEach(function(i){
   gsap.to(i,{yPercent:8,ease:'none',scrollTrigger:{trigger:i.parentNode,start:'top top',end:'bottom top',scrub:true}});
