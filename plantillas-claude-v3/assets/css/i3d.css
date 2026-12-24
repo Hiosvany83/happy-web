@@ -19,3 +19,11 @@
 .steps .i3d{border-radius:14px}
 .tgal .i3d,.par>.i3d{height:100%;aspect-ratio:auto}
 @media(prefers-reduced-motion:reduce){.i3d .st,.i3d img{animation:none}.ly.l1,.ly.l2{transform:none}}
+
+/* QA final: video llena su marco, sin franja de degradado */
+.i3d video.living-video,.tgal figure video.living-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;max-width:none}
+/* QA final: hero no invade el texto; antetitulo legible en temas claros */
+.th-3d{overflow:hidden}
+.th-3d .hero-media{width:100%;height:100%;object-fit:cover;display:block}
+body.light .kick{color:color-mix(in srgb,var(--c) 50%,#4a3517)!important}
+html{scroll-padding-top:84px}

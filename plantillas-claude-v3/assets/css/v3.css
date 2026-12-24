@@ -107,3 +107,7 @@
 .hero{position:relative;overflow:hidden}
 .hero>.hero-media{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.5;pointer-events:none}
 .stage .hero-media{height:min(70vw,420px);object-fit:cover}
+
+/* QA final: video llena su marco, sin franja de degradado */
+.i3d video.living-video,.tgal figure video.living-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;max-width:none}
+html{scroll-padding-top:84px}
