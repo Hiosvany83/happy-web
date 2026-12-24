@@ -72,3 +72,14 @@ footer{text-align:center;padding:30px 18px;color:var(--mu);font-size:.88rem}
 .t-pulso h1,.t-pulso h2{text-transform:uppercase;font-style:italic}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
 html{overflow-x:clip}main{display:block;overflow-x:clip}
+
+/* correcciones verificación 23-dic */
+body{padding-bottom:calc(118px + env(safe-area-inset-bottom))}
+h1,h2,h3,header b,.tc i,.tsteps b,.pr{font-family:var(--hf,Manrope),system-ui,sans-serif}
+.th-3d{height:min(72vw,340px);min-height:230px}
+.ts{padding:clamp(40px,7vw,76px) 0}
+.tend{padding:64px 18px}
+.buy{padding:8px 14px calc(8px + env(safe-area-inset-bottom));font-size:.95rem}
+.buy a{padding:10px 20px}
+.par img{object-position:center 30%}
+@media(min-width:900px){.th-3d{height:min(62vh,520px)}}

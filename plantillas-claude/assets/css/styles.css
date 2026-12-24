@@ -118,3 +118,17 @@ thead th{background:#ffffff10}
 .v-head button{flex:none;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:#ffffff0d;color:#fff;font-size:1.3rem;cursor:pointer}
 .v-body{flex:1;min-height:0}.v-body iframe{display:block;width:100%;height:100%;border:0}
 .v-foot{padding:8px 10px max(8px,env(safe-area-inset-bottom))}.v-foot .btn{width:100%}
+
+/* correcciones verificación 23-dic */
+h1,h2,h3,h4,.logo,.marquee div,.price,.steps span,.stats b,.big,.v-head strong{font-family:Manrope,system-ui,sans-serif}
+h1{letter-spacing:-.01em}
+.sec{padding:clamp(40px,7vw,84px) 0}
+.phead{min-height:52svh;padding:104px 0 44px}
+.hero{padding:104px 0 56px}
+.hero canvas,.phead canvas{z-index:0;opacity:.8}
+.hero .wrap,.phead .wrap{z-index:2}
+.stage{height:min(62vw,440px);min-height:240px}
+.fab{width:52px;height:52px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom))}
+.foot{padding-bottom:128px}
+.photo.hand{object-position:center 28%}
+@media(max-width:560px){.sec{padding:40px 0}.lead{margin-bottom:20px}}
