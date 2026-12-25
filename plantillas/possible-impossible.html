@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Possible &amp; Impossible — Arquitectura · Diseño · Producción | La Habana, Cuba</title>
+<meta name="description" content="Arquitectura, diseño y producción. Proyecto arquitectónico, diseño de interiores, identidad visual, mobiliario a medida, prefabricados de concreto y ejecución de obra llave en mano.">
+<meta property="og:title" content="Possible &amp; Impossible — Arquitectura · Diseño · Producción">
+<meta property="og:description" content="Donde la idea se convierte en realidad. Santa Fe, Playa, La Habana, Cuba.">
+<meta property="og:image" content="../assets/video/pi-real/hero-vivienda.webp">
+<link rel="icon" href="../assets/video/pi-real/logo.webp">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:84px}body{margin:0;background:#0b0b0d;color:#f5f2ee;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6;overflow-x:hidden}
+video{display:block;width:100%;height:100%;object-fit:cover;background:#16161a}
+.wrap{width:min(1120px,100% - 40px);margin:auto}section{padding:76px 0}
+header{position:fixed;inset:0 0 auto;z-index:20;background:rgba(11,11,13,.88);backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.08)}
+.nav{display:flex;align-items:center;gap:14px;padding:10px 0}.brand{display:flex;align-items:center;gap:11px;color:#fff;text-decoration:none;margin-right:auto;min-width:0}
+.brand video{width:44px;height:44px;border-radius:50%;flex:0 0 44px}.brand b{display:block;font-size:13px;letter-spacing:.08em;line-height:1.25}.brand small{display:block;color:#ff6b61;font-size:10px;letter-spacing:.18em}
+nav a{color:#ddd;text-decoration:none;font-size:14px;margin-left:18px}nav a:hover{color:#fff}
+.btn{display:inline-block;background:#e50914;color:#fff!important;padding:14px 22px;border-radius:999px;text-decoration:none;font-weight:800;margin:8px 8px 0 0;border:1px solid #e50914}
+.btn.ghost{background:transparent;border-color:rgba(255,255,255,.45)}.nav .btn{padding:10px 18px;margin:0 0 0 18px}
+@media(max-width:760px){nav a:not(.btn){display:none}.brand small{display:none}}
+.hero{min-height:100svh;padding:128px 0 64px;position:relative;display:grid;align-items:end;overflow:hidden}
+.hero-bg{position:absolute;inset:0}.hero-bg video{opacity:.92}.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,11,13,.62),rgba(11,11,13,.18) 34%,rgba(11,11,13,.88) 82%,#0b0b0d)}
+.hero .wrap{position:relative;z-index:1}.kick{color:#ff554c;font-weight:900;letter-spacing:.2em;text-transform:uppercase;font-size:12px}
+h1{font-size:clamp(44px,12vw,104px);line-height:.94;margin:12px 0;text-transform:uppercase}h1 span{color:#e50914}
+.sub{font-size:clamp(17px,4.6vw,24px);letter-spacing:.14em;text-transform:uppercase;font-weight:700}
+.lead{font-size:clamp(17px,4.4vw,21px);max-width:680px;color:#eee}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:36px}
+.stat{background:rgba(20,20,24,.72);border:1px solid rgba(255,255,255,.14);border-radius:18px;padding:18px;backdrop-filter:blur(10px)}
+.stat b{display:block;font-size:clamp(28px,7vw,44px);line-height:1;color:#fff}.stat span{color:#cfc9c2;font-size:14px}
+@media(max-width:640px){.stats{grid-template-columns:1fr 1fr}}
+.marquee{overflow:hidden;border-block:1px solid rgba(255,255,255,.1);padding:14px 0;white-space:nowrap;color:#ff6b61;font-weight:900;letter-spacing:.16em;text-transform:uppercase}
+.marquee div{display:inline-block;animation:mq 26s linear infinite}@keyframes mq{to{transform:translateX(-50%)}}
+h2{font-size:clamp(32px,8.5vw,56px);line-height:1.04;margin:10px 0 16px}h3{line-height:1.2}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:38px;align-items:center}.about .media{aspect-ratio:1;border-radius:26px;overflow:hidden;border:1px solid rgba(255,255,255,.12)}
+@media(max-width:760px){.about{grid-template-columns:1fr}}
+.checks{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:10px}.checks li{padding-left:28px;position:relative}.checks li:before{content:"✦";position:absolute;left:0;color:#e50914}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}@media(max-width:860px){.grid3{grid-template-columns:1fr 1fr}}@media(max-width:560px){.grid3{grid-template-columns:1fr}}
+.svc,.step,.prod,.person{background:#141418;border:1px solid rgba(255,255,255,.1);border-radius:22px;padding:24px}
+.svc b,.step b{color:#e50914;font-size:30px}.svc p,.step p,.prod p{color:#cfc9c2}
+.sectors{margin-top:26px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}.sectors span{border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:8px 16px}
+.prod{padding:0;overflow:hidden}.prod .media{aspect-ratio:1}.prod-in{padding:24px}.price{color:#ff554c;font-weight:900;font-size:20px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}.tags span{background:#232329;border-radius:999px;padding:6px 12px;font-size:13px}
+.method-media{margin:28px 0 0;border-radius:26px;overflow:hidden;position:relative;aspect-ratio:16/10;max-height:560px}
+.method-media figcaption{position:absolute;inset:auto 0 0;padding:44px 24px 20px;background:linear-gradient(transparent,rgba(0,0,0,.85));font-size:20px;font-weight:800}
+@media(max-width:560px){.method-media{aspect-ratio:4/5}}
+.proj-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}@media(max-width:860px){.proj-grid{grid-template-columns:1fr 1fr}}@media(max-width:560px){.proj-grid{grid-template-columns:1fr}}
+.proj.sq{aspect-ratio:1}.proj.wide{aspect-ratio:4/3}.proj{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:4/5;cursor:pointer;border:1px solid rgba(255,255,255,.1);background:#141418}
+.proj video{position:absolute;inset:0;transition:transform .6s}.proj:hover video{transform:scale(1.03)}
+.proj-in{position:absolute;inset:auto 0 0;padding:70px 20px 18px;background:linear-gradient(transparent,rgba(0,0,0,.88))}
+.proj-in span{color:#ff6b61;font-size:12px;font-weight:900;letter-spacing:.16em;text-transform:uppercase}.proj-in h3{margin:4px 0}.proj-in p{margin:0;color:#ddd}
+.team{display:grid;grid-template-columns:1fr 1fr;gap:16px}@media(max-width:640px){.team{grid-template-columns:1fr}}
+.avatar{width:72px;height:72px;border-radius:50%;background:#e50914;display:grid;place-items:center;font-size:26px;font-weight:900;margin-bottom:16px}
+.person a,.contact a{color:#ff6b61}
+.contact-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:28px}@media(max-width:640px){.contact-grid{grid-template-columns:1fr}}
+.contact-card{display:block;background:#141418;border:1px solid rgba(255,255,255,.1);border-radius:18px;padding:20px;color:#fff;text-decoration:none}
+.contact-card small{display:block;color:#cfc9c2}.contact-card b{font-size:20px}
+footer{padding:34px 0 110px;border-top:1px solid rgba(255,255,255,.1);color:#cfc9c2}footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
+.float-wa{position:fixed;right:18px;bottom:18px;z-index:30;background:#25d366;color:#062b16;text-decoration:none;font-weight:900;padding:12px 16px;font-size:14px;border-radius:999px;box-shadow:0 12px 34px rgba(0,0,0,.45)}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s,transform .7s}.reveal.on{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.marquee div{animation:none}}
+dialog{border:0;border-radius:24px;background:#141418;color:#fff;padding:0;width:min(560px,calc(100% - 32px));max-height:92svh;overflow:auto}
+dialog::backdrop{background:rgba(0,0,0,.78)}dialog .media{aspect-ratio:4/5;max-height:62svh}dialog .in{padding:22px}
+dialog button{float:right;background:#232329;color:#fff;border:0;border-radius:50%;width:42px;height:42px;font-size:20px;cursor:pointer}
+</style></head><body>
+<header><div class="wrap nav">
+<a class="brand" href="#inicio"><video class="living " data-src="../assets/video/pi-real/logo.mp4" poster="../assets/video/pi-real/logo.webp" muted loop playsinline webkit-playsinline preload="none" aria-label="Logotipo de Possible &amp; Impossible"></video><span><b>POSSIBLE &amp; IMPOSSIBLE</b><small>ARQUITECTURA · DISEÑO · PRODUCCIÓN</small></span></a>
+<nav><a href="#quienes">Quiénes somos</a><a href="#servicios">Servicios</a><a href="#productos">Productos</a><a href="#proyectos">Proyectos</a><a href="#contacto">Contacto</a><a class="btn" href="https://wa.me/5353639136?text=Hola%2C%20quiero%20una%20cotizaci%C3%B3n%20con%20Possible%20%26%20Impossible" target="_blank" rel="noopener">Cotizar</a></nav>
+</div></header>
+<main>
+<section class="hero" id="inicio"><div class="hero-bg"><video class="living " data-src="../assets/video/pi-real/hero-vivienda.mp4" poster="../assets/video/pi-real/hero-vivienda.webp" muted loop playsinline webkit-playsinline preload="none" aria-label="Proyecto de vivienda moderna diseñado por Possible &amp; Impossible"></video></div>
+<div class="wrap"><p class="kick">Santa Fe · Playa · La Habana, Cuba</p>
+<h1>Possible &amp;<br><span>Impossible</span></h1><p class="sub">Arquitectura — Diseño — Producción</p>
+<p class="lead">Donde la idea se convierte en realidad. Diseñamos, producimos y ejecutamos proyectos integrales — del primer concepto a la entrega llave en mano — con más de 14 años de experiencia.</p>
+<a class="btn" href="#proyectos">Ver proyectos</a><a class="btn ghost" href="#productos">Productos y precios</a>
+<div class="stats">
+<div class="stat"><b>+14</b><span>años de experiencia</span></div>
+<div class="stat"><b>6</b><span>líneas de servicio integradas</span></div>
+<div class="stat"><b>4</b><span>sectores: comercial, gastronómico, corporativo y residencial</span></div>
+<div class="stat"><b>100%</b><span>llave en mano: de la idea a la entrega</span></div>
+</div></div></section>
+<div class="marquee" aria-hidden="true"><div>Arquitectura ✦ Diseño ✦ Producción ✦ Llave en mano ✦ Hecho en Cuba ✦ Arquitectura ✦ Diseño ✦ Producción ✦ Llave en mano ✦ Hecho en Cuba ✦&nbsp;</div></div>
+
+<section id="quienes"><div class="wrap about">
+<div class="media reveal"><video class="living " data-src="../assets/video/pi-real/quienes.mp4" poster="../assets/video/pi-real/quienes.webp" muted loop playsinline webkit-playsinline preload="none" aria-label="Possible &amp; Impossible — ¿Quiénes somos?"></video></div>
+<div class="reveal"><p class="kick">Quiénes somos</p><h2>Transformamos ideas en espacios reales</h2>
+<p>En <strong>Possible &amp; Impossible S.R.L.</strong> transformamos ideas en espacios reales, funcionales y con identidad propia. Somos una empresa con <strong>más de 14 años de experiencia</strong> dedicada al diseño, la producción y la ejecución integral de proyectos.</p>
+<p>Acompañamos a nuestros clientes en todo el proceso, con un enfoque profesional, sostenible y orientado a resultados. Trabajamos espacios <strong>comerciales, gastronómicos, corporativos y residenciales</strong>, integrando diseño, tecnología y soluciones a medida.</p>
+<ul class="checks"><li>Conceptualización y proyecto arquitectónico</li><li>Diseño de interiores y comunicación visual</li><li>Desarrollo de proyectos técnicos y ejecutivos</li><li>Producción de mobiliario y elementos personalizados</li><li>Ejecución de obra y montaje</li><li>Servicio llave en mano, desde la idea hasta la entrega final</li></ul>
+</div></div></section>
+
+<section id="servicios"><div class="wrap"><p class="kick">Servicios</p><h2>Todo el proyecto, un solo equipo</h2>
+<p class="lead">Pensamos la obra antes de construirla: cada etapa — del concepto a la entrega — queda bajo la responsabilidad de un mismo equipo.</p>
+<div class="grid3"><article class="svc reveal"><b>01</b><h3>Proyecto arquitectónico</h3><p>Conceptualización y proyecto arquitectónico completo, pensado desde la primera etapa para anticipar retos y garantizar una ejecución ordenada y eficiente.</p></article>
+<article class="svc reveal"><b>02</b><h3>Diseño de interiores</h3><p>Espacios que representan a las marcas y potencian su gestión: funcionalidad, orden y confort en cada metro cuadrado, con coherencia de identidad en materiales y colores.</p></article>
+<article class="svc reveal"><b>03</b><h3>Identidad y comunicación visual</h3><p>Diseño de logotipos e identidad de marca completos: de la propuesta inicial al manual visual, para negocios que nacen o se reinventan.</p></article>
+<article class="svc reveal"><b>04</b><h3>Proyectos técnicos y ejecutivos</h3><p>Planos y archivos técnicos–ejecutivos completos que garantizan control, coherencia y calidad en cada etapa de la obra.</p></article>
+<article class="svc reveal"><b>05</b><h3>Producción y mobiliario a medida</h3><p>Fabricación propia: corte de precisión CNC, paneles ranurados de MDF, carpintería artesanal y mobiliario personalizado. De la materia prima al resultado final.</p></article>
+<article class="svc reveal"><b>06</b><h3>Ejecución de obra y montaje</h3><p>Ejecución integral: cimientos, estructura, muros, montaje de stands y rótulos en altura. Entrega llave en mano — usted solo disfruta el resultado.</p></article></div>
+<div class="sectors"><strong>Sectores:</strong><span>Comercial</span><span>Gastronómico</span><span>Corporativo</span><span>Residencial</span><span>Industrial</span></div>
+</div></section>
+
+<section id="productos"><div class="wrap"><p class="kick">Producción propia · Prefabricados y áridos</p><h2>Construye con soluciones confiables</h2>
+<p class="lead">Fabricamos cada bloque con precisión, tecnología y control en cada paso del proceso: resistencia, uniformidad y calidad real. Producción diaria disponible en Santa Fe, Playa.</p>
+<div class="grid3">
+<article class="prod reveal"><div class="media"><video class="living " data-src="../assets/video/pi-real/block-estandar.mp4" poster="../assets/video/pi-real/block-estandar.webp" muted loop playsinline webkit-playsinline preload="none" aria-label="Block estándar de concreto 15×20×40 cm"></video></div><div class="prod-in"><p class="price">$0.99 USD</p><h3>Block estándar de concreto</h3><p>Bloques originales de concreto de alta resistencia y durabilidad, con acabado preciso y uniforme. Perfectos para proyectos profesionales y domésticos.</p><div class="tags"><span>15 × 20 × 40 cm</span><span>Alta resistencia</span><span>Acabado uniforme</span></div><a class="btn" href="https://wa.me/5350751057?text=Hola%2C%20quiero%20pedir%20bloques%20est%C3%A1ndar%20de%20concreto" target="_blank" rel="noopener">Pedir por WhatsApp →</a></div></article>
+<article class="prod reveal"><div class="media"><video class="living " data-src="../assets/video/pi-real/bloque-solar.mp4" poster="../assets/video/pi-real/bloque-solar.webp" muted loop playsinline webkit-playsinline preload="none" aria-label="Bloque macizo para paneles solares"></video></div><div class="prod-in"><p class="price">Nuevo</p><h3>Bloque macizo para paneles solares</h3><p>Base sólida y práctica para instalaciones de paneles solares: resistencia y solidez para tus proyectos, con el compromiso de las nuevas necesidades del mercado.</p><div class="tags"><span>22–25 kg por unidad</span><span>Energía solar</span><span>Producción diaria</span></div><a class="btn" href="https://wa.me/5353639136?text=Hola%2C%20quiero%20informaci%C3%B3n%20del%20bloque%20macizo%20para%20paneles%20solares" target="_blank" rel="noopener">Pedir por WhatsApp →</a></div></article>
+<article class="prod reveal"><div class="media"><video class="living " data-src="../assets/video/pi-real/granito.mp4" poster="../assets/video/pi-real/granito.webp" muted loop playsinline webkit-playsinline preload="none" aria-label="Granito de alta resistencia"></video></div><div class="prod-in"><p class="price">10 m³ · $400 USD</p><h3>Granito de alta resistencia</h3><p>Directo del Mariel a tu construcción. Ideal para hormigón, prefabricados y todo tipo de obras que requieren resistencia, durabilidad y materiales confiables.</p><div class="tags"><span>Granulometría uniforme</span><span>Transporte incluido en Playa</span></div><a class="btn" href="https://wa.me/5353639136?text=Hola%2C%20quiero%20cotizar%20granito%20de%20alta%20resistencia" target="_blank" rel="noopener">Cotizar por WhatsApp →</a></div></article>
+</div></div></section>
+
+<section id="metodo"><div class="wrap"><p class="kick">Nuestro método</p><h2>Pensamos la obra antes de construirla</h2>
+<p class="lead">Sin improvisaciones: cada fase — desde el armado del acero hasta la fundición — se organiza con control, criterio y experiencia.</p>
+<div class="grid3"><article class="step reveal"><b>01</b><h3>Concepto</h3><p>Escuchamos la idea y la convertimos en una propuesta de diseño con identidad propia.</p></article>
+<article class="step reveal"><b>02</b><h3>Proyecto</h3><p>Proyecto arquitectónico y técnico–ejecutivo completo, listo para ejecutar sin improvisar.</p></article>
+<article class="step reveal"><b>03</b><h3>Producción</h3><p>Fabricamos mobiliario, paneles, rótulos y prefabricados en nuestro propio taller y planta.</p></article>
+<article class="step reveal"><b>04</b><h3>Ejecución</h3><p>Obra y montaje con control de calidad en cada etapa: cimientos, estructura y acabados.</p></article>
+<article class="step reveal"><b>05</b><h3>Entrega</h3><p>Llave en mano: el espacio terminado, funcional y listo para trabajar o habitar.</p></article></div>
+<figure class="method-media reveal"><video class="living " data-src="../assets/video/pi-real/produccion.mp4" poster="../assets/video/pi-real/produccion.webp" muted loop playsinline webkit-playsinline preload="none" aria-label="Producción de áridos y bloques — Así fabricamos calidad"></video><figcaption>“Así fabricamos calidad” — nuestra producción, paso a paso.</figcaption></figure>
+</div></section>
+
+<section id="proyectos"><div class="wrap"><p class="kick">Proyectos</p><h2>Trabajo real, clientes reales</h2>
+<p class="lead">Una muestra de proyectos de diseño, producción y ejecución para empresas y hogares de toda La Habana. Toca cualquier proyecto para verlo en detalle.</p>
+<div class="proj-grid"><article class="proj reveal " tabindex="0" role="button" data-name="hero-vivienda" data-cat="Residencial" data-title="Vivienda moderna" data-desc="Proyecto arquitectónico integral" aria-label="Ver Vivienda moderna en detalle"><video class="living " data-src="../assets/video/pi-real/hero-vivienda.mp4" poster="../assets/video/pi-real/hero-vivienda.webp" muted loop playsinline webkit-playsinline preload="none" aria-label="Proyecto de vivienda moderna diseñado por Possible &amp; Impossible"></video><div class="proj-in"><span>Residencial</span><h3>Vivienda moderna</h3><p>Proyecto arquitectónico integral</p></div></article>
+<article class="proj reveal " tabindex="0" role="button" data-name="suchel" data-cat="Industrial" data-title="Suchel TBV S.A." data-desc="Rótulo exterior y montaje en altura" aria-label="Ver Suchel TBV S.A. en detalle"><video class="living " data-src="../assets/video/pi-real/suchel.mp4" poster="../assets/video/pi-real/suchel.webp" muted loop playsinline webkit-playsinline preload="none" aria-label="Fachada de la fábrica Suchel TBV S.A. con su rótulo"></video><div class="proj-in"><span>Industrial</span><h3>Suchel TBV S.A.</h3><p>Rótulo exterior y montaje en altura</p></div></article>
+<article class="proj reveal wide" tabindex="0" role="button" data-name="doble9" data-cat="Comercial" data-title="Tienda Doble 9" data-desc="Interiorismo en La Habana Vieja" aria-label="Ver Tienda Doble 9 en detalle"><video class="living " data-src="../assets/video/pi-real/doble9.mp4" poster="../assets/video/pi-real/doble9.webp" muted loop playsinline webkit-playsinline preload="none" aria-label="Diseño interior de la tienda Doble 9"></video><div class="proj-in"><span>Comercial</span><h3>Tienda Doble 9</h3><p>Interiorismo en La Habana Vieja</p></div></article>
+<article class="proj reveal " tabindex="0" role="button" data-name="hotel-mutu" data-cat="Comercial" data-title="Tienda Hotel Mutu" data-desc="Paneles CNC y mobiliario" aria-label="Ver Tienda Hotel Mutu en detalle"><video class="living " data-src="../assets/video/pi-real/hotel-mutu.mp4" poster="../assets/video/pi-real/hotel-mutu.webp" muted loop playsinline webkit-playsinline preload="none" aria-label="Paneles ranurados de MDF en la tienda del Hotel Mutu"></video><div class="proj-in"><span>Comercial</span><h3>Tienda Hotel Mutu</h3><p>Paneles CNC y mobiliario</p></div></article>
+<article class="proj reveal " tabindex="0" role="button" data-name="dsl" data-cat="Comercial" data-title="DSL Deportes" data-desc="Mobiliario a medida · Club Habana" aria-label="Ver DSL Deportes en detalle"><video class="living " data-src="../assets/video/pi-real/dsl.mp4" poster="../assets/video/pi-real/dsl.webp" muted loop playsinline webkit-playsinline preload="none" aria-label="Mobiliario de la tienda DSL Deportes"></video><div class="proj-in"><span>Comercial</span><h3>DSL Deportes</h3><p>Mobiliario a medida · Club Habana</p></div></article>
+<article class="proj reveal " tabindex="0" role="button" data-name="mamazota-identidad" data-cat="Gastronómico" data-title="Mamazota" data-desc="Identidad visual e interiorismo" aria-label="Ver Mamazota en detalle"><video class="living " data-src="../assets/video/pi-real/mamazota-identidad.mp4" poster="../assets/video/pi-real/mamazota-identidad.webp" muted loop playsinline webkit-playsinline preload="none" aria-label="Identidad visual de Mamazota Bar Restaurante"></video><div class="proj-in"><span>Gastronómico</span><h3>Mamazota</h3><p>Identidad visual e interiorismo</p></div></article>
+<article class="proj reveal " tabindex="0" role="button" data-name="dinvai" data-cat="Corporativo" data-title="DINVAI Construcciones" data-desc="Salón protocolar" aria-label="Ver DINVAI Construcciones en detalle"><video class="living " data-src="../assets/video/pi-real/dinvai.mp4" poster="../assets/video/pi-real/dinvai.webp" muted loop playsinline webkit-playsinline preload="none" aria-label="Salón de reuniones de DINVAI Construcciones"></video><div class="proj-in"><span>Corporativo</span><h3>DINVAI Construcciones</h3><p>Salón protocolar</p></div></article>
+<article class="proj reveal sq" tabindex="0" role="button" data-name="energoimport" data-cat="Ferias" data-title="Energoimport — FIHAV" data-desc="Diseño de stand modular" aria-label="Ver Energoimport — FIHAV en detalle"><video class="living " data-src="../assets/video/pi-real/energoimport.mp4" poster="../assets/video/pi-real/energoimport.webp" muted loop playsinline webkit-playsinline preload="none" aria-label="Stand de Energoimport en FIHAV"></video><div class="proj-in"><span>Ferias</span><h3>Energoimport — FIHAV</h3><p>Diseño de stand modular</p></div></article>
+<article class="proj reveal sq" tabindex="0" role="button" data-name="vivienda-cero" data-cat="Residencial" data-title="Vivienda desde cero" data-desc="Estructura y columnas" aria-label="Ver Vivienda desde cero en detalle"><video class="living " data-src="../assets/video/pi-real/vivienda-cero.mp4" poster="../assets/video/pi-real/vivienda-cero.webp" muted loop playsinline webkit-playsinline preload="none" aria-label="Ejecución de columnas en una vivienda"></video><div class="proj-in"><span>Residencial</span><h3>Vivienda desde cero</h3><p>Estructura y columnas</p></div></article>
+<article class="proj reveal sq" tabindex="0" role="button" data-name="siboney" data-cat="Residencial" data-title="Cimientos en Siboney" data-desc="Desde la base" aria-label="Ver Cimientos en Siboney en detalle"><video class="living " data-src="../assets/video/pi-real/siboney.mp4" poster="../assets/video/pi-real/siboney.webp" muted loop playsinline webkit-playsinline preload="none" aria-label="Cimientos de obra residencial en Siboney"></video><div class="proj-in"><span>Residencial</span><h3>Cimientos en Siboney</h3><p>Desde la base</p></div></article>
+<article class="proj reveal wide" tabindex="0" role="button" data-name="marealta" data-cat="Comercial" data-title="Boulevard Marealta" data-desc="Tienda en 1ra y 70" aria-label="Ver Boulevard Marealta en detalle"><video class="living " data-src="../assets/video/pi-real/marealta.mp4" poster="../assets/video/pi-real/marealta.webp" muted loop playsinline webkit-playsinline preload="none" aria-label="Edificio del Boulevard Marealta"></video><div class="proj-in"><span>Comercial</span><h3>Boulevard Marealta</h3><p>Tienda en 1ra y 70</p></div></article>
+<article class="proj reveal " tabindex="0" role="button" data-name="mamazota-interior" data-cat="Gastronómico" data-title="Interior Mamazota" data-desc="Techo rústico de madera" aria-label="Ver Interior Mamazota en detalle"><video class="living " data-src="../assets/video/pi-real/mamazota-interior.mp4" poster="../assets/video/pi-real/mamazota-interior.webp" muted loop playsinline webkit-playsinline preload="none" aria-label="Interior de Mamazota con lámparas colgantes"></video><div class="proj-in"><span>Gastronómico</span><h3>Interior Mamazota</h3><p>Techo rústico de madera</p></div></article></div></div></section>
+
+<section id="equipo"><div class="wrap"><p class="kick">El equipo</p><h2>Detrás de cada proyecto</h2>
+<div class="team">
+<article class="person reveal"><div class="avatar" aria-hidden="true">AB</div><h3>Arq. Ayax Borrero Flores</h3><p>Arquitecto. Proyecto arquitectónico, ejecución de obra y producción.</p><a href="https://www.instagram.com/ayaxborreroflores" target="_blank" rel="noopener">@ayaxborreroflores</a></article>
+<article class="person reveal"><div class="avatar" aria-hidden="true">YF</div><h3>Dis. Yaimara Fuentes</h3><p>Diseñadora. Diseño de interiores, identidad visual y comunicación de marca.</p><a href="https://www.instagram.com/yaimarafuentes" target="_blank" rel="noopener">@yaimarafuentes</a></article>
+</div></div></section>
+
+<section id="contacto" class="contact"><div class="wrap"><p class="kick">Contacto</p><h2>¿Lo imaginas? Lo hacemos posible.</h2>
+<p class="lead">Cuéntanos tu proyecto o haz tu pedido de materiales. Respondemos por teléfono y WhatsApp — pedidos, cotizaciones y visitas de obra.</p>
+<a class="btn" href="https://wa.me/5353639136?text=Hola%2C%20quiero%20una%20cotizaci%C3%B3n%20con%20Possible%20%26%20Impossible" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+<a class="btn ghost" href="https://www.instagram.com/possible_and_impossible/" target="_blank" rel="noopener">@possible_and_impossible</a>
+<div class="contact-grid">
+<a class="contact-card" href="tel:+5353639136"><small>Pedidos y cotizaciones</small><b>+53 5363 9136 →</b></a>
+<a class="contact-card" href="tel:+5352764664"><small>Atención general</small><b>+53 5276 4664 →</b></a>
+<a class="contact-card" href="tel:+5350751057"><small>Pedidos de bloques</small><b>+53 5075 1057 →</b></a>
+<div class="contact-card"><small>Ubicación</small><b>Santa Fe, Playa — La Habana, Cuba</b></div>
+</div></div></section>
+</main>
+<footer><div class="wrap"><span>Possible &amp; Impossible S.R.L. — Arquitectura · Diseño · Producción</span><span>Hecho en Cuba · Santa Fe, Playa, La Habana</span><a href="https://www.instagram.com/possible_and_impossible/" target="_blank" rel="noopener" style="color:#ff6b61">Instagram ↗</a></div></footer>
+<a class="float-wa" href="https://wa.me/5353639136?text=Hola%2C%20quiero%20una%20cotizaci%C3%B3n%20con%20Possible%20%26%20Impossible" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">WhatsApp</a>
+<dialog id="lb" aria-label="Detalle del proyecto"><div class="media"><video id="lbv" muted loop playsinline webkit-playsinline></video></div>
+<div class="in"><button id="lbx" aria-label="Cerrar">×</button><p class="kick" id="lbc"></p><h3 id="lbt"></h3><p id="lbd"></p>
+<a class="btn ghost" href="https://www.instagram.com/possible_and_impossible/" target="_blank" rel="noopener">Ver en Instagram</a></div></dialog>
+<script>
+const io=new IntersectionObserver(es=>{es.forEach(e=>{const v=e.target;
+ if(e.isIntersecting){if(!v.src&&v.dataset.src)v.src=v.dataset.src;v.play&&v.play().catch(()=>{});}
+ else if(v.pause)v.pause();})},{rootMargin:'240px 0px',threshold:.08});
+document.querySelectorAll('video.living').forEach(v=>{io.observe(v);v.addEventListener('click',()=>v.play().catch(()=>{}));});
+const ro=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');ro.unobserve(e.target);}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>ro.observe(el));
+const lb=document.getElementById('lb'),lbv=document.getElementById('lbv');
+function openProj(p){lbv.poster='../assets/video/pi-real/'+p.dataset.name+'.webp';lbv.src='../assets/video/pi-real/'+p.dataset.name+'.mp4';
+ document.getElementById('lbc').textContent=p.dataset.cat;document.getElementById('lbt').textContent=p.dataset.title;
+ document.getElementById('lbd').textContent=p.dataset.desc;lb.showModal();lbv.play().catch(()=>{});}
+document.querySelectorAll('.proj').forEach(p=>{p.addEventListener('click',()=>openProj(p));
+ p.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openProj(p);}});});
+document.getElementById('lbx').addEventListener('click',()=>lb.close());
+lb.addEventListener('close',()=>{lbv.pause();lbv.removeAttribute('src');lbv.load();});
+lb.addEventListener('click',e=>{if(e.target===lb)lb.close();});
+</script></body></html>
